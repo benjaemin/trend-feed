@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>테크 블로그</title>
+<entry><title>사내 챗봇 1년 운영기</title><link href="https://example.com/k1"/>
+<updated>2026-12-02T10:00:00+09:00</updated><summary>챗봇을 운영하며 배운 점</summary></entry>
+<entry><title>팬톤 올해의 색</title><link href="https://example.com/k2"/>
+<updated>2026-12-01T10:00:00+09:00</updated><summary>색 이야기</summary></entry>
+</feed>

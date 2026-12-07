@@ -1,0 +1,5 @@
+{"resultCount":3,"results":[
+{"wrapperType":"software","kind":"software","trackId":111,"trackName":"피클: 나만의 AI 에이전트","releaseDate":"2026-08-10T07:00:00Z","primaryGenreName":"Productivity","genres":["생산성","소셜 네트워킹"],"artworkUrl100":"https://img/111-100.png","artworkUrl512":"https://img/111-512.jpg","averageUserRating":4.6,"userRatingCount":120,"description":"피클을 소개합니다. 질문에 답하는 데서 그치지 않고, 사용자를 대신해 직접 행동하는 나만의 AI 에이전트입니다.\n\n■ 전화 대신 걸기\n  예약과 환불 요청을 대신 처리합니다.\n\n· 쇼핑, 주문, 결제 – 필요한 상품을 찾아 주문합니다."},
+{"wrapperType":"software","kind":"software","trackId":222,"trackName":"Claude by Anthropic","releaseDate":"2024-05-01T07:00:00Z","primaryGenreName":"Productivity","genres":["생산성"],"artworkUrl100":"https://img/222-100.png","description":"대신 생각하지 않고, 함께 생각하는 개인 AI 어시스턴트 클로드를 만나 보세요."},
+{"wrapperType":"software","kind":"software","trackId":444,"trackName":"퍼즐왕","releaseDate":"2026-10-01T07:00:00Z","primaryGenreName":"Games","genres":["게임","퍼즐"],"artworkUrl512":"https://img/444-512.jpg","description":"매일 새 퍼즐."}
+]}

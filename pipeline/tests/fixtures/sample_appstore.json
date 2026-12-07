@@ -1,0 +1,6 @@
+{"feed":{"results":[
+{"artistName":"A","id":"111","name":"피클: 나만의 AI 에이전트","releaseDate":"2026-08-10","kind":"apps","artworkUrl100":"https://img/111.png","genres":[],"url":"https://apps.apple.com/kr/app/id111"},
+{"artistName":"B","id":"222","name":"Claude by Anthropic","releaseDate":"2024-05-01","kind":"apps","artworkUrl100":"https://img/222.png","genres":[{"genreId":"6007","name":"생산성","url":"x"}],"url":"https://apps.apple.com/kr/app/id222"},
+{"artistName":"C","id":"333","name":"Mira - 일정 정리 앱","kind":"apps","artworkUrl100":"https://img/333.png","genres":[{"name":"유틸리티"}],"url":"https://apps.apple.com/kr/app/id333"},
+{"artistName":"D","id":"444","name":"퍼즐왕","releaseDate":"2026-10-01","kind":"apps","artworkUrl100":"https://img/444.png","genres":[],"url":"https://apps.apple.com/kr/app/id444"}
+]}}

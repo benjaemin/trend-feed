@@ -1,0 +1,489 @@
+{
+ "date": "2026-12-06",
+ "generated_at": "2026-12-06T14:25:23Z",
+ "try_today": {
+  "name": "Spyfolio",
+  "icon": null,
+  "reason": "SaaS competitor analysis with 48-hour email updates",
+  "link": "https://www.producthunt.com/products/spyfolio",
+  "card_id": "61aca66540e4"
+ },
+ "sections": [
+  {
+   "id": "reading",
+   "title": "오늘의 읽을거리",
+   "cards": [
+    {
+     "id": "b-p-d9ec16d1",
+     "section": "reading",
+     "title": "서비스 기획은 어떻게 시작해야 할까?",
+     "url": "https://yozm.wishket.com/magazine/detail/2153",
+     "source": "요즘IT",
+     "published": "2023-08",
+     "image": null,
+     "tags": [],
+     "kind": "basic",
+     "track": "기획",
+     "topic": "기획 전체 흐름",
+     "topic_no": 1,
+     "topic_total": 15,
+     "learn": "시장 이해부터 핵심 기능 정의까지 기획 시작법"
+    },
+    {
+     "id": "773865e5bdac",
+     "section": "reading",
+     "title": "에이전트 하네스 비쥬얼 가이드",
+     "url": "https://surfit.io/link/WvDzA?from=rss",
+     "source": "서핏",
+     "published": "2026-12-05T11:37:06+09:00",
+     "image": null,
+     "tags": [],
+     "kind": "fresh",
+     "track": "AI",
+     "topic": "AI 에이전트: 루프, 플래닝, 멀티 에이전트"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI 트렌드",
+   "cards": [
+    {
+     "id": "c407319bae08",
+     "section": "ai",
+     "title": "에이전트 메모리의 쓰라린 교훈",
+     "url": "https://news.hada.io/topic?id=38448&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "source": "긱뉴스",
+     "published": "2026-12-06T14:34:55+09:00",
+     "image": null,
+     "tags": [],
+     "summary": [
+      "에이전트가 원본 이벤트 로그를 SQL과 전문 검색으로 직접 탐색 하는 방식이 주요 메모리 벤치마크에서 전용 메모리 시스템과 대등하거나 더 나은 결과를 냄 DolphinBench에서 동일한 GPT-5.6 Luna를 사용한 원본 로그 방식은 정확도 85.7%, 비용 4.73달러 로, Graphon의 84.0%, 11.84달러보다 높은 정확도와 낮은 비용을 기록함 모델 역량이 높아질수록 로그 검색 성능도 개선됐으며, 작업 사이에 위키를 정리하는 방식은 작은 모델에는 도움이 됐지만 가장 강력한 모델에서는 추가 이득이 없었음 핵심은 미래 질문을 예상해 정보를 미리 …"
+     ]
+    },
+    {
+     "id": "f9c8f6bb2c9b",
+     "section": "ai",
+     "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+     "source": "The Verge AI",
+     "published": "2026-12-05T17:46:47-05:00",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&strip=all&crop=0%2C10.782006784713%2C100%2C78.435986430574&w=1200",
+     "tags": [],
+     "summary": [
+      "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party.",
+      "Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works.",
+      "And it was forced to cancel its Press Play literary arts festival, and a security guard […]"
+     ]
+    },
+    {
+     "id": "03ab832ce195",
+     "section": "ai",
+     "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+     "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+     "source": "TechCrunch AI",
+     "published": "2026-12-05T20:22:40+00:00",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg?resize=1200,686",
+     "tags": [],
+     "summary": [
+      "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies."
+     ]
+    },
+    {
+     "id": "aa094c677227",
+     "section": "ai",
+     "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+     "source": "The Verge AI",
+     "published": "2026-12-05T14:49:32-05:00",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+     "tags": [],
+     "summary": [
+      "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security.",
+      "These flaws are baked into the mathematics of our current cryptographic systems.",
+      "The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to […]"
+     ]
+    },
+    {
+     "id": "ad0bab3d154f",
+     "section": "ai",
+     "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+     "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+     "source": "TechCrunch AI",
+     "published": "2026-12-05T18:51:03+00:00",
+     "image": "https://techcrunch.com/wp-content/uploads/2024/07/youtube-music-icon.jpg?resize=1200,800",
+     "tags": [],
+     "summary": [
+      "YouTube stopped short of removing or fully demonetizing AI-generated music."
+     ]
+    },
+    {
+     "id": "819f28e69b8a",
+     "section": "ai",
+     "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+     "source": "OpenAI",
+     "published": "2026-12-05T09:00:00+00:00",
+     "image": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&h=900&fit=fill",
+     "tags": [],
+     "summary": [
+      "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected."
+     ]
+    },
+    {
+     "id": "9d2088865661",
+     "section": "ai",
+     "title": "Expanding AI access for California’s public servants",
+     "url": "https://openai.com/index/expanding-ai-access-california-government",
+     "source": "OpenAI",
+     "published": "2026-12-04T16:00:00+00:00",
+     "image": "https://images.ctfassets.net/kftzwdyauwt9/6wcHLEkeEtCghCAbtZsWQS/f4328839de693e50df949dce0aeb57d9/expanding-ai-access-california-public-servants-social.png?w=1600&h=900&fit=fill",
+     "tags": [],
+     "summary": [
+      "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage.",
+      "Learn how to request a quote."
+     ]
+    },
+    {
+     "id": "29e2b5e9b5f1",
+     "section": "ai",
+     "title": "오픈AI, 연환산 매출 500억달러서 두달째 정체...전망치 20% 하회",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218123",
+     "source": "AI타임스",
+     "published": "2026-12-04T15:41:40",
+     "image": "https://cdn.aitimes.com/news/photo/202612/218123_222573_4344.png",
+     "tags": [],
+     "summary": [
+      "오픈AI의 연환산 매출이 두달째 사실상 제자리걸음을 하며 내부 전망치를 크게 밑돈 것으로 알려졌다.",
+      "최신 모델인 'GPT-6.2'의 시장 반응이 기대에 미치지 못한 데다 최근 투자 유치 목표까지 축소, 내년 기업공개(IPO)를 앞두고 재무 부담이 커지고 있다.월스트리트저널(WSJ)은 3일(현지시간) 소식통을 인용, 오픈AI의 11월 말 기준 연환산 매출이 500억달러(약 66조원)로 두달 전과 거의 같은 수준이라고 보도했다.",
+      "이는 4분기 내부 전망치를 20% 가까이 밑도는 수치다.사라 프라이어 오픈AI 최고재무책임자(CFO)는 지난"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "app_update",
+   "title": "앱 새 기능",
+   "cards": [
+    {
+     "id": "36034b3a3ef5",
+     "section": "app_update",
+     "title": "Apple Watch SE 3 vs Series 12: Which should you buy this holiday season",
+     "url": "https://9to5mac.com/2026/12/06/apple-watch-se-3-vs-series-12-which-should-you-buy-this-holiday-season/",
+     "source": "9to5Mac",
+     "published": "2026-12-06T14:17:15+00:00",
+     "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/apple-watch-holiday-red.jpg?quality=82&strip=all&resize=1200,628",
+     "tags": [],
+     "summary": [
+      "The holiday shopping season is here, and Apple Watch is always a popular gift.",
+      "Apple’s lineup includes the affordable Apple Watch SE 3 and the more advanced Apple Watch Series 12.",
+      "Here’s how those two Apple Watch models stack up… Apple Watch SE 3 GPS 40mm: from $199 (Reg."
+     ]
+    },
+    {
+     "id": "b68409c2c496",
+     "section": "app_update",
+     "title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
+     "url": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
+     "source": "The Verge",
+     "published": "2026-12-06T09:00:00-05:00",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268894_Framework_Laptop_12_2026_Fedora_Linux_ADiBenedetto_0026.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+     "tags": [],
+     "summary": [
+      "From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special.",
+      "But that sense of empowerment you feel can be offset a bit by Windows 11.",
+      "Windows is fine, and still necessary for some apps and games, but it wastes no time hard-selling you on Microsoft services, […]"
+     ]
+    },
+    {
+     "id": "fb2cc0a3a07e",
+     "section": "app_update",
+     "title": "AirPods Pro 3 return to $149 ($100 off), AirPods 5 drop even lower to $89",
+     "url": "https://9to5mac.com/2026/12/06/airpods-pro-airpods-5-deals-selling-out/",
+     "source": "9to5Mac",
+     "published": "2026-12-06T13:47:06+00:00",
+     "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/airpods-5-vs-airpods-pro-holiday.jpg?quality=82&strip=all&resize=1200,628",
+     "tags": [],
+     "summary": [
+      "The Black Friday deals on AirPods aren’t slowing down.",
+      "Today, AirPods Pro 3 have returned to their all-time low pricing at $149 , an incredible $100 off their usual price.",
+      "Meanwhile, after dropping below $100 for the first time ever a few days ago, AirPods 5 are now down to $89 ."
+     ]
+    },
+    {
+     "id": "43fd9c9978f8",
+     "section": "app_update",
+     "title": "There are too many yearly app recaps",
+     "url": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many",
+     "source": "The Verge",
+     "published": "2026-12-06T08:00:00-05:00",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268890_The_Stepback-_Year_in_reviews_are_getting_out_of_control_CVirginia.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+     "tags": [],
+     "summary": [
+      "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world.",
+      "For more on tech trends, follow Emma Roth.",
+      "The Stepback arrives in our subscribers' inboxes at 8AM ET."
+     ]
+    },
+    {
+     "id": "cc8269588285",
+     "section": "app_update",
+     "title": "[AGF 2026] 서브컬처 대중화 업고 성장한 AGF, 앞으로는",
+     "url": "https://byline.network/2026/12/4-518/",
+     "source": "바이라인네트워크",
+     "published": "2026-12-06T07:15:04+00:00",
+     "image": "https://cdn.byline.network/wp-content/uploads/2026/12/DJI_20261204140702_0204_D.jpg",
+     "tags": [],
+     "summary": [
+      "서브컬처가 대중문화로 영역을 넓혀가면서 국내 최대 애니메이션 게임 축제 ‘AGF’ 위상도 달라지고 있다.",
+      "애니메이션과 게임을 중심으로 성장해 온 AGF는 이제 웹툰, 음악, 버추얼 등 다양한 콘텐츠를 아우르는 행사로 거듭나는 중이다.",
+      "이에 AGF조직위원회는 깊이 몰입할 수 있는 기존 서브컬처 콘텐츠를 기반으로 대중성과 산업적 가치를 함께 높여갈 계획이다."
+     ]
+    },
+    {
+     "id": "6837082ad86e",
+     "section": "app_update",
+     "title": "8 more iPhone Duo apps that put its foldable screen to good use",
+     "url": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
+     "source": "TechCrunch Apps",
+     "published": "2026-12-05T15:18:36+00:00",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/iphone-duo-GettyImages-2303814147.jpg?w=1024",
+     "tags": [],
+     "summary": [
+      "With 400,000 apps now optimized for the iPhone Duo, indie developers continue to surprise us with creative uses for Apple's foldable."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "new_apps",
+   "title": "요즘 뜨는 신규 앱",
+   "cards": [
+    {
+     "id": "61aca66540e4",
+     "section": "new_apps",
+     "title": "Spyfolio",
+     "url": "https://www.producthunt.com/products/spyfolio",
+     "source": "Product Hunt",
+     "published": "2026-12-05T13:10:38-08:00",
+     "image": null,
+     "tags": [],
+     "rank": 1,
+     "one_liner": "SaaS competitor analysis with 48-hour email updates"
+    },
+    {
+     "id": "f4699beda30c",
+     "section": "new_apps",
+     "title": "Naksa",
+     "url": "https://www.producthunt.com/products/naksa",
+     "source": "Product Hunt",
+     "published": "2026-12-04T08:08:04-08:00",
+     "image": null,
+     "tags": [],
+     "rank": 2,
+     "one_liner": "Free self-hostable PDF signing, whiteboard & diagram studio"
+    },
+    {
+     "id": "403890ce944b",
+     "section": "new_apps",
+     "title": "Quantum Guard for Mac",
+     "url": "https://www.producthunt.com/products/quantum-guard-for-mac",
+     "source": "Product Hunt",
+     "published": "2026-12-04T07:41:15-08:00",
+     "image": null,
+     "tags": [],
+     "rank": 3,
+     "one_liner": "Find and fix the post-quantum gaps on your Mac"
+    },
+    {
+     "id": "60ab940152b0",
+     "section": "new_apps",
+     "title": "Lineage",
+     "url": "https://www.producthunt.com/products/lineage-4",
+     "source": "Product Hunt",
+     "published": "2026-12-04T06:42:08-08:00",
+     "image": null,
+     "tags": [],
+     "rank": 4,
+     "one_liner": "git log --graph for research papers"
+    },
+    {
+     "id": "53a3b587c2b2",
+     "section": "new_apps",
+     "title": "Rex by Superlogical",
+     "url": "https://www.producthunt.com/products/superlogical",
+     "source": "Product Hunt",
+     "published": "2026-12-04T01:54:34-08:00",
+     "image": null,
+     "tags": [],
+     "rank": 5,
+     "one_liner": "The magical, modern terminal"
+    },
+    {
+     "id": "4de04e53df76",
+     "section": "new_apps",
+     "title": "PandaProbe",
+     "url": "https://www.producthunt.com/products/pandaprobe",
+     "source": "Product Hunt",
+     "published": "2026-12-04T01:02:33-08:00",
+     "image": null,
+     "tags": [],
+     "rank": 6,
+     "one_liner": "Help your agents make fewer mistakes."
+    },
+    {
+     "id": "2a50fff773cd",
+     "section": "new_apps",
+     "title": "Personae",
+     "url": "https://www.producthunt.com/products/personae-4",
+     "source": "Product Hunt",
+     "published": "2026-12-03T23:59:49-08:00",
+     "image": null,
+     "tags": [],
+     "rank": 7,
+     "one_liner": "Run multiple Claude accounts at once"
+    },
+    {
+     "id": "3912d65ea660",
+     "section": "new_apps",
+     "title": "Molmo 3",
+     "url": "https://www.producthunt.com/products/allen-institute-of-artificial-intelligence",
+     "source": "Product Hunt",
+     "published": "2026-12-03T22:31:39-08:00",
+     "image": null,
+     "tags": [],
+     "rank": 8,
+     "one_liner": "Open 4B/8B vision-language models with 3D grounding"
+    },
+    {
+     "id": "51955a69b5a3",
+     "section": "new_apps",
+     "title": "Google Pillowfort",
+     "url": "https://www.producthunt.com/products/google",
+     "source": "Product Hunt",
+     "published": "2026-12-03T20:53:13-08:00",
+     "image": null,
+     "tags": [],
+     "rank": 9,
+     "one_liner": "Google's AI canvas to sketch, build and edit playable games"
+    },
+    {
+     "id": "c5142db0889f",
+     "section": "new_apps",
+     "title": "Qwen4-35B-A3B",
+     "url": "https://www.producthunt.com/products/qwen3",
+     "source": "Product Hunt",
+     "published": "2026-12-03T20:34:02-08:00",
+     "image": null,
+     "tags": [],
+     "rank": 10,
+     "one_liner": "The first open-weight Qwen4 model built for local setups"
+    }
+   ]
+  },
+  {
+   "id": "adoption",
+   "title": "국내 AI 도입 사례",
+   "cards": [
+    {
+     "id": "0468022da8bb",
+     "section": "adoption",
+     "title": "Slipper: 에이전트로 모바일 앱을 디버깅하고 테스트하기",
+     "url": "https://medium.com/daangn/slipper-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8%EB%A1%9C-%EB%AA%A8%EB%B0%94%EC%9D%BC-%EC%95%B1%EC%9D%84-%EB%94%94%EB%B2%84%EA%B9%85%ED%95%98%EA%B3%A0-%ED%85%8C%EC%8A%A4%ED%8A%B8%ED%95%98%EA%B8%B0-042a562b9938?source=rss----4505f82a2dbd---4",
+     "source": "당근 테크",
+     "published": "2026-11-30T07:26:54+00:00",
+     "image": "https://miro.medium.com/v2/resize:fit:1200/1*L8QaPl8E9t6J9oWf1OLYpw.png",
+     "tags": [],
+     "summary": [
+      "안녕하세요.",
+      "당근 모바일실 Luke( @HyeonseokGo )입니다.",
+      "모바일실은 당근 앱을 만드는 개발자와 PM, 디자이너를 위해 앱 빌드와 배포, 테스트 자동화 같은 개발 환경을 제공해요."
+     ],
+     "company": "당근 테크",
+     "lead": "안녕하세요. 당근 모바일실 Luke( @HyeonseokGo )입니다."
+    },
+    {
+     "id": "6c34d3344f21",
+     "section": "adoption",
+     "title": "운영자의 시간을 아끼는 AI 에이전트 2부 - MCP 부터 Agent 설계까지",
+     "url": "https://d2.naver.com/helloworld/5073599",
+     "source": "네이버 D2",
+     "published": "2026-11-25T07:01:41+00:00",
+     "image": "https://d2-serving.pstatic.net/v1/images?objectPath=d2%2FSMART_EDITOR%2Fthumbnail%2F2026%2F11%2F25%2F41d720ec-13dd-4429-a6a8-d3d9741133e1.png",
+     "tags": [],
+     "summary": [
+      "네이버 사내 기술 교류 행사인 NAVER Engineering Day 10th 에서 발표되었던 세션을 공개합니다.",
+      "​ 발표 내용 운영 문의가 들어오면 운영자는 로그와 메트릭, 과거 사례를 직접 살펴보고 답변해야 합니다.",
+      "업무 시간 밖에 들어온 문의는 첫 답변을 받기까지 약 13시간이 걸리기도 했습니다."
+     ],
+     "company": "네이버 D2",
+     "lead": "네이버 사내 기술 교류 행사인 NAVER Engineering Day 10th 에서 발표되었던 세션을 공개합니다. ​ 발표 내용 운영 문의가 들어오면 운영자는 로그와 메트릭, 과거 사례를 직접 살펴보고 답변해야 합니다."
+    }
+   ]
+  },
+  {
+   "id": "pm",
+   "title": "PM 실무",
+   "cards": [
+    {
+     "id": "7b997d14009c",
+     "section": "pm",
+     "title": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul (Founding Deployed SWE @ Serval)",
+     "url": "https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role",
+     "source": "Lenny's Newsletter",
+     "published": "2026-12-06T13:31:28+00:00",
+     "image": "https://substackcdn.com/image/fetch/$s_!J4k3!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F00ceb8ae-bf0e-4f78-aecc-e8043b32db0d_2048x2048.png",
+     "tags": [],
+     "summary": [
+      "Listen now (94 mins) | Jack Gaul on why forward deployed engineering is the fastest-growing role in tech"
+     ],
+     "author": "Lenny's Newsletter",
+     "org": "Lenny's Newsletter",
+     "points": [
+      "Listen now (94 mins) | Jack Gaul on why forward deployed engineering is the fastest-growing role in tech"
+     ]
+    },
+    {
+     "id": "3fb5e55cf48d",
+     "section": "pm",
+     "title": "🧠 Community Wisdom: Missing the joy of building, career growth vs. financial stability, making AI cartoons for your kids, partnering with PMs as a finance specialist, and more",
+     "url": "https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy",
+     "source": "Lenny's Newsletter",
+     "published": "2026-12-05T17:02:08+00:00",
+     "image": "https://substackcdn.com/image/fetch/$s_!KxHU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa1ca8352-9571-4b81-b041-52374176f4fc_2912x1456.png",
+     "tags": [],
+     "summary": [
+      "Community Wisdom 308"
+     ],
+     "author": "Lenny's Newsletter",
+     "org": "Lenny's Newsletter",
+     "points": [
+      "Community Wisdom 308"
+     ]
+    },
+    {
+     "id": "cf9351102f41",
+     "section": "pm",
+     "title": "Chs. 12 & 13: Managing Discovery Cycles & Showing Your Work",
+     "url": "https://www.producttalk.org/chs-12-13-managing-discovery-cycles-showing-your-work/",
+     "source": "Product Talk",
+     "published": "2026-11-30T14:00:00+00:00",
+     "image": "https://storage.ghost.io/c/57/9b/579b6dca-f48a-4307-844f-f0533595d058/content/images/2026/11/book_transparent_shadow--medium-1.webp",
+     "tags": [],
+     "summary": [
+      "Continuous Discovery Habits turns five this year.",
+      "And to celebrate we are reading the book together.",
+      "Each month, I am releasing an in-depth reading guide that includes: The chapters we will be reading A preview of the most important concepts we'll be learning about Short videos you"
+     ],
+     "author": "Product Talk",
+     "org": "Product Talk",
+     "points": [
+      "Continuous Discovery Habits turns five this year.",
+      "And to celebrate we are reading the book together.",
+      "Each month, I am releasing an in-depth reading guide that includes: The chapters we will be reading A preview of the most important concepts we'll be learning about Short videos you"
+     ]
+    }
+   ]
+  }
+ ]
+}

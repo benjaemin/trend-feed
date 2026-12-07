@@ -1,0 +1,6 @@
+requests
+feedparser
+python-dateutil
+trafilatura
+pytest
+pyyaml

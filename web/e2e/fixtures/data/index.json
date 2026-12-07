@@ -1,0 +1,281 @@
+[
+ {
+  "id": "b-p-d9ec16d1",
+  "date": "2026-12-06",
+  "section": "reading",
+  "title": "서비스 기획은 어떻게 시작해야 할까?",
+  "source": "요즘IT",
+  "tags": [],
+  "text": "시장 이해부터 핵심 기능 정의까지 기획 시작법 기획 전체 흐름"
+ },
+ {
+  "id": "773865e5bdac",
+  "date": "2026-12-06",
+  "section": "reading",
+  "title": "에이전트 하네스 비쥬얼 가이드",
+  "source": "서핏",
+  "tags": [],
+  "text": "AI 에이전트: 루프, 플래닝, 멀티 에이전트"
+ },
+ {
+  "id": "c407319bae08",
+  "date": "2026-12-06",
+  "section": "ai",
+  "title": "에이전트 메모리의 쓰라린 교훈",
+  "source": "긱뉴스",
+  "tags": [],
+  "text": "에이전트가 원본 이벤트 로그를 SQL과 전문 검색으로 직접 탐색 하는 방식이 주요 메모리 벤치마크에서 전용 메모리 시스템과 대등하거나 더 나은 결과를 냄 DolphinBench에서 동일한 GPT-5.6 Luna를 사용한 원본 로그 방식은 정확도 85.7%, 비용 4.73달러 로, Graphon의 84.0%, 11.84달러보다 높은 정확도와 낮은 비용을 기록함 모델 역량이 높아질수록 로그 검색 성능도 개선됐으며, 작업 사이에 위키를 정리하는 방식은 작은 모델에는 도움이 됐지만 가장 강력한 모델에서는 추가 이득이 없었음 핵심은 미래 질문을 예상해 정보를 미리 …"
+ },
+ {
+  "id": "f9c8f6bb2c9b",
+  "date": "2026-12-06",
+  "section": "ai",
+  "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+  "source": "The Verge AI",
+  "tags": [],
+  "text": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard […]"
+ },
+ {
+  "id": "03ab832ce195",
+  "date": "2026-12-06",
+  "section": "ai",
+  "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+  "source": "TechCrunch AI",
+  "tags": [],
+  "text": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies."
+ },
+ {
+  "id": "aa094c677227",
+  "date": "2026-12-06",
+  "section": "ai",
+  "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+  "source": "The Verge AI",
+  "tags": [],
+  "text": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to […]"
+ },
+ {
+  "id": "ad0bab3d154f",
+  "date": "2026-12-06",
+  "section": "ai",
+  "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+  "source": "TechCrunch AI",
+  "tags": [],
+  "text": "YouTube stopped short of removing or fully demonetizing AI-generated music."
+ },
+ {
+  "id": "819f28e69b8a",
+  "date": "2026-12-06",
+  "section": "ai",
+  "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+  "source": "OpenAI",
+  "tags": [],
+  "text": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected."
+ },
+ {
+  "id": "9d2088865661",
+  "date": "2026-12-06",
+  "section": "ai",
+  "title": "Expanding AI access for California’s public servants",
+  "source": "OpenAI",
+  "tags": [],
+  "text": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
+ },
+ {
+  "id": "29e2b5e9b5f1",
+  "date": "2026-12-06",
+  "section": "ai",
+  "title": "오픈AI, 연환산 매출 500억달러서 두달째 정체...전망치 20% 하회",
+  "source": "AI타임스",
+  "tags": [],
+  "text": "오픈AI의 연환산 매출이 두달째 사실상 제자리걸음을 하며 내부 전망치를 크게 밑돈 것으로 알려졌다. 최신 모델인 'GPT-6.2'의 시장 반응이 기대에 미치지 못한 데다 최근 투자 유치 목표까지 축소, 내년 기업공개(IPO)를 앞두고 재무 부담이 커지고 있다.월스트리트저널(WSJ)은 3일(현지시간) 소식통을 인용, 오픈AI의 11월 말 기준 연환산 매출이 500억달러(약 66조원)로 두달 전과 거의 같은 수준이라고 보도했다. 이는 4분기 내부 전망치를 20% 가까이 밑도는 수치다.사라 프라이어 오픈AI 최고재무책임자(CFO)는 지난"
+ },
+ {
+  "id": "36034b3a3ef5",
+  "date": "2026-12-06",
+  "section": "app_update",
+  "title": "Apple Watch SE 3 vs Series 12: Which should you buy this holiday season",
+  "source": "9to5Mac",
+  "tags": [],
+  "text": "The holiday shopping season is here, and Apple Watch is always a popular gift. Apple’s lineup includes the affordable Apple Watch SE 3 and the more advanced Apple Watch Series 12. Here’s how those two Apple Watch models stack up… Apple Watch SE 3 GPS 40mm: from $199 (Reg."
+ },
+ {
+  "id": "b68409c2c496",
+  "date": "2026-12-06",
+  "section": "app_update",
+  "title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
+  "source": "The Verge",
+  "tags": [],
+  "text": "From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be offset a bit by Windows 11. Windows is fine, and still necessary for some apps and games, but it wastes no time hard-selling you on Microsoft services, […]"
+ },
+ {
+  "id": "fb2cc0a3a07e",
+  "date": "2026-12-06",
+  "section": "app_update",
+  "title": "AirPods Pro 3 return to $149 ($100 off), AirPods 5 drop even lower to $89",
+  "source": "9to5Mac",
+  "tags": [],
+  "text": "The Black Friday deals on AirPods aren’t slowing down. Today, AirPods Pro 3 have returned to their all-time low pricing at $149 , an incredible $100 off their usual price. Meanwhile, after dropping below $100 for the first time ever a few days ago, AirPods 5 are now down to $89 ."
+ },
+ {
+  "id": "43fd9c9978f8",
+  "date": "2026-12-06",
+  "section": "app_update",
+  "title": "There are too many yearly app recaps",
+  "source": "The Verge",
+  "tags": [],
+  "text": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on tech trends, follow Emma Roth. The Stepback arrives in our subscribers' inboxes at 8AM ET."
+ },
+ {
+  "id": "cc8269588285",
+  "date": "2026-12-06",
+  "section": "app_update",
+  "title": "[AGF 2026] 서브컬처 대중화 업고 성장한 AGF, 앞으로는",
+  "source": "바이라인네트워크",
+  "tags": [],
+  "text": "서브컬처가 대중문화로 영역을 넓혀가면서 국내 최대 애니메이션 게임 축제 ‘AGF’ 위상도 달라지고 있다. 애니메이션과 게임을 중심으로 성장해 온 AGF는 이제 웹툰, 음악, 버추얼 등 다양한 콘텐츠를 아우르는 행사로 거듭나는 중이다. 이에 AGF조직위원회는 깊이 몰입할 수 있는 기존 서브컬처 콘텐츠를 기반으로 대중성과 산업적 가치를 함께 높여갈 계획이다."
+ },
+ {
+  "id": "6837082ad86e",
+  "date": "2026-12-06",
+  "section": "app_update",
+  "title": "8 more iPhone Duo apps that put its foldable screen to good use",
+  "source": "TechCrunch Apps",
+  "tags": [],
+  "text": "With 400,000 apps now optimized for the iPhone Duo, indie developers continue to surprise us with creative uses for Apple's foldable."
+ },
+ {
+  "id": "61aca66540e4",
+  "date": "2026-12-06",
+  "section": "new_apps",
+  "title": "Spyfolio",
+  "source": "Product Hunt",
+  "tags": [],
+  "text": "SaaS competitor analysis with 48-hour email updates"
+ },
+ {
+  "id": "f4699beda30c",
+  "date": "2026-12-06",
+  "section": "new_apps",
+  "title": "Naksa",
+  "source": "Product Hunt",
+  "tags": [],
+  "text": "Free self-hostable PDF signing, whiteboard & diagram studio"
+ },
+ {
+  "id": "403890ce944b",
+  "date": "2026-12-06",
+  "section": "new_apps",
+  "title": "Quantum Guard for Mac",
+  "source": "Product Hunt",
+  "tags": [],
+  "text": "Find and fix the post-quantum gaps on your Mac"
+ },
+ {
+  "id": "60ab940152b0",
+  "date": "2026-12-06",
+  "section": "new_apps",
+  "title": "Lineage",
+  "source": "Product Hunt",
+  "tags": [],
+  "text": "git log --graph for research papers"
+ },
+ {
+  "id": "53a3b587c2b2",
+  "date": "2026-12-06",
+  "section": "new_apps",
+  "title": "Rex by Superlogical",
+  "source": "Product Hunt",
+  "tags": [],
+  "text": "The magical, modern terminal"
+ },
+ {
+  "id": "4de04e53df76",
+  "date": "2026-12-06",
+  "section": "new_apps",
+  "title": "PandaProbe",
+  "source": "Product Hunt",
+  "tags": [],
+  "text": "Help your agents make fewer mistakes."
+ },
+ {
+  "id": "2a50fff773cd",
+  "date": "2026-12-06",
+  "section": "new_apps",
+  "title": "Personae",
+  "source": "Product Hunt",
+  "tags": [],
+  "text": "Run multiple Claude accounts at once"
+ },
+ {
+  "id": "3912d65ea660",
+  "date": "2026-12-06",
+  "section": "new_apps",
+  "title": "Molmo 3",
+  "source": "Product Hunt",
+  "tags": [],
+  "text": "Open 4B/8B vision-language models with 3D grounding"
+ },
+ {
+  "id": "51955a69b5a3",
+  "date": "2026-12-06",
+  "section": "new_apps",
+  "title": "Google Pillowfort",
+  "source": "Product Hunt",
+  "tags": [],
+  "text": "Google's AI canvas to sketch, build and edit playable games"
+ },
+ {
+  "id": "c5142db0889f",
+  "date": "2026-12-06",
+  "section": "new_apps",
+  "title": "Qwen4-35B-A3B",
+  "source": "Product Hunt",
+  "tags": [],
+  "text": "The first open-weight Qwen4 model built for local setups"
+ },
+ {
+  "id": "0468022da8bb",
+  "date": "2026-12-06",
+  "section": "adoption",
+  "title": "Slipper: 에이전트로 모바일 앱을 디버깅하고 테스트하기",
+  "source": "당근 테크",
+  "tags": [],
+  "text": "안녕하세요. 당근 모바일실 Luke( @HyeonseokGo )입니다. 모바일실은 당근 앱을 만드는 개발자와 PM, 디자이너를 위해 앱 빌드와 배포, 테스트 자동화 같은 개발 환경을 제공해요. 당근 테크 안녕하세요. 당근 모바일실 Luke( @HyeonseokGo )입니다."
+ },
+ {
+  "id": "6c34d3344f21",
+  "date": "2026-12-06",
+  "section": "adoption",
+  "title": "운영자의 시간을 아끼는 AI 에이전트 2부 - MCP 부터 Agent 설계까지",
+  "source": "네이버 D2",
+  "tags": [],
+  "text": "네이버 사내 기술 교류 행사인 NAVER Engineering Day 10th 에서 발표되었던 세션을 공개합니다. ​ 발표 내용 운영 문의가 들어오면 운영자는 로그와 메트릭, 과거 사례를 직접 살펴보고 답변해야 합니다. 업무 시간 밖에 들어온 문의는 첫 답변을 받기까지 약 13시간이 걸리기도 했습니다. 네이버 D2 네이버 사내 기술 교류 행사인 NAVER Engineering Day 10th 에서 발표되었던 세션을 공개합니다. ​ 발표 내용 운영 문의가 들어오면 운영자는 로그와 메트릭, 과거 사례를 직접 살펴보고 답변해야 합니다."
+ },
+ {
+  "id": "7b997d14009c",
+  "date": "2026-12-06",
+  "section": "pm",
+  "title": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul (Founding Deployed SWE @ Serval)",
+  "source": "Lenny's Newsletter",
+  "tags": [],
+  "text": "Listen now (94 mins) | Jack Gaul on why forward deployed engineering is the fastest-growing role in tech Listen now (94 mins) | Jack Gaul on why forward deployed engineering is the fastest-growing role in tech"
+ },
+ {
+  "id": "3fb5e55cf48d",
+  "date": "2026-12-06",
+  "section": "pm",
+  "title": "🧠 Community Wisdom: Missing the joy of building, career growth vs. financial stability, making AI cartoons for your kids, partnering with PMs as a finance specialist, and more",
+  "source": "Lenny's Newsletter",
+  "tags": [],
+  "text": "Community Wisdom 308 Community Wisdom 308"
+ },
+ {
+  "id": "cf9351102f41",
+  "date": "2026-12-06",
+  "section": "pm",
+  "title": "Chs. 12 & 13: Managing Discovery Cycles & Showing Your Work",
+  "source": "Product Talk",
+  "tags": [],
+  "text": "Continuous Discovery Habits turns five this year. And to celebrate we are reading the book together. Each month, I am releasing an in-depth reading guide that includes: The chapters we will be reading A preview of the most important concepts we'll be learning about Short videos you Continuous Discovery Habits turns five this year. And to celebrate we are reading the book together. Each month, I am releasing an in-depth reading guide that includes: The chapters we will be reading A preview of the most important concepts we'll be learning about Short videos you"
+ }
+]

@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-05T21:00:00Z",
+  "try_today": {
+    "name": "리캡",
+    "icon": "https://recap.example.com/icon.png",
+    "reason": "오늘 회의가 있다면 녹음을 올려 액션 아이템 정리를 직접 확인해 볼 만하다.",
+    "link": "https://recap.example.com/ko",
+    "card_id": "99eccc19edaa"
+  },
+  "sections": [
+    {
+      "id": "ai",
+      "title": "AI 트렌드",
+      "cards": [
+        {
+          "id": "c81320cad65e",
+          "section": "ai",
+          "title": "OpenAI가 GPT-5.5 업데이트로 긴 문서 요약 정확도를 높였다",
+          "url": "https://openai.com/index/gpt-5-5-update",
+          "source": "OpenAI 블로그",
+          "published": "2026-12-05T09:00:00+09:00",
+          "image": "https://openai.com/images/gpt-5-5.jpg",
+          "tags": [
+            "OpenAI",
+            "LLM"
+          ],
+          "summary": [
+            "OpenAI가 GPT-5.5 업데이트를 공개했다.",
+            "긴 문서 요약과 표 해석 정확도가 올랐다.",
+            "API 가격은 기존과 같게 유지했다."
+          ],
+          "why": "긴 보고서를 자주 다루는 기획 업무에서 검토 시간이 줄어든다.",
+          "terms": [
+            {
+              "term": "컨텍스트 윈도우",
+              "desc": "모델이 한 번에 읽을 수 있는 글의 길이"
+            }
+          ]
+        },
+        {
+          "id": "b24e62c3557b",
+          "section": "ai",
+          "title": "구글이 Gemini 앱에 대화형 일정 정리 기능을 넣었다",
+          "url": "https://blog.google/products/gemini/gemini-app-planner-december",
+          "source": "Google 블로그",
+          "published": "2026-12-04T22:30:00+09:00",
+          "image": null,
+          "tags": [
+            "Google",
+            "Gemini"
+          ],
+          "summary": [
+            "구글이 Gemini 앱에 일정 정리 기능을 추가했다.",
+            "대화로 할 일과 약속을 묶어 준다.",
+            "안드로이드와 iOS에 순차 배포한다."
+          ],
+          "why": "개인 비서형 AI가 일상 앱 안으로 들어오는 흐름을 보여 준다.",
+          "terms": [
+            {
+              "term": "에이전트",
+              "desc": "사용자 대신 여러 단계 작업을 수행하는 AI"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "app_update",
+      "title": "앱 새 기능",
+      "cards": [
+        {
+          "id": "93dc0f1493bf",
+          "section": "app_update",
+          "title": "노션이 모바일 앱에 음성 메모 요약 기능을 추가했다",
+          "url": "https://www.notion.com/releases/2026-12-03",
+          "source": "Notion 릴리스 노트",
+          "published": "2026-12-03T10:00:00+09:00",
+          "image": null,
+          "tags": [
+            "Notion",
+            "생산성"
+          ],
+          "summary": [
+            "노션 모바일 앱에 음성 메모 요약이 생겼다.",
+            "녹음 후 핵심 3줄과 할 일을 뽑아 준다.",
+            "유료 요금제 사용자부터 쓸 수 있다."
+          ],
+          "changed": "음성 녹음 후 자동 요약과 할 일 추출",
+          "tech": "온디바이스 음성 인식 + 클라우드 LLM 요약",
+          "domain": "생산성"
+        },
+        {
+          "id": "027a9219c6ee",
+          "section": "app_update",
+          "title": "카카오톡이 AI 대화 요약 기능을 단체방에 확대했다",
+          "url": "https://www.kakaocorp.com/page/detail/11500",
+          "source": "카카오 뉴스룸",
+          "published": "2026-12-02T11:00:00+09:00",
+          "image": null,
+          "tags": [
+            "카카오",
+            "메신저"
+          ],
+          "summary": [
+            "카카오톡이 단체방 대화 요약을 확대했다.",
+            "안 읽은 대화를 한눈에 정리해 준다.",
+            "iOS 최신 버전에서 먼저 적용된다."
+          ],
+          "changed": "안 읽은 단체방 대화 요약 제공",
+          "tech": "서버 측 LLM 요약",
+          "domain": "메신저"
+        }
+      ]
+    },
+    {
+      "id": "new_apps",
+      "title": "요즘 뜨는 신규 앱",
+      "cards": [
+        {
+          "id": "99eccc19edaa",
+          "section": "new_apps",
+          "title": "리캡이 회의 녹음을 한국어 액션 아이템으로 바꾸는 앱을 출시했다",
+          "url": "https://recap.example.com/ko",
+          "source": "프로덕트헌트",
+          "published": "2026-12-05T16:00:00+09:00",
+          "image": null,
+          "tags": [
+            "회의",
+            "생산성"
+          ],
+          "rank": 1,
+          "icon": "https://recap.example.com/icon.png",
+          "one_liner": "회의 녹음을 올리면 담당자별 할 일을 정리해 준다.",
+          "why_hot": "출시 이틀 만에 프로덕트헌트 일간 1위에 올랐다."
+        },
+        {
+          "id": "19ae70a84eff",
+          "section": "new_apps",
+          "title": "모닝루프가 AI 아침 루틴 코치 앱을 앱스토어에 공개했다",
+          "url": "https://apps.apple.com/kr/app/morningloop/id6740000001",
+          "source": "앱스토어",
+          "published": "2026-12-04T09:00:00+09:00",
+          "image": null,
+          "tags": [
+            "건강",
+            "루틴"
+          ],
+          "rank": 2,
+          "icon": null,
+          "one_liner": "수면과 일정에 맞춰 아침 루틴을 짜 주는 코치 앱이다.",
+          "why_hot": "국내 앱스토어 건강 부문 신규 상위권에 올랐다."
+        }
+      ]
+    },
+    {
+      "id": "adoption",
+      "title": "국내 AI 도입 사례",
+      "cards": [
+        {
+          "id": "8205f487a510",
+          "section": "adoption",
+          "title": "네이버가 사내 업무에 에이전트형 AI를 전면 도입했다",
+          "url": "https://news.naver.example.com/article/adoption-1",
+          "source": "전자신문",
+          "published": "2026-12-03T08:00:00+09:00",
+          "image": null,
+          "tags": [
+            "네이버",
+            "에이전트"
+          ],
+          "company": "네이버",
+          "problem": "문서 검색과 보고서 초안 작성에 시간이 많이 들었다.",
+          "result": "사내 문서 작성 시간이 평균 30% 줄었다고 밝혔다.",
+          "lead": "네이버가 전 직원 대상으로 에이전트형 AI 업무 도구를 도입했다.",
+          "tech": "자체 LLM + 사내 문서 검색(RAG)"
+        }
+      ]
+    },
+    {
+      "id": "pm",
+      "title": "PM 실무",
+      "cards": [
+        {
+          "id": "d36eca6210b3",
+          "section": "pm",
+          "title": "토스 PM이 AI 기능 출시 전 평가 기준 5가지를 공개했다",
+          "url": "https://toss.tech/article/ai-feature-eval",
+          "source": "토스 기술 블로그",
+          "published": "2026-12-02T09:00:00+09:00",
+          "image": null,
+          "tags": [
+            "PM",
+            "평가"
+          ],
+          "author": "김민준",
+          "org": "토스",
+          "points": [
+            "정답 기준을 먼저 정한다.",
+            "실패 사례 50개를 모아 회귀 테스트로 쓴다.",
+            "비용과 지연 시간을 지표에 넣는다."
+          ]
+        }
+      ]
+    }
+  ]
+}
