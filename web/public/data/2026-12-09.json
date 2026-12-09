@@ -1,0 +1,448 @@
+{
+ "date": "2026-12-09",
+ "generated_at": "2026-12-09T05:19:07Z",
+ "try_today": {
+  "name": "냅냅(nap nap)",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e7/44/31/e7443172-79f2-6ef8-8274-fd7e5e69e54f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+  "reason": "앱스토어에 새로 나온 라이프스타일 앱이에요. 신경 꺼도 모든걸 누리는 새로운 통신 nap nap.",
+  "link": "https://apps.apple.com/kr/app/%EB%83%85%EB%83%85-nap-nap/id6806894861",
+  "card_id": "82c91fc9a84e"
+ },
+ "sections": [
+  {
+   "id": "reading",
+   "title": "오늘의 읽을거리",
+   "cards": [
+    {
+     "id": "b-a-0150ebcf",
+     "section": "reading",
+     "title": "03. PM은 LLM을 어디까지 이해해야 할까?",
+     "url": "https://brunch.co.kr/@ywkim36/202",
+     "source": "브런치",
+     "published": "2026-08",
+     "image": null,
+     "tags": [],
+     "kind": "basic",
+     "track": "AI",
+     "topic": "LLM 기본: 토큰, 컨텍스트 윈도우, temperature",
+     "topic_no": 1,
+     "topic_total": 18,
+     "learn": "토큰·컨텍스트·temperature와 제품 판단"
+    },
+    {
+     "id": "a55ee852a688",
+     "section": "reading",
+     "title": "에이전트, 개념부터 같이 정리해봐요 — 워크플로와 하네스, 도구",
+     "url": "https://surfit.io/link/EA7RW?from=rss",
+     "source": "서핏",
+     "published": "2026-12-09T05:24:03+09:00",
+     "image": null,
+     "tags": [],
+     "kind": "fresh",
+     "track": "AI",
+     "topic": "AI 에이전트: 루프, 플래닝, 멀티 에이전트"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI 트렌드",
+   "cards": [
+    {
+     "id": "617a72349b78",
+     "section": "ai",
+     "title": "구글, '제미나이 4' 고성능 모델 API 가격 두 배로 인상",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218203",
+     "source": "AI타임스",
+     "published": "2026-12-08T12:06:41+09:00",
+     "image": "https://cdn.aitimes.com/news/photo/202612/218203_222690_1122.jpg",
+     "tags": [],
+     "summary": [
+      "구글이 고성능 AI 모델 '제미나이 4 카본'과 '제미나이 4 아르곤'의 출시 기념 할인 혜택을 종료하며 API 이용 가격을 두 배로 인상했다.",
+      "가격 경쟁력을 앞세워 개발자 및 기업 시장에서 입지를 넓혀 온 구글의 상승세에 이번 조치가 어떤 영향을 미칠지 주목된다."
+     ]
+    },
+    {
+     "id": "e2fb32097f22",
+     "section": "ai",
+     "title": "iHW, 'AA 건전지로 구동' 저전력 뉴로모픽 AI 반도체 개발",
+     "url": "https://zdnet.co.kr/view/?no=20261209094724",
+     "source": "ZDNet Korea",
+     "published": "2026-12-09T10:57:03+09:00",
+     "image": "https://image.zdnet.co.kr/2026/12/09/613fed399f673a342b03ee0b2e985c71.jpg",
+     "tags": [],
+     "summary": [
+      "초저전력 인공지능(AI) 반도체 스타트업 iHW가 사람 뇌 구조를 모방한 뉴로모픽 기술을 적용해 일반 AA 건전지로 작동할 수 있는 초저전력 AI 반도체를 선보였다.",
+      "iHW는 뇌의 신경세포 연결 부위인 시냅스 구조를 비휘발성 메모리로 구현한 초저전력 AI 반도체 '인퍼트론(INFERTRON)'을 개발했다고 9일 밝혔다."
+     ]
+    },
+    {
+     "id": "a57d5fc1c22b",
+     "section": "ai",
+     "title": "구글, '나노 바나나 3' 출시…이미지 생성 넘어 전문 편집 도구로",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218235",
+     "source": "AI타임스",
+     "published": "2026-12-09T05:52:41+09:00",
+     "image": "https://cdn.aitimes.com/news/photo/202612/218235_222734_439.png",
+     "tags": [],
+     "summary": [
+      "구글이 정밀 편집 능력을 강화한 차세대 이미지 생성 AI 모델 '나노 바나나 3(Nano Banana 3)'를 출시했다.",
+      "이미지의 특정 부분만 수정하거나 개별 요소로 분리해 편집할 수 있도록 해, 어도비 포토샵 등 전문 디자인 소프트웨어의 영역까지 파고들었다.",
+      "구글은 8일(현지시간) 공식 블로그를 통해 나노 바나나 3를 공개하며 \"지금까지 개발한 이미지 모델 중 가장 뛰어나고 정밀한 모델\"이라고 소개했다."
+     ]
+    },
+    {
+     "id": "7738dca45460",
+     "section": "ai",
+     "title": "7개월 만에 몸값 3배 뛴 AI 코딩 괴물…'데빈' 개발사 코그니션, 4조 원 잭팟",
+     "url": "https://www.aipostkorea.com/news/articleView.html?idxno=13453",
+     "source": "AI포스트",
+     "published": "2026-12-04T18:37:49+09:00",
+     "image": "https://cdn.aipostkorea.com/news/photo/202612/13453_24359_3647.png",
+     "tags": [],
+     "summary": [
+      "실리콘밸리의 자본 시계가 인공지능(AI) 코딩 에이전트 앞에서 다시 한번 상식을 깨뜨렸다.",
+      "최초의 자율형 소프트웨어 엔지니어 '데빈(Devin)'을 개발한 샌프란시스코 기반 스타트업 코그니션(Cognition)은 기업가치 780억 달러를 평가받으며 30억 달러(약 4조 원) 이상의 신규 투자를 유치했다고 공식 발표했다."
+     ]
+    },
+    {
+     "id": "e3c2313efe6c",
+     "section": "ai",
+     "title": "아마존, '에르고'로 기업용 AI 참전…\"1조 1,000억 파라미터 오픈웨이트 첫 공개\"",
+     "url": "https://www.aipostkorea.com/news/articleView.html?idxno=13443",
+     "source": "AI포스트",
+     "published": "2026-12-03T16:01:23+09:00",
+     "image": "https://cdn.aipostkorea.com/news/photo/202612/13443_24339_5951.png",
+     "tags": [],
+     "summary": [
+      "클라우드 거인 아마존이 자체 개발한 최초의 오픈웨이트(Open-weight) 인공지능(AI) 모델을 내놓으며 기업용 에이전트 시장에 본격 참전했다.",
+      "총 1조 1,000억 개의 매개변수를 품은 '에르고(Ergo)'는 장시간 이어지는 복합 과업과 소프트웨어 엔지니어링·AI 에이전트 워크플로우에 맞춰 설계된 모델로, 아마존웹서비스(AWS) 자체 칩과의 긴밀한 결합을 앞세워 속도와 비용, 데이터 통제권을 동시에 겨냥했다."
+     ]
+    },
+    {
+     "id": "eac0b60afc13",
+     "section": "ai",
+     "title": "Ask GN: ai 사용하실 때(특히 코딩 특화 모델) 가이드를 어떻게, 얼마나 활용하시는지 궁금합니다.",
+     "url": "https://news.hada.io/topic?id=38651&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "source": "긱뉴스",
+     "published": "2026-12-09T13:09:10+09:00",
+     "image": null,
+     "tags": [],
+     "summary": [
+      "이게...각 개인의 노하우를 묻는 거라서 좀 조심스럽긴 합니다만 다른 분들의 생각이나 대안이 궁금해서 질문 올립니다.",
+      "최근에 클로드 코드를 사용하면서 계속 제 머리속에 남는 고민 같은 게 생겼거든요.",
+      "'규칙을 더 빡빡하게 만들어서 모델의 행동에 더 강한 제약을 가하는 방식으로 예측 가능성을 높여야 하나, 아니면 확 풀어서 최대한 할 수 있는 걸 다 하게 만든 후에 결과물을 재조정하는 과정을 반복해야 하나' 하는 고민이요."
+     ]
+    },
+    {
+     "id": "7423bcbc78d4",
+     "section": "ai",
+     "title": "GPU 절반도 못 쓰는데 또 투자…AI 시대 기업 전략 바뀌어야",
+     "url": "https://zdnet.co.kr/view/?no=20261209121947",
+     "source": "ZDNet Korea",
+     "published": "2026-12-09T12:20:55+09:00",
+     "image": "https://image.zdnet.co.kr/2026/12/09/f7ef93a14c8c8bae0cc44649c0aa2bef.jpg",
+     "tags": [],
+     "summary": [
+      "그래픽처리장치(GPU)를 운영하는 미국 기업의 57%는 보유한 GPU 가동률이 절반 이하인 것으로 나타났다.",
+      "그런데도 전체 응답 기업 중 56%는 내년 신규 인공지능(AI) 컴퓨팅 플랫폼 도입을 계획하고 있다.",
+      "AI 에이전트 시대를 대비해 기업들이 기술 도입과 투자 확대에 앞서 인프라와 업무 운영 체계부터 재점검해야 한다는 지적이다."
+     ]
+    },
+    {
+     "id": "d0917a40199f",
+     "section": "ai",
+     "title": "OpenAI, AI로 Exchange·SharePoint 공통 취약점의 영향 범위를 분석하고 공동 대응한 사례 공개",
+     "url": "https://news.hada.io/topic?id=38645&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "source": "긱뉴스",
+     "published": "2026-12-09T11:02:47+09:00",
+     "image": null,
+     "tags": [],
+     "summary": [
+      "Searchlight Cyber 연구원 Adam Kues가 Codex와 OpenAI의 Daybreak 모델을 써서, Microsoft Exchange Server와 SharePoint Server가 함께 쓰는 Windows용 .NET 소프트웨어에서 여러 논리 결함이 이어진 취약점 체인을 발견함 같은 코드를 공유해도 제품마다 쓰는 방식이 달라, 한 제품이 취약하다는 확인만으로는 다른 제품의 위험을 거의 알 수 없었음 여러 버전 설치·설정, 버전별 동작 비교, 영향받는 버전과 설정 확인 같은 조사 작업을 AI가 맡을 수 있는 영역으로 제시 OpenAI는 Codex로 두 제품의 바이너리를 분석하고, 자사 소유 …"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "app_update",
+   "title": "앱 새 기능",
+   "cards": [
+    {
+     "id": "eb0922583593",
+     "section": "app_update",
+     "title": "포트나이트 리눅스 서비스 출시의 기술적 의미",
+     "url": "https://byline.network/2026/12/8-558/",
+     "source": "바이라인네트워크",
+     "published": "2026-12-08T07:30:28+00:00",
+     "image": "https://cdn.byline.network/wp-content/uploads/2026/12/linux-fortnite.jpg",
+     "tags": [],
+     "summary": [
+      "에픽게임즈가 포트나이트의 리눅스 베타 버전을 출시했다.",
+      "특히 리눅스 운영체제의 내장 보안 기능을 활용해 온라인 게임의 부정행위를 방지하는 기술을 구현했는데, 별도의 커널 드라이버 설치 없이 게임 프로세스를 보호하고 운영체제의 무결성을 검증한다는 점에서 의미있다.",
+      "서버에서 신뢰하기 어려웠던 리눅스 게임 클라이언트의 보안 문제를 하드웨어와 운영체제, 애플리케이션에 걸친 다층적 보안 체계로 해결하는 접근법이다."
+     ],
+     "changed": "지난 2일 에픽게임즈는 리눅스용 이지안티치트(Easy Anti-Cheat, EAC) v2를 출시하고, 온라인 게임 ‘포트나이트’의 리눅스 지원을 베타로 시작했다."
+    },
+    {
+     "id": "c8c9d2d07703",
+     "section": "app_update",
+     "title": "챗GPT에 상품 광고 띄운다…카페24, AI 마케팅 지원",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5IUVdsWERPR3R3OHVOaWtqVkJiRF82Wk9kWS11RnZIbDNVT3V1T0d5RzJDd2ZpSkN0bVptRHl0X0pyMWlQU3RHM1R5a09UM0NLd1ZUbVNURUFNeHVmcktHOFpjQjA?oc=5",
+     "source": "서울경제TV",
+     "published": "2026-12-09T02:45:33+00:00",
+     "image": null,
+     "tags": [],
+     "summary": []
+    },
+    {
+     "id": "1030efc49d45",
+     "section": "app_update",
+     "title": "카카오톡 \"모르는 사람 단톡방 초대에 거절 가능\"",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFByRXlGOGE2V1MwUHFQTFM1TjlnLXNGUm9Jb1M5VGxnQjFqV0hiT1lib2tpV0M3S3J5MmlwVERkanJSeXVFOWJrUmR5TVJXbktGNUtBTw?oc=5",
+     "source": "JTBC",
+     "published": "2026-12-08T23:48:32+00:00",
+     "image": null,
+     "tags": [],
+     "summary": []
+    },
+    {
+     "id": "4c4ba877fcae",
+     "section": "app_update",
+     "title": "챗GPT 모바일 앱 전면 개편…하단 메뉴 직접 꾸미고 '워크·닷츠' 활용도 높인다",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE16dTBPVjJPYlBKRjUtbDNhOEdDbEJURlVNbGg2bFJ3ZUdNeFF2NXVEaTViSF9TM1ZSYnYtUGJmQmZFRERHRlo2YnU0enloX2dhTW5FSEtXTzhydjJKbHhBa0RiMjJCeURVVW5FVVZHa2NuWU0?oc=5",
+     "source": "디지털투데이",
+     "published": "2026-12-08T01:19:28+00:00",
+     "image": null,
+     "tags": [],
+     "summary": []
+    },
+    {
+     "id": "5d91edfc74e4",
+     "section": "app_update",
+     "title": "구글 레코더 음악 생성 기능, 제미나이로 이관",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE13RXRKZFlfbHRWVmJxU0lrVnNYaEVRR18xaExKLWhILTNNMm0xUXV6ZFhNclZZaEVBR0plOHZCcXBQVzhLbFR5Wnd4eTd0clJmR2ZPQklCNy1KMG9KZUM1dk1NZHpMa3VRX1JfU002UnY?oc=5",
+     "source": "디지털포커스",
+     "published": "2026-12-07T23:31:05+00:00",
+     "image": null,
+     "tags": [],
+     "summary": []
+    }
+   ]
+  },
+  {
+   "id": "new_apps",
+   "title": "요즘 뜨는 신규 앱",
+   "cards": [
+    {
+     "id": "82c91fc9a84e",
+     "section": "new_apps",
+     "title": "냅냅(nap nap)",
+     "url": "https://apps.apple.com/kr/app/%EB%83%85%EB%83%85-nap-nap/id6806894861",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/12/35/86/1235868a-e55e-593f-4cec-a2faa167be90/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 1,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e7/44/31/e7443172-79f2-6ef8-8274-fd7e5e69e54f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+     "one_liner": "신경 꺼도 모든걸 누리는 새로운 통신 nap nap.",
+     "trend": "새로 나온 앱",
+     "genre": "라이프스타일"
+    },
+    {
+     "id": "a565c0a866e7",
+     "section": "new_apps",
+     "title": "키링 - 나만의 비서",
+     "url": "https://apps.apple.com/kr/app/%ED%82%A4%EB%A7%81-%EB%82%98%EB%A7%8C%EC%9D%98-%EB%B9%84%EC%84%9C/id6829167734",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2c/b4/04/2cb404e1-357a-781e-9b0a-34d7efc578d8/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 2,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b2/ce/72/b2ce72f7-3e08-e3ae-9b46-925dd9cdff4e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+     "one_liner": "해야 하는데 자꾸 미루게 되는 일, 키링이 대신 해 드려요.",
+     "trend": "새로 나온 앱",
+     "genre": "생산성"
+    },
+    {
+     "id": "06f5a22859d1",
+     "section": "new_apps",
+     "title": "토스 비즈니스",
+     "url": "https://apps.apple.com/kr/app/%ED%86%A0%EC%8A%A4-%EB%B9%84%EC%A6%88%EB%8B%88%EC%8A%A4/id6755060860",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/66/07/d2/6607d213-798f-fdb7-5648-5b48267f548d/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 3,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/aa/0e/54/aa0e54ea-6bcc-9bdc-6e39-9a00244fad8e/AppIcon-0-0-1x_U007ephone-0-1-85-220.jpeg/512x512bb.jpg",
+     "one_liner": "토스플레이스, 토스애즈, 토스쇼핑, 서비스를 이용하려면 비즈니스 앱을 설치해야 해요.",
+     "trend": "새로 나온 앱",
+     "genre": "비즈니스"
+    },
+    {
+     "id": "c9f016828c2c",
+     "section": "new_apps",
+     "title": "건강e음",
+     "url": "https://apps.apple.com/kr/app/%EA%B1%B4%EA%B0%95e%EC%9D%8C/id492606369",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/56/57/2d/56572d87-3fa7-008a-1ab3-3429d5eeabd5/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 4,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/90/fd/7c/90fd7c66-1292-c92d-720f-8bbf207350e6/AppIcon-0-0-1x_U007emarketing-0-11-0-0-85-220.png/512x512bb.jpg",
+     "one_liner": "1. HIRA건강지도: 병원‧약국의 주소, 전화번호, 진료 과목, 의사 수, 의료 장비 등 기본 정보와…",
+     "trend": "순위 새로 진입",
+     "genre": "건강 및 피트니스"
+    },
+    {
+     "id": "18bf6f38b7d3",
+     "section": "new_apps",
+     "title": "제주항공",
+     "url": "https://apps.apple.com/kr/app/%EC%A0%9C%EC%A3%BC%ED%95%AD%EA%B3%B5/id373053637",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/49/ba/07/49ba0742-097b-788d-ef2b-203e1e682f73/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 5,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3d/19/0c/3d190c24-588d-2beb-61b3-422fc47353c7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+     "one_liner": "대한민국 최대 저비용 항공사 제주항공의 글로벌 모바일 애플리케이션이 더욱 스마트하게 진화했습니다.",
+     "trend": "순위 새로 진입",
+     "genre": "여행"
+    },
+    {
+     "id": "44bf0c8e1b88",
+     "section": "new_apps",
+     "title": "Google Chrome",
+     "url": "https://apps.apple.com/kr/app/google-chrome/id535886823",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/90/8d/38/908d38a7-9aa6-f278-1623-c50b09e4d614/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 6,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5e/76/4e/5e764e10-747b-7e2f-009c-15d2e7d5c3f1/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
+     "one_liner": "Chrome은 웹에서 할 수 있는 모든 작업을 도와줍니다.",
+     "trend": "순위 새로 진입",
+     "genre": "유틸리티"
+    },
+    {
+     "id": "d1101a32178e",
+     "section": "new_apps",
+     "title": "우리동네GS (GS25, GS더프레시, 와인25플러스)",
+     "url": "https://apps.apple.com/kr/app/%EC%9A%B0%EB%A6%AC%EB%8F%99%EB%84%A4gs-gs25-gs%EB%8D%94%ED%94%84%EB%A0%88%EC%8B%9C-%EC%99%80%EC%9D%B825%ED%94%8C%EB%9F%AC%EC%8A%A4/id426644449",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/00/b9/82/00b98288-a2ee-1c27-d774-6150a0314fdd/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 7,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/38/48/39/38483915-57a0-5190-1adf-508979664689/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+     "one_liner": "이 모든 것을 한 번에 가장 빠르고 편리한 방법으로 이용할 수 있는 나의 위치 기반 종합 서비스입니다.",
+     "trend": "순위 새로 진입",
+     "genre": "라이프스타일"
+    }
+   ]
+  },
+  {
+   "id": "adoption",
+   "title": "국내 AI 도입 사례",
+   "cards": [
+    {
+     "id": "f9ba5d47cbf6",
+     "section": "adoption",
+     "title": "Agentic AI, 멀티 에이전트로 신뢰와 비용 효율을 설계하다",
+     "url": "https://tech.kakaopay.com/post/multi-agent-ai-code-reviewer-jorgit/",
+     "source": "카카오페이 테크",
+     "published": "2026-11-26T11:00:00+00:00",
+     "image": "https://tech.kakaopay.com/_astro/thumb.BnI3Mki2_Z2bdrm3.webp",
+     "tags": [],
+     "summary": [
+      "이 글에서는 AI 코드 리뷰어 jorgit에 상호 검증 구조와 역할 기반 멀티 에이전트 설계를 적용해 신뢰성과 비용 효율을 함께 확보한 과정을 소개합니다.",
+      "제가 AI를 통해 해결하고 싶었던 문제는 코드 리뷰 과정에서 발생하는 병목이었습니다.",
+      "단일 에이전트를 사용하던 2026년 6월 시기와 비교하면 2026년 11월 기준 최근 3개월간 jorgit이 하루 평균 리뷰하는 PR 수는 약 6배, 에이전트를 사용하는 저장소는 약 2.6배로 늘었고, 지금도 꾸준히 증가하고 있습니다."
+     ],
+     "tech": "검증 과정을 추가하기 위해 Analyst(분석 에이전트)와 Verifier(검증 에이전트)를 분리하고, 두 에이전트가 서로 검토하고 검증하며 신뢰성을 높이는 구조를 만들었습니다.",
+     "company": "카카오페이",
+     "problem": "제가 AI를 통해 해결하고 싶었던 문제는 코드 리뷰 과정에서 발생하는 병목이었습니다.",
+     "result": "단일 에이전트를 사용하던 2026년 6월 시기와 비교하면 2026년 11월 기준 최근 3개월간 jorgit이 하루 평균 리뷰하는 PR 수는 약 6배, 에이전트를 사용하는 저장소는 약 2.6배로 늘었고, 지금도 꾸준히 증가하고 있습니다.",
+     "lead": "이 글에서는 AI 코드 리뷰어 jorgit에 상호 검증 구조와 역할 기반 멀티 에이전트 설계를 적용해 신뢰성과 비용 효율을 함께 확보한 과정을 소개합니다."
+    },
+    {
+     "id": "0652a6075056",
+     "section": "adoption",
+     "title": "빗썸, 고객센터에 AI 에이전트 도입…후속 안내 전화 52% 감소",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBCc1JYYmhmLXU2dmVYVHNnOFp1T25FSzY5LXNsZGhPQWhpYUVPR3dQNm1wMmFkeWd3bkJMeDNpYUZxcTh2X0pxNUZkVVo4b2hMTkl1TTlsdkVmUdIBWEFVX3lxTE50ZWU0dWlvRGRVbS05LVNhRzBka2kzbVpPemZNTURqRHpqRWhrY0pwVWdDR1BNdlpmdXNaMXRZSDdybjFkSl9aam9JVm1RZ0x0d1RYcTBuMkc?oc=5",
+     "source": "아주경제",
+     "published": "2026-12-07T23:32:16+00:00",
+     "image": null,
+     "tags": [],
+     "summary": [],
+     "company": "빗썸"
+    }
+   ]
+  },
+  {
+   "id": "pm",
+   "title": "PM 실무",
+   "cards": [
+    {
+     "id": "9453b9c46351",
+     "section": "pm",
+     "title": "계약이 만료되면 다운로드 버튼이 잠긴다",
+     "url": "https://surfit.io/link/b7mEe?from=rss",
+     "source": "서핏",
+     "published": "2026-12-09T05:24:03+09:00",
+     "image": "https://content.surfit.io/thumbs/image/Kgdg3/b7mEe/9659996666b18558160729.webp/cover-center-2x.jpg?w=656&h=400&fill=edge&cv=3",
+     "tags": [],
+     "summary": [
+      "만료된 모델컷은 어떻게 사고가 되는가 — 무신사"
+     ],
+     "author": "서핏",
+     "org": "서핏",
+     "points": [
+      "만료된 모델컷은 어떻게 사고가 되는가 — 무신사"
+     ]
+    },
+    {
+     "id": "b96e84f72e7f",
+     "section": "pm",
+     "title": "FDE 일 95개를 AI에 맡겼더니 15개만 해결했다",
+     "url": "https://surfit.io/link/X2mL2?from=rss",
+     "source": "서핏",
+     "published": "2026-12-09T05:24:03+09:00",
+     "image": "https://content.surfit.io/thumbs/image/5000z/X2mL2/19972812916b17650f02c23.png/cover-center-2x.jpg?w=656&h=400&fill=white&cv=3",
+     "tags": [],
+     "summary": [
+      "AX를 맡기는 기업과 FDE는 무엇을 준비해야 하나 — 요즘IT"
+     ],
+     "author": "서핏",
+     "org": "서핏",
+     "points": [
+      "AX를 맡기는 기업과 FDE는 무엇을 준비해야 하나 — 요즘IT"
+     ]
+    },
+    {
+     "id": "3003892acbc4",
+     "section": "pm",
+     "title": "FDE 일 95개를 AI에 맡겼더니 15개만 해결했다",
+     "url": "https://yozm.wishket.com/magazine/detail/4073",
+     "source": "요즘IT",
+     "published": null,
+     "image": null,
+     "tags": [],
+     "summary": [
+      "칭화대·상하이교통대·스탠퍼드대 등의 연구진이 실제 기업 납품 프로젝트를 바탕으로 FDE의 일을 95개 과제로 만들어 최신 AI 모델에 맡겨 봤습니다.",
+      "2026년 10월 기준, 가장 잘한 모델도 15개밖에 풀지 못했습니다.",
+      "AI가 막힌 곳은 코드가 아니라 고객이 말하지 않은 규칙을 찾고, 알아낸 것을 시스템에 옮기고, 누구에게 무엇을 물을지 정하는 일이었습니다."
+     ],
+     "author": "요즘IT",
+     "org": "요즘IT",
+     "points": [
+      "칭화대·상하이교통대·스탠퍼드대 등의 연구진이 실제 기업 납품 프로젝트를 바탕으로 FDE의 일을 95개 과제로 만들어 최신 AI 모델에 맡겨 봤습니다.",
+      "2026년 10월 기준, 가장 잘한 모델도 15개밖에 풀지 못했습니다.",
+      "이번 글에서는 AI에 맡길 일과 사람이 해야 할 일을 나누는 기준을 정리해 봤습니다."
+     ],
+     "backfill": true
+    }
+   ]
+  }
+ ]
+}
