@@ -1,0 +1,421 @@
+{
+ "date": "2026-12-10",
+ "generated_at": "2026-12-10T09:12:41Z",
+ "try_today": {
+  "name": "Meta Muse",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c2/24/09/c224090b-98af-519e-23a9-7adad1409cc5/HatchAppIconPublic-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/512x512bb.jpg",
+  "reason": "앱스토어에 새로 나온 생산성 앱이에요. Muse는 언제나 사용자에게 중요한 일에 집중하며 필요한 일을 처리해주는 개인 에이전트로, 사용자의 승인을…",
+  "link": "https://apps.apple.com/kr/app/meta-muse/id6760173601",
+  "card_id": "989b9d5b1da1"
+ },
+ "sections": [
+  {
+   "id": "reading",
+   "title": "오늘의 읽을거리",
+   "cards": [
+    {
+     "id": "b-d-9fd56321",
+     "section": "reading",
+     "title": "누구나 쉽게 이해하는 웹 개발 핵심 개념 가이드",
+     "url": "https://yozm.wishket.com/magazine/detail/3526",
+     "source": "요즘IT",
+     "published": "2025-12",
+     "image": null,
+     "tags": [],
+     "kind": "basic",
+     "track": "개발",
+     "topic": "서비스 구조: 클라이언트·서버·DB",
+     "topic_no": 1,
+     "topic_total": 12,
+     "learn": "클라이언트·서버·API·DB가 연결되는 방식"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI 트렌드",
+   "cards": [
+    {
+     "id": "1ef8daf802c3",
+     "section": "ai",
+     "title": "오픈웨이트 '키미 K3.1 프로', 사이버 공격 능력서 '미소스 5'와 대등",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218247",
+     "source": "AI타임스",
+     "published": "2026-12-09T18:13:14+09:00",
+     "image": "https://cdn.aitimes.com/news/photo/202612/218247_222753_1737.png",
+     "tags": [],
+     "summary": [
+      "문샷 AI의 오픈웨이트 모델 '키미 K3.1 프로'가 사이버 공격 능력 평가에서 앤트로픽의 폐쇄형 모델 '클로드 미소스 5'와 대등한 성능을 보였다.",
+      "미국 AI 기업들이 위험성을 이유로 모델 접근을 제한하더라도 불과 몇개월 뒤에는 비슷한 능력을 갖춘 오픈웨이트 모델이 등장할 수 있다는 연구 결과다."
+     ]
+    },
+    {
+     "id": "42eef30a21e1",
+     "section": "ai",
+     "title": "구글, AI 에이전트 집단 자율 관리 실험...스스로 부정행위 감시·퇴출",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218256",
+     "source": "AI타임스",
+     "published": "2026-12-09T17:15:47+09:00",
+     "image": "https://cdn.aitimes.com/news/photo/202612/218256_222772_3321.png",
+     "tags": [],
+     "summary": [
+      "구글 딥마인드가 AI 에이전트 집단이 인간의 직접적인 개입 없이 서로의 부정행위를 감시하고 규칙을 어긴 에이전트를 퇴출할 수 있다는 연구 결과를 공개했다.",
+      "수많은 AI 에이전트가 동시에 활동하는 시대에 인간의 감독 부담을 줄일 수 있는 새로운 관리 방식을 제시한 것이다."
+     ]
+    },
+    {
+     "id": "12f622eb60e0",
+     "section": "ai",
+     "title": "구글, '제미나이 4' 고성능 모델 API 가격 두 배로 인상",
+     "url": "https://surfit.io/link/yrvna?from=rss",
+     "source": "서핏",
+     "published": "2026-12-09T05:24:03+09:00",
+     "image": "https://content.surfit.io/thumbs/image/KYAAM/yrvna/8696745746b1786b3d72da.jpg/cover-center-2x.jpg?w=656&h=400&mode=cover&cv=3",
+     "tags": [],
+     "summary": [
+      "구글이 고성능 AI 모델 '제미나이 4 카본'과 '제미나이 4 아르곤'의 출시 기념 할인 혜택을 종료하며 API 이용 가격을 두 배로 인상했다.",
+      "가격 경쟁력을 앞세워 개발자 및 기업 시장에서 입지를 넓혀 온 구글의 상승세에 이번 조치가 어떤 영향을 미칠지 주목된다."
+     ]
+    },
+    {
+     "id": "c55dcee58861",
+     "section": "ai",
+     "title": "구글, 기업용 AI 에이전트 '제미나이 에이전트·미니' 확대…\"동료처럼 일한다\"",
+     "url": "https://www.aipostkorea.com/news/articleView.html?idxno=13503",
+     "source": "AI포스트",
+     "published": "2026-12-10T17:56:29+09:00",
+     "image": "https://cdn.aipostkorea.com/news/photo/202612/13503_24460_5532.png",
+     "tags": [],
+     "summary": [
+      "메타가 에이전트 '뮤즈(Muse)'를, 오픈AI가 '닷츠(Dots)'를 선보인 데 이어 구글까지 젤리 모양 캐릭터를 앞세운 AI 비서 카드를 꺼내 들며 '에이전트의 귀여움화'와 실무 투입 경쟁에 불을 붙였다.",
+      "구글은 9일(현지시간) 지난 10월 일부 고객을 대상으로 시험 제공했던 '제미나이 에이전트(Gemini Agent)'를 전 세계 기업 고객으로 확대한다고 밝혔다."
+     ]
+    },
+    {
+     "id": "33c990be680a",
+     "section": "ai",
+     "title": "\"수능만점 AI도 입사하면 신입사원\"…MS가 제시한 '일잘러 AI' 활용법",
+     "url": "https://zdnet.co.kr/view/?no=20261210165353",
+     "source": "ZDNet Korea",
+     "published": "2026-12-10T16:55:18+09:00",
+     "image": "https://image.zdnet.co.kr/2026/12/10/fb86f767b138db61bafb3d8e30a800a6.jpg",
+     "tags": [],
+     "summary": [
+      "\"수능에서 만점을 받는 인공지능(AI)도 회사에 처음 들어오면 신입사원과 크게 다르지 않습니다.",
+      "우리 회사의 업무 맥락을 모르기 때문이죠.",
+      "일의 맥락을 잘 쌓아서 AI에 전달해 줄 수 있어야 비로소 일을 잘할 수 있습니다.\""
+     ]
+    },
+    {
+     "id": "2d7713cd5666",
+     "section": "ai",
+     "title": "K-DEX 국방AX 세미나서도 AI 안경쓰고 강연 화제",
+     "url": "https://zdnet.co.kr/view/?no=20261210165505",
+     "source": "ZDNet Korea",
+     "published": "2026-12-10T16:55:05+09:00",
+     "image": "https://image.zdnet.co.kr/2026/12/10/af12904b087ba2bf6cb9062a8ebc5833.jpg",
+     "tags": [],
+     "summary": [
+      "국방AX 세미나 현장에서도 강연자가 최근 논란이 됐던 AI 안경 착용을 공개하고 강연을 진행, 관심을 끌었다.",
+      "국방산업연구원(원장 이종호)과 국방소프트웨어협회, 대한의료데이터협회, 한국산업연합포럼, 글로벌산업경쟁력포럼, 한국우주항공산업협회가 주최, 주관한 'K-DEX 2026 국방 AX 세미나'가 10일 킨텍스에서 개최됐다."
+     ]
+    },
+    {
+     "id": "72c4e0a3a326",
+     "section": "ai",
+     "title": "Meta의 Universal Brain Model: 뇌 측정 장치 5종을 하나의 인코더로 처리, 11만 3천 시간 사전학습",
+     "url": "https://news.hada.io/topic?id=38725&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "source": "긱뉴스",
+     "published": "2026-12-10T16:38:11+09:00",
+     "image": null,
+     "tags": [],
+     "summary": [
+      "Universal Brain Model 은 EEG, MEG, 두개내 EEG, fMRI, fNIRS를 장치별 입력층과 하나의 공통 인코더로 처리하는 뇌 신호 파운데이션 모델임 11만 3천 시간 의 기록으로 가려진 뇌 신호를 복원하고 텍스트, 음성, 이미지, 영상 자극을 예측하도록 사전학습함 74개 과제와 60개 모델을 비교하는 NeuralBench 에서 장치별 평가 모두 1위를 기록했으며, 모델 크기와 연산량이 늘수록 성능이 향상됨 현재 xtiny부터 base까지 4개 크기 를 공개했으나, v0.1 체크포인트는 전체 사전학습 연구 데이터 중 일부로 학습됨.",
+      "업데이트된 체크포인트와 l …"
+     ]
+    },
+    {
+     "id": "a8656cbb4fd7",
+     "section": "ai",
+     "title": "오픈 웨이트 AI 모델 공개를 제한할 수 있는 미국 법안 초안",
+     "url": "https://news.hada.io/topic?id=38724&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "source": "긱뉴스",
+     "published": "2026-12-10T16:35:11+09:00",
+     "image": null,
+     "tags": [],
+     "summary": [
+      "SAFE AI Act 초안은 프런티어 AI 개발사에 연방 최소 안전 기준을 충족하는 안전 프레임워크를 요구하고, 정부 권한 아래 독립적인 평가와 지속적인 검사를 도입하려 함 기본 규제 대상은 누적 학습 연산량이 10^26회 이상 인 모델을 학습했거나 학습 중이며, 계열사 합산으로 최근 12개월간 AI 모델 학습에 1억 달러 이상 지출한 개발사임 프런티어 모델을 미세 조정하거나 증류한 파생 모델 도 원칙적으로 프런티어 모델에 해당하며, 해당 모델 제작에 1,000만 달러 이상 쓴 개발사에는 별도의 적용 기준을 둠 모델을 회수할 수 없는 형태 …"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "app_update",
+   "title": "앱 새 기능",
+   "cards": [
+    {
+     "id": "f20a7499b4dd",
+     "section": "app_update",
+     "title": "플랜비보험, 암보험비교사이트 첫 화면 간소화·iOS 앱 1.6.0 업데이트",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JU0syWnJ1cHA0ZTN1S1BvclhoMnpDcEt6enpialVicE1OOGloQlJPQXJXeHd6SVhCRFVpcWZEcnBVUzFhWEdrZHBNcENnV1lMakZTcFZzSFl0cXdnUXN3LXlteVJhNjg?oc=5",
+     "source": "공감신문",
+     "published": "2026-12-08T02:20:00+00:00",
+     "image": null,
+     "tags": [],
+     "summary": [],
+     "backfill": true
+    },
+    {
+     "id": "a39c6e95cf66",
+     "section": "app_update",
+     "title": "드디어 안드로이드 오토가 우리가 수년 동안 바라왔던 업데이트를 받게 됩니다. 유튜브뿐만 아니라 다른 앱들도 업데이트될 예정입니다.",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5xRUFhZnJacVdiM2l0S2dsX0c2dHdtdEV3MEtHZzQwQndBd2RmVUZ0TmJYdGVjZFFoLXEyLUs5MG9xWmNnM0xzN1hfNEhLY2liTURnanZHbGxtVWd2Vlljd0xnMTJ6alU2ajl2ODNNYm1wb1k?oc=5",
+     "source": "Samsung Magazine",
+     "published": "2026-12-07T10:53:52+00:00",
+     "image": null,
+     "tags": [],
+     "summary": [],
+     "backfill": true
+    },
+    {
+     "id": "127beeca98ae",
+     "section": "app_update",
+     "title": "쿠팡이츠 \"1분만 늦어도 1000원 쿠폰\"… 도착보장 전국 확대",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR3VXclM1WkFmLVpmOGpUMVhSVF9rT1ZoVjZrbVZzYmZsdFQ3dXBWSXVHYUIyWDlpSkRIMzNlYUhrdkM3OC1LYmJnaTJlUzdwRGpSb1lSRURHZDF5bVNpaFNueEMycFJEaFlJWG5HS1lZSkdrMG1IZzRWRWJ5Q0U0SElTMGF0aTQ4aUE?oc=5",
+     "source": "조선일보",
+     "published": "2026-12-07T08:00:00+00:00",
+     "image": null,
+     "tags": [],
+     "summary": [],
+     "backfill": true
+    },
+    {
+     "id": "c5656ab923d8",
+     "section": "app_update",
+     "title": "오픈AI 챗GPT, 무료로 쓰는 세금 점검 기능 추가",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5xV0Z2N1NwbV9BUWc5UUxMcE82VmdRVHh4RjhzQTZlS2tGejBHY09aNUw0UnhBWkduN3hVenJXY29NdTVWM0p1WEtVV1ZmRFAzMnR4bUpRb293RHR5QWFKUVI4Tks3Y2ltMGNQV1A0TFE?oc=5",
+     "source": "디지털포커스",
+     "published": "2026-12-04T23:25:32+00:00",
+     "image": null,
+     "tags": [],
+     "summary": [],
+     "backfill": true
+    }
+   ]
+  },
+  {
+   "id": "new_apps",
+   "title": "요즘 뜨는 신규 앱",
+   "cards": [
+    {
+     "id": "989b9d5b1da1",
+     "section": "new_apps",
+     "title": "Meta Muse",
+     "url": "https://apps.apple.com/kr/app/meta-muse/id6760173601",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5b/ad/88/5bad8891-db2b-7830-0536-c89dc1faac02/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 1,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c2/24/09/c224090b-98af-519e-23a9-7adad1409cc5/HatchAppIconPublic-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/512x512bb.jpg",
+     "one_liner": "Muse는 언제나 사용자에게 중요한 일에 집중하며 필요한 일을 처리해주는 개인 에이전트로, 사용자의 승인을…",
+     "trend": "새로 나온 앱",
+     "genre": "생산성"
+    },
+    {
+     "id": "45a921a0c38a",
+     "section": "new_apps",
+     "title": "Ralph Lauren- 랄프 로렌 앱",
+     "url": "https://apps.apple.com/kr/app/ralph-lauren-%EB%9E%84%ED%94%84-%EB%A1%9C%EB%A0%8C-%EC%95%B1/id6761515266",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/31/41/ee/3141ee8e-dd68-b8cf-efa9-606d93777e9b/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 2,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b9/3d/12/b93d125c-b23e-fa4e-9ade-6ed2e951e936/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+     "one_liner": "아메리칸 클래식을 대표하는 랄프 로렌의 세계를 내 손안에서 만나보세요.",
+     "trend": "새로 나온 앱",
+     "genre": "쇼핑"
+    },
+    {
+     "id": "b3d56d6067bc",
+     "section": "new_apps",
+     "title": "Muse: AI 개인 비서",
+     "url": "https://apps.apple.com/kr/app/muse-ai-%EA%B0%9C%EC%9D%B8-%EB%B9%84%EC%84%9C/id6755101229",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/57/04/e0/5704e0d0-dcdf-c1bb-90f8-0980a7182102/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 3,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8f/49/5a/8f495ac4-ee59-4db8-68e2-7c0d863b7ee5/AppIcon-0-0-1x_U007ephone-0-1-85-220.jpeg/512x512bb.jpg",
+     "one_liner": "Muse는 일상과 업무를 돕는 AI 개인 비서입니다.",
+     "trend": "순위 새로 진입",
+     "genre": "생산성"
+    },
+    {
+     "id": "977883d73417",
+     "section": "new_apps",
+     "title": "디지털온누리",
+     "url": "https://apps.apple.com/kr/app/%EB%94%94%EC%A7%80%ED%84%B8%EC%98%A8%EB%88%84%EB%A6%AC/id6738372450",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/db/94/53/db9453aa-4dff-a079-483b-15bfdc7f0370/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 4,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4b/1e/35/4b1e35fa-ee47-2727-42eb-3f488f3cb589/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+     "one_liner": "계좌를 통해 상품권 충전이 가능하고, 충전한 잔액 내에서 앱 또는 등록한 결제용 카드로 전국 온누리상품권…",
+     "trend": "순위 새로 진입",
+     "genre": "금융"
+    },
+    {
+     "id": "c246befc0e24",
+     "section": "new_apps",
+     "title": "네이버플러스 스토어",
+     "url": "https://apps.apple.com/kr/app/%EB%84%A4%EC%9D%B4%EB%B2%84%ED%94%8C%EB%9F%AC%EC%8A%A4-%EC%8A%A4%ED%86%A0%EC%96%B4/id6738063154",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c4/56/f5/c456f527-4acc-3798-c30b-7225fe1cef25/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 5,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/94/b9/c8/94b9c811-8e59-5522-cc50-bf3cc7087b65/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+     "one_liner": "네이버플러스 스토어에서",
+     "trend": "순위 새로 진입",
+     "genre": "쇼핑"
+    },
+    {
+     "id": "26f9a9333697",
+     "section": "new_apps",
+     "title": "스타벅스",
+     "url": "https://apps.apple.com/kr/app/%EC%8A%A4%ED%83%80%EB%B2%85%EC%8A%A4/id466682252",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1f/e6/44/1fe644af-cf57-941a-bc5c-571b866765c0/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 6,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b5/3e/bb/b53ebb88-401d-417b-bcda-d4ed51252bcc/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
+     "one_liner": "스타벅스 코리아를 운영하는 주식회사 에스씨케이컴퍼니의 공식 애플리케이션입니다.",
+     "trend": "순위 새로 진입",
+     "genre": "음식 및 음료"
+    },
+    {
+     "id": "c4f5f01fc786",
+     "section": "new_apps",
+     "title": "토스",
+     "url": "https://apps.apple.com/kr/app/%ED%86%A0%EC%8A%A4/id839333328",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ca/7c/c4/ca7cc4af-d23e-c48e-d049-4579d69a556f/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 7,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d9/65/61/d96561a4-e9a6-0afe-a192-f3a90805986c/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+     "one_liner": "토스뱅크, 토스증권 서비스를 이용하려면 토스 앱을 설치해야 해요.",
+     "trend": "순위 새로 진입",
+     "genre": "금융"
+    }
+   ]
+  },
+  {
+   "id": "adoption",
+   "title": "국내 AI 도입 사례",
+   "cards": [
+    {
+     "id": "d3644752f5db",
+     "section": "adoption",
+     "title": "AI 시대, 디자이너의 역량을 평가하는 과제 만들기",
+     "url": "https://toss.tech/article/challenge2026",
+     "source": "토스 테크",
+     "published": "2026-12-10T04:53:00+00:00",
+     "image": "https://static.toss.im/disposables/contents/2026-pd-challenge-cover-2.png",
+     "tags": [],
+     "summary": [
+      "예전에는 동작하는 프로토타입을 만드는 데 시간과 노력이 크게 들었지만, 지금은 AI로 빠르게 만들 수 있게 되었죠.",
+      "평가자들도 너무 열린 문제는 평가하기 어렵다고 했고요."
+     ],
+     "company": "토스",
+     "problem": "평가자들도 너무 열린 문제는 평가하기 어렵다고 했고요.",
+     "lead": "예전에는 동작하는 프로토타입을 만드는 데 시간과 노력이 크게 들었지만, 지금은 AI로 빠르게 만들 수 있게 되었죠."
+    },
+    {
+     "id": "17257d262ab5",
+     "section": "adoption",
+     "title": "if(kakao)26 기술 발표를 숏츠 자동화로 만들며 배운 AI 편집과 검토의 경계",
+     "url": "https://tech.kakao.com/posts/852",
+     "source": "카카오 테크",
+     "published": "2026-12-08T15:00:00+00:00",
+     "image": "https://img1.kakaocdn.net/thumb/U896x0/?fname=https%3A%2F%2Ft1.kakaocdn.net%2Fkakao_tech%2Fmedia%2F59f7663401a200001.png",
+     "tags": [],
+     "summary": [
+      "모델의 성능을 개선한 방법, 시스템을 바꾼 이유, 운영 중 발견한 예상 밖의 제약 같은 이야기입니다."
+     ],
+     "company": "카카오",
+     "lead": "모델의 성능을 개선한 방법, 시스템을 바꾼 이유, 운영 중 발견한 예상 밖의 제약 같은 이야기입니다."
+    }
+   ]
+  },
+  {
+   "id": "pm",
+   "title": "PM 실무",
+   "cards": [
+    {
+     "id": "482af9bab8e1",
+     "section": "pm",
+     "title": "버섯 껍질을 벗기듯 디자인하기",
+     "url": "https://surfit.io/link/OAD4L?from=rss",
+     "source": "서핏",
+     "published": "2026-12-10T00:54:02+09:00",
+     "image": "https://content.surfit.io/thumbs/image/wkqlQ/OAD4L/6734873096b191f22012d1.webp/cover-center-2x.jpg?w=656&h=400&mode=cover&cv=3",
+     "tags": [],
+     "summary": [
+      "빠르게 움직여 천천히 고민할 권리 얻기 — GeekNews"
+     ],
+     "author": "서핏",
+     "org": "서핏",
+     "points": [
+      "빠르게 움직여 천천히 고민할 권리 얻기 — GeekNews"
+     ]
+    },
+    {
+     "id": "c078fd404b28",
+     "section": "pm",
+     "title": "HeyGen·클로바더빙, 무료로 사흘 만에 만든 AI 연사 영상",
+     "url": "https://surfit.io/link/GJDA8?from=rss",
+     "source": "서핏",
+     "published": "2026-12-10T00:54:02+09:00",
+     "image": "https://content.surfit.io/thumbs/image/5000z/GJDA8/7286977656b18b712e5023.png/cover-center-2x.jpg?w=656&h=400&mode=cover&cv=3",
+     "tags": [],
+     "summary": [
+      "AI 활용 사례를 뽑는 사내 발표 대회 — 요즘IT"
+     ],
+     "author": "서핏",
+     "org": "서핏",
+     "points": [
+      "AI 활용 사례를 뽑는 사내 발표 대회 — 요즘IT"
+     ]
+    },
+    {
+     "id": "93217045a83e",
+     "section": "pm",
+     "title": "AI로 성과를 낸 회사는 무엇이 달랐을까, 앤트로픽이 인터뷰한 58곳",
+     "url": "https://yozm.wishket.com/magazine/detail/4065",
+     "source": "요즘IT",
+     "published": null,
+     "image": null,
+     "tags": [],
+     "summary": [
+      "앤트로픽이 기업 58곳을 인터뷰해 보니, 성과를 낸 회사는 역할을 넓히고 사람을 병목 업무로 옮기는 등 조직을 크게 바꿨습니다.",
+      "클로드로 만든 도구를 맥·윈도 앱으로 설치하는 기능, 뉴욕타임스가 사진가들에게 포토샵 최신 버전을 쓰지 말라고 한 이유까지.",
+      "이번 주 프로덕트 메이커가 눈여겨볼 세 가지를 정리했습니다."
+     ],
+     "author": "요즘IT",
+     "org": "요즘IT",
+     "points": [
+      "앤트로픽이 기업 58곳을 인터뷰해 보니, 성과를 낸 회사는 역할을 넓히고 사람을 병목 업무로 옮기는 등 조직을 크게 바꿨습니다.",
+      "클로드로 만든 도구를 맥·윈도 앱으로 설치하는 기능, 뉴욕타임스가 사진가들에게 포토샵 최신 버전을 쓰지 말라고 한 이유까지.",
+      "이번 주 프로덕트 메이커가 눈여겨볼 세 가지를 정리했습니다."
+     ],
+     "backfill": true
+    }
+   ]
+  }
+ ]
+}
