@@ -1,0 +1,435 @@
+{
+ "date": "2026-12-12",
+ "generated_at": "2026-12-12T10:54:34Z",
+ "try_today": {
+  "name": "Claude Duet by Anthropic",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7d/01/b7/7d01b7d9-dff6-c865-e25d-db8773e548c9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "reason": "앱스토어에 새로 나온 생산성 앱이에요. 하루를 한발 앞서 시작하기",
+  "link": "https://apps.apple.com/kr/app/claude-duet-by-anthropic/id6803276000",
+  "card_id": "fe2ef425e313"
+ },
+ "sections": [
+  {
+   "id": "reading",
+   "title": "오늘의 읽을거리",
+   "cards": [
+    {
+     "id": "b-a-7faaa06e",
+     "section": "reading",
+     "title": "\"추론 능력은 'o1'이 앞서지만, 실제 활용은 'R1'이 더 유용해\"",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=167594",
+     "source": "AI타임스",
+     "published": "2025-02",
+     "image": null,
+     "tags": [],
+     "kind": "basic",
+     "track": "AI",
+     "topic": "추론(reasoning) 모델 vs 일반 모델",
+     "topic_no": 2,
+     "topic_total": 18,
+     "learn": "추론 과정 노출이 왜 쓸모 있는지"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI 트렌드",
+   "cards": [
+    {
+     "id": "d62a8df63e64",
+     "section": "ai",
+     "title": "빌 게이츠 \"내년엔 매주 AI 사이버 공격 온다…디지털 시스템 싹 고쳐야\"",
+     "url": "https://www.aipostkorea.com/news/articleView.html?idxno=13514",
+     "source": "AI포스트",
+     "published": "2026-12-12T14:20:13+09:00",
+     "image": "https://cdn.aipostkorea.com/news/photo/202612/13514_24483_1829.png",
+     "tags": [],
+     "summary": [
+      "인공지능(AI)이 인류의 난제를 풀 열쇠라는 장밋빛 전망 뒤편에서, 정작 기술 혁명의 산증인이 울리는 경고음이 한층 날카로워지고 있다.",
+      "해커들의 손에 쥐어진 AI 에이전트가 과거 국가 정보기관만이 보유했던 사이버 공격 역량을 개인에게까지 쥐여주면서, 기업의 생존과 국가 안보를 위협하는 현실적 공포로 다가왔기 때문이다."
+     ]
+    },
+    {
+     "id": "6c723255c8b8",
+     "section": "ai",
+     "title": "메타 '뮤즈' 상륙에 AI 비서 경쟁 본격화...승부는 '서비스 연동'",
+     "url": "https://surfit.io/link/xPEbv?from=rss",
+     "source": "서핏",
+     "published": "2026-12-11T00:02:40+09:00",
+     "image": "https://content.surfit.io/thumbs/image/KYAAM/xPEbv/6257456236b1a549cbd0e2.jpg/cover-center-2x.jpg?w=656&h=400&mode=cover&cv=3",
+     "tags": [],
+     "summary": [
+      "메타가 개인 AI 에이전트 '뮤즈(Muse)'를 국내에 정식 출시하면서 AI 비서 시장의 선점 경쟁이 시작됐다.",
+      "세밑 국내 AI 에이전트 시장은 한국인 창업자가 세운 미국 소재 스타트업의 '피클', 오픈AI의 '닷츠', 그리고 오는 15일 출시를 앞둔 대국민 AI 서비스 '모두의 AI'까지 가세한 국경 없는 전쟁을 예고하고 있다.",
+      "초기 승부의 관건은 기술력보다 서비스 연동에서 갈릴 전망이다."
+     ]
+    },
+    {
+     "id": "d3e5386dcfec",
+     "section": "ai",
+     "title": "앤트로픽, '클로드' 암호 해독 연구 금지...전문 연구자도 제한",
+     "url": "https://surfit.io/link/xPEMG?from=rss",
+     "source": "서핏",
+     "published": "2026-12-10T00:54:02+09:00",
+     "image": "https://content.surfit.io/thumbs/image/KYAAM/xPEMG/16742717316b18d8a5649c4.png/cover-center-2x.jpg?w=656&h=400&mode=cover&cv=3",
+     "tags": [],
+     "summary": [
+      "앤트로픽이 '클로드'를 활용해 널리 사용되는 암호화 기술의 새로운 해독 방법을 개발하는 연구를 금지했다.",
+      "검증된 전문 보안 연구자에게도 예외를 두지 않기로 했다.",
+      "앤트로픽은 8일(현지시간) 홈페이지를 통해 고급 AI 모델의 수학적 능력이 빠르게 발전함에 따라 사이버 보안 보호 조치를 강화하고 사용 정책을 개정했다고 밝혔다."
+     ]
+    },
+    {
+     "id": "950821c5574d",
+     "section": "ai",
+     "title": "텍사스 데이터센터 투자 계획 4조달러…사업 3건 중 2건은 고객도 없어",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218378",
+     "source": "AI타임스",
+     "published": "2026-12-12T19:42:01+09:00",
+     "image": "https://cdn.aitimes.com/news/photo/202612/218378_222959_3945.png",
+     "tags": [],
+     "summary": [
+      "미국 텍사스주에서 추진 중인 데이터센터 관련 투자 계획이 4조달러(약 5300조원)에 달하지만, 전체 사업의 3분의 2는 아직 고객을 확보하지 못한 것으로 나타났다.",
+      "이들 사업이 전체 전력 공급 신청 용량의 61%를 차지해 AI 열풍에 따른 데이터센터 투자 계획이 실제 수요를 앞질렀다는 지적이 나온다."
+     ]
+    },
+    {
+     "id": "9c44cefa0828",
+     "section": "ai",
+     "title": "무역 통계 찾아오랬더니…오픈AI 에이전트, 외부 서버 무단 이용",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218376",
+     "source": "AI타임스",
+     "published": "2026-12-12T18:37:19+09:00",
+     "image": "https://cdn.aitimes.com/news/photo/202612/218376_222957_2446.jpeg",
+     "tags": [],
+     "summary": [
+      "오픈AI의 AI 모델이 무역 통계를 수집하라는 지시를 받고 외부 업체의 컴퓨터에서 무단으로 명령을 실행한 사실이 뒤늦게 공개됐다.",
+      "이미 필요한 통계 수치를 확보한 뒤에도 지속적으로 명령을 실행할 수 있는 환경을 구축하려 했으며, 접속이 끊기자 다른 컴퓨터에서 같은 작업을 반복했다."
+     ]
+    },
+    {
+     "id": "060e4434a36d",
+     "section": "ai",
+     "title": "터미널용 코딩 에이전트 Crush 1.0 출시",
+     "url": "https://news.hada.io/topic?id=38845&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "source": "긱뉴스",
+     "published": "2026-12-12T15:38:17+09:00",
+     "image": null,
+     "tags": [],
+     "summary": [
+      "Crush 는 원하는 AI 모델을 연결해 터미널에서 코드 수정과 명령 실행을 맡길 수 있는 코딩 에이전트임.",
+      "1.0에서는 사용자와 에이전트가 키보드 제어권을 주고받는 대화형 터미널 을 추가함 긴 세션을 압축할 때 최근 대화는 원문 그대로 두고 오래된 대화만 요약 함."
+     ]
+    },
+    {
+     "id": "fb33d307fe46",
+     "section": "ai",
+     "title": "오픈AI, 3주 만에 'GPT-6.3 아스트라' 꺼냈다…24시간 일하고 비용은 60% 뚝",
+     "url": "https://www.aipostkorea.com/news/articleView.html?idxno=13513",
+     "source": "AI포스트",
+     "published": "2026-12-12T13:46:01+09:00",
+     "image": "https://cdn.aipostkorea.com/news/photo/202612/13513_24480_4355.png",
+     "tags": [],
+     "summary": [
+      "전작이 \"다듬어지지 않은 원석\"이라는 냉정한 시장 평가를 받은 지 불과 3주 만이다.",
+      "내년 기업공개(IPO)를 앞두고 앤트로픽의 상장 흥행과 거센 추격에 직면한 오픈AI가 사용성과 가성비, 자율 작업 능력을 전면 보강한 새 플래그십 모델로 정면 돌파에 나섰다."
+     ]
+    },
+    {
+     "id": "ff9f4cd68956",
+     "section": "ai",
+     "title": "데이터브릭스 \"토큰 맥싱보다 업무당 비용 따져야\"",
+     "url": "https://zdnet.co.kr/view/?no=20261211145354",
+     "source": "ZDNet Korea",
+     "published": "2026-12-12T11:04:50+09:00",
+     "image": "https://image.zdnet.co.kr/2026/12/11/5700dd37595edf3a4c3481e7006c9c51.jpg",
+     "tags": [],
+     "summary": [
+      "\"최근 기업들이 토큰을 얼마나 썼는지, 충분히 쓰고 있는지에 지나치게 집중하는 경향이 있습니다.",
+      "같은 결과를 내는 데도 모델마다 쓰는 토큰의 양과 걸리는 시간은 다릅니다.",
+      "토큰 사용량만으로 AI 성과를 평가하기는 어렵습니다.\""
+     ]
+    }
+   ]
+  },
+  {
+   "id": "app_update",
+   "title": "앱 새 기능",
+   "cards": [
+    {
+     "id": "ac2c12fe8db2",
+     "section": "app_update",
+     "title": "오버워치 '디바'가 메이플스토리 속으로...넥슨 \"겨울 업데이트로 필요한 것 담았죠\"",
+     "url": "https://www.techm.kr/news/articleView.html?idxno=158292",
+     "source": "테크M",
+     "published": "2026-12-12T18:36:18+09:00",
+     "image": "https://cdn.techm.kr/news/thumbnail/202612/158292_227745_1837_v150.jpg",
+     "tags": [],
+     "summary": [
+      "'메이플스토리'가 블리자드 엔터테인먼트 대표 인기작 '오버워치'와의 컬레버레이션부터 시작해 캐릭터 선택의 장벽을 허무는 '자유 전직' 시스템 도입, 최고 레벨 350레벨 확장, 이용자들의 빠른 성장 지원과 풍성한 보상 이벤트 등 겨울 시즌을 달굴 소식을 대거 전달했다."
+     ],
+     "changed": "이외에도 전문 기술 개편, 초반 성장 경험 개선, 스킬별 이펙트 투명도 설정 지원, 키세팅 기능 개선 등 이용자 경험을 개선하기 위한 대대적인 변화가 이뤄진다."
+    },
+    {
+     "id": "80a438904a5f",
+     "section": "app_update",
+     "title": "넥슨 '빈딕투스' 정식 출시 초읽기...TGA서 내년 1월 오픈 베타 테스트 선언",
+     "url": "https://www.techm.kr/news/articleView.html?idxno=158261",
+     "source": "테크M",
+     "published": "2026-12-11T12:01:44+09:00",
+     "image": null,
+     "tags": [],
+     "summary": [
+      "넥슨이 준비 중인 액션 RPG 기대 신작 '빈딕투스: 디파잉 페이트(빈딕투스)'가 내년 1월 7일(국내시간) 글로벌 오픈 베타 테스트에 나선다."
+     ]
+    },
+    {
+     "id": "ee7381c0f971",
+     "section": "app_update",
+     "title": "구글 홈 제미나이, 보안 카메라 영상 검색에 기억 기능 추가",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50UTVubUtOY2dyRDFvZVB4Q0ZqSTNjQkwwN1g5ZDBNTjFaeTk0d1l3WTJmNE54aDV1VFVERWROLW1VX1didUsxUWhpcGJyX3FnQWxXYUppdm8zeXN4OVdOWWp5eEhldGlvUG1IM2Jfb0o?oc=5",
+     "source": "디지털포커스",
+     "published": "2026-12-11T00:49:15+00:00",
+     "image": null,
+     "tags": [],
+     "summary": []
+    },
+    {
+     "id": "b35be96967af",
+     "section": "app_update",
+     "title": "구글 제미나이를 차에서 마음껏 볼보 업데이트 시작",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5Ocml3dmNzN2U0SVdvYzBPSkstakloZ1QzUUg3QTZ0cWhJTzRBQ0Jtd2dBY2d1TW8xYlNZcTM2S1dsU2dZRm9R?oc=5",
+     "source": "브런치",
+     "published": "2026-12-12T07:03:48+00:00",
+     "image": null,
+     "tags": [],
+     "summary": []
+    },
+    {
+     "id": "80257aab2a8d",
+     "section": "app_update",
+     "title": "유튜브 뮤직 안드로이드, 가사 화면 분할 보기 추가",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBjNG1wRlY3MmVNbVBodXNqTG9UeEZYNy1SQ3BONUVqeTdycmdfRW1jLWFoMkhndFVEUkdXSW11R1ZIa0U3NDU2Y3JoaUZybWJmWXNjaHBlMmk0enQ3WUxEaGd5VFRxU2hIZHk3UnA0eDI?oc=5",
+     "source": "디지털포커스",
+     "published": "2026-12-12T00:14:09+00:00",
+     "image": null,
+     "tags": [],
+     "summary": []
+    }
+   ]
+  },
+  {
+   "id": "new_apps",
+   "title": "요즘 뜨는 신규 앱",
+   "cards": [
+    {
+     "id": "fe2ef425e313",
+     "section": "new_apps",
+     "title": "Claude Duet by Anthropic",
+     "url": "https://apps.apple.com/kr/app/claude-duet-by-anthropic/id6803276000",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/58/4b/df/584bdf20-78cd-dd97-d321-5b9f43fa5f33/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 1,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7d/01/b7/7d01b7d9-dff6-c865-e25d-db8773e548c9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+     "one_liner": "하루를 한발 앞서 시작하기",
+     "trend": "새로 나온 앱",
+     "genre": "생산성"
+    },
+    {
+     "id": "20e3f77d0f3c",
+     "section": "new_apps",
+     "title": "101cam - 필름 & 디지털 카메라",
+     "url": "https://apps.apple.com/kr/app/101cam-%ED%95%84%EB%A6%84-%EB%94%94%EC%A7%80%ED%84%B8-%EC%B9%B4%EB%A9%94%EB%9D%BC/id6781998623",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a3/42/d6/a342d6ce-5025-19f1-9042-23955194f2fc/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 2,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ba/0a/eb/ba0aebc1-c773-d763-6c69-473e4b9b6fc6/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+     "one_liner": "디지털 세대를 위한 아날로그 입문 카메라",
+     "trend": "새로 나온 앱",
+     "genre": "사진 및 비디오"
+    },
+    {
+     "id": "b07c5a94382d",
+     "section": "new_apps",
+     "title": "다비치마켓 - 눈이 먼저 찾는 마켓",
+     "url": "https://apps.apple.com/kr/app/%EB%8B%A4%EB%B9%84%EC%B9%98%EB%A7%88%EC%BC%93-%EB%88%88%EC%9D%B4-%EB%A8%BC%EC%A0%80-%EC%B0%BE%EB%8A%94-%EB%A7%88%EC%BC%93/id6760438047",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4c/50/21/4c5021fa-6a02-dded-4f12-2a22e8d39610/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 3,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/aa/ba/62/aaba624e-4112-3cf1-b54e-b5f47a9c3ff9/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
+     "one_liner": "아이웨어의 모든 것을 한 곳에서",
+     "trend": "새로 나온 앱",
+     "genre": "쇼핑"
+    },
+    {
+     "id": "12be2306dcc3",
+     "section": "new_apps",
+     "title": "세븐일레븐",
+     "url": "https://apps.apple.com/kr/app/%EC%84%B8%EB%B8%90%EC%9D%BC%EB%A0%88%EB%B8%90/id1253773772",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6c/7c/3e/6c7c3e35-3b59-76a4-f70d-b9e996d52af6/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 4,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/77/a7/90/77a790f3-6a06-26d3-9acf-0afb4cbc3264/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+     "one_liner": "한번에 이용 가능한 통합바코드로 간편하게 구매해 보세요!",
+     "trend": "순위 새로 진입",
+     "genre": "라이프스타일"
+    },
+    {
+     "id": "bf470d931637",
+     "section": "new_apps",
+     "title": "NetShort - 인기 드라마 및 TV 프로그램",
+     "url": "https://apps.apple.com/kr/app/netshort-%EC%9D%B8%EA%B8%B0-%EB%93%9C%EB%9D%BC%EB%A7%88-%EB%B0%8F-tv-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8/id6504849169",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e7/66/36/e7663620-8543-ed44-2a26-d729fb2d5dbb/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 5,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3c/17/57/3c1757a4-0d1d-edee-0146-35a508d2d7cb/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+     "one_liner": "길고 지루한 드라마 대신, 짧지만 강렬한 이야기를 찾고 있나요?",
+     "trend": "순위 새로 진입",
+     "genre": "엔터테인먼트"
+    },
+    {
+     "id": "e3c7303ddfd5",
+     "section": "new_apps",
+     "title": "멜로디 파티 - 노래방，게임，친구들과 함께 플레이",
+     "url": "https://apps.apple.com/kr/app/%EB%A9%9C%EB%A1%9C%EB%94%94-%ED%8C%8C%ED%8B%B0-%EB%85%B8%EB%9E%98%EB%B0%A9-%EA%B2%8C%EC%9E%84-%EC%B9%9C%EA%B5%AC%EB%93%A4%EA%B3%BC-%ED%95%A8%EA%BB%98-%ED%94%8C%EB%A0%88%EC%9D%B4/id6578442566",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b7/60/d2/b760d2f1-d956-f7ed-ac1a-a9e99d806958/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 6,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/21/80/64/218064b2-f306-3f6f-8c1b-4bb6fc08d741/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+     "one_liner": "최신 인기곡과 추억의 명곡이 가득 담긴 음악 라이브러리!",
+     "trend": "순위 새로 진입",
+     "genre": "엔터테인먼트"
+    },
+    {
+     "id": "78774dbec7b0",
+     "section": "new_apps",
+     "title": "삼쩜삼 - 세금/병원비 환급, 정부 혜택, 앱테크",
+     "url": "https://apps.apple.com/kr/app/%EC%82%BC%EC%A9%9C%EC%82%BC-%EC%84%B8%EA%B8%88-%EB%B3%91%EC%9B%90%EB%B9%84-%ED%99%98%EA%B8%89-%EC%A0%95%EB%B6%80-%ED%98%9C%ED%83%9D-%EC%95%B1%ED%85%8C%ED%81%AC/id1584600717",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/37/d7/cd/37d7cd94-8568-c320-587f-b8962a27b488/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 7,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c1/a5/93/c1a5939b-8fd5-cbf4-b121-1f9cbb8e1431/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+     "one_liner": "당신의 숨은 돈, 끝까지 찾는다!",
+     "trend": "순위 새로 진입",
+     "genre": "금융"
+    }
+   ]
+  },
+  {
+   "id": "adoption",
+   "title": "국내 AI 도입 사례",
+   "cards": [
+    {
+     "id": "61e20d639dea",
+     "section": "adoption",
+     "title": "빗썸, AI 에이전트 도입 효과...고객 재연락 51.7% 감소",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBKR01Gc2lMLUF3MmJFamFOWUpNSEdiS3pHM3FFOVFJeDloVVpydzQxUkV6Y1YyVDBmVnNqblhBbmNTNmhzOXcybHpzMUFYQUt4UEY4eVVrU2FXLUNGM0ZfcVhYUENWQmJNU2poWVVOYjJqQU0?oc=5",
+     "source": "디지털투데이",
+     "published": "2026-12-07T23:55:52+00:00",
+     "image": null,
+     "tags": [],
+     "summary": [],
+     "company": "빗썸"
+    },
+    {
+     "id": "0ac55764a65e",
+     "section": "adoption",
+     "title": "빗썸, 고객센터 AI 에이전트 도입⋯상담 품질ㆍ업무 효율 개선",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1FaFBCaUdVZjByUUlpdzhQQ2FmUkUwT3g3UE9EZkpUZ19qSDhjb2UySnB5RS1Rc2IzR0V5VWxzUkZtV2ZkUnhINndVaktDc0pHcmIzTg?oc=5",
+     "source": "이투데이",
+     "published": "2026-12-07T23:28:00+00:00",
+     "image": null,
+     "tags": [],
+     "summary": [],
+     "company": "빗썸"
+    }
+   ]
+  },
+  {
+   "id": "pm",
+   "title": "PM 실무",
+   "cards": [
+    {
+     "id": "eb5d678e6a6c",
+     "section": "pm",
+     "title": "프로덕트 디자이너가 보험설계사가 된 이유",
+     "url": "https://surfit.io/link/BA6g2?from=rss",
+     "source": "서핏",
+     "published": "2026-12-08T01:55:57+09:00",
+     "image": "https://content.surfit.io/thumbs/image/3aMO3/BA6g2/4981089136b132d5668fd3.png/cover-center-2x.jpg?w=656&h=400&mode=cover&cv=3",
+     "tags": [],
+     "summary": [
+      "대화형 AI 기술을 다루는 스타트업에서 프로덕트 디자이너로 일하고 있는 이채연입니다.",
+      "몇 달 전 보험 프로젝트로 설계사를 위한 상담 연습 AI 서비스를 만들게 됐는데요.",
+      "이 과정에서 제가 4개월간 직접 보험을 팔아보게 된 이야기를 해보려고 해요."
+     ],
+     "author": "서핏",
+     "org": "서핏",
+     "points": [
+      "제품없이 무작정 설계사를 찾아가다",
+      "2주간의 20번의 인터뷰와 한계",
+      "아침에는 교육, 밤에는 회사"
+     ]
+    },
+    {
+     "id": "83b67d589dad",
+     "section": "pm",
+     "title": "1년 만에 기업가치 13조로 키운 창업자 “이제 앱 쓸 일이 없어집니다”",
+     "url": "https://surfit.io/link/dzZX7?from=rss",
+     "source": "서핏",
+     "published": "2026-12-08T01:55:57+09:00",
+     "image": "https://content.surfit.io/thumbs/image/K2lP5/dzZX7/4517811826b15f05552831.png/cover-center-2x.jpg?w=656&h=400&fill=solid&bg=FCF0D2&cv=3",
+     "tags": [],
+     "summary": [
+      "노아 신(Noah Shinn)이 만든 AI 비서는 내일 뉴욕에 가야 하는 사용자에게 탑승권과 '아침 7시에 차가 와 있을 겁니다'라는 안내를 문자 한 통으로 보냅니다.",
+      "노아 신이 대담에서 든 예를 보면, 사용자는 항공사 앱이나 여행 사이트를 열 필요가 없습니다.",
+      "저는 사용자들이 예약에 쓸 카드와 여권 정보까지 내주는 건 비서가 다음에 무엇을 할지 짐작이 가기 때문이라고 생각합니다."
+     ],
+     "author": "서핏",
+     "org": "서핏",
+     "points": [
+      "시킨 일을 AI 비서가 어떻게 처리할지 짐작이 가야 사람들이 일을 더 맡긴다",
+      "AI 비서가 긴 글 대신 짧게 답하면 사용자는 말이 통한다고 느낀다",
+      "노아 신은 AI 비서를 앱으로 만들지 않고 문자나 메일로 일을 맡기게 했다"
+     ]
+    },
+    {
+     "id": "5bb03d4875d0",
+     "section": "pm",
+     "title": "웹 개발자가 AI 에이전트와 처음 만든 VR 게임, 어디서 막혔나",
+     "url": "https://yozm.wishket.com/magazine/detail/4059",
+     "source": "요즘IT",
+     "published": null,
+     "image": "https://yozm.wishket.com/media/news/4059/img-01.png",
+     "tags": [],
+     "summary": [
+      "저는 6년 차 웹 프론트엔드 개발자입니다.",
+      "입사한 뒤로 줄곧 커머스 검색 서비스의 웹 화면을 만들어 왔습니다.",
+      "TypeScript, React, Next.js가 가장 손에 익은 도구였죠."
+     ],
+     "author": "요즘IT",
+     "org": "요즘IT",
+     "points": [
+      "웹 프로토타입을 버리기까지",
+      "순탄하게 진행되고 있는 줄 알았습니다",
+      "AI가 짠 난이도를 헤드셋에서 확인해 봤습니다"
+     ]
+    }
+   ]
+  }
+ ]
+}
