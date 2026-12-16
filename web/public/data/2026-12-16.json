@@ -1,12 +1,12 @@
 {
  "date": "2026-12-16",
- "generated_at": "2026-12-15T15:16:22Z",
+ "generated_at": "2026-12-16T09:26:53Z",
  "try_today": {
-  "name": "이음큐브",
-  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4d/a4/c1/4da4c125-fa3b-e208-f146-c3fb83e5779e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
-  "reason": "앱스토어에 새로 나온 생산성 앱이에요. 무엇이든 물어보세요",
-  "link": "https://apps.apple.com/kr/app/%EC%9D%B4%EC%9D%8C%ED%81%90%EB%B8%8C/id6824723650",
-  "card_id": "2af62309f2ac"
+  "name": "버드 - AI 얼리버드",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/aa/43/92/aa439256-7e2b-2b1c-4402-7806edfcc0ca/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "reason": "앱스토어에 새로 나온 생산성 앱이에요. 시키기 전에 물어다 주고, 말하기 전에 콕 집어 챙기는 AI 얼리버드, 버드",
+  "link": "https://apps.apple.com/kr/app/%EB%B2%84%EB%93%9C-ai-%EC%96%BC%EB%A6%AC%EB%B2%84%EB%93%9C/id6838129845",
+  "card_id": "da50734f6a0b"
  },
  "sections": [
   {
@@ -28,6 +28,19 @@
      "topic_no": 3,
      "topic_total": 18,
      "learn": "리더보드 점수를 서비스에 쓰기 전 검증법"
+    },
+    {
+     "id": "ebf60db4262c",
+     "section": "reading",
+     "title": "Clipy - 버그를 화면 녹화로 보여주면 AI 코딩 에이전트가 이해하는 도구",
+     "url": "https://news.hada.io/topic?id=39079&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "source": "긱뉴스",
+     "published": "2026-12-16T09:30:02+09:00",
+     "image": null,
+     "tags": [],
+     "kind": "fresh",
+     "track": "AI",
+     "topic": "코딩 에이전트, 바이브코딩"
     }
    ]
   },
@@ -36,32 +49,46 @@
    "title": "AI 트렌드",
    "cards": [
     {
-     "id": "34f70b14bfa7",
+     "id": "db66e8ce6a67",
      "section": "ai",
-     "title": "딥시크, 컴퓨터 조작 능력 강화한 'V4.1 플래시' 공개...화웨이 칩 활용",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218453",
-     "source": "AI타임스",
-     "published": "2026-12-15T14:56:07+09:00",
-     "image": "https://cdn.aitimes.com/news/photo/202612/218453_223078_1026.jpg",
+     "title": "네이버 AI 에이전트 서비스, 버드 출시",
+     "url": "https://news.hada.io/topic?id=39090&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "source": "긱뉴스",
+     "published": "2026-12-16T10:34:28+09:00",
+     "image": null,
      "tags": [],
      "summary": [
-      "딥시크가 컴퓨터 화면을 이해하고 마우스와 키보드를 직접 조작해 업무를 수행하는 AI 에이전트용 오픈 모델을 공개했다.",
-      "여러 애플리케이션을 넘나들며 장시간 작업을 수행할 수 있으며, 모델 학습에는 엔비디아와 화웨이의 AI 칩을 함께 사용했다.",
-      "딥시크는 14일(현지시간) '딥시크 V4.1 플래시-1214(DeepSeek-V4.1-Flash-1214)'를 공개했다."
+      "네이버가 개발하여 오픈한 AI 에이전트, 버드 공개 대기열에 등록해두거나 초대장을 통해 회원가입 순차적으로 서비스 이용이 가능하도록 열림 이외 서비스 관련 URL https://bird.naver.com/ https://help.naver.com/service/30057/category/bookmark?lang=ko"
      ]
     },
     {
-     "id": "5da78defd606",
+     "id": "89832ecf8208",
      "section": "ai",
-     "title": "구글, 개인용 '제미나이 에이전트' 무료 출시...한국 등 4개국 우선 제공",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218445",
-     "source": "AI타임스",
-     "published": "2026-12-15T05:50:10+09:00",
-     "image": "https://cdn.aitimes.com/news/photo/202612/218445_223069_3818.jpeg",
+     "title": "\"음성으로 마우스·키보드 대신한다\"…오픈AI, 실시간 컴퓨터 조작 '스카이다이브' 공개",
+     "url": "https://www.aipostkorea.com/news/articleView.html?idxno=13537",
+     "source": "AI포스트",
+     "published": "2026-12-15T15:21:49+09:00",
+     "image": "https://cdn.aipostkorea.com/news/photo/202612/13537_24537_2021.png",
      "tags": [],
      "summary": [
-      "구글이 이메일과 일정을 관리하고 사용자가 지시하지 않아도 필요한 일을 먼저 알려주는 개인용 AI 에이전트를 출시했다.",
-      "한국을 포함한 4개국에 무료로 우선 제공하는 것으로, 메타의 '뮤즈(Muse)'와 오픈AI의 '닷츠(Dots)' 등 개인용 AI 에이전트는 물론 국내 '모두의 AI'와도 사용자 확보 경쟁을 벌이게 됐다."
+      "메뉴를 뒤지고 단축키를 외우던 컴퓨터 사용 방식이 새로운 갈림길에 섰다.",
+      "오픈AI가 이용자의 말과 글 지시를 받아 화면을 실시간으로 살피며 클릭과 입력, 앱 탐색까지 직접 수행하는 새 인터페이스 '스카이다이브(Skydive)'를 선보이면서다.",
+      "오픈AI는 macOS용 챗GPT 데스크톱 앱을 통해 스카이다이브를 공개했다."
+     ]
+    },
+    {
+     "id": "79f0c776a54c",
+     "section": "ai",
+     "title": "오픈AI, 개인 에이전트 '닷츠'에 이메일 주소 부여…메일로 업무 위임",
+     "url": "https://surfit.io/link/0vLeD?from=rss",
+     "source": "서핏",
+     "published": "2026-12-13T22:02:17+09:00",
+     "image": "https://content.surfit.io/thumbs/image/KYAAM/0vLeD/649580326b1a77d76c2e0.jpg/cover-center-2x.jpg?w=656&h=400&mode=cover&cv=3",
+     "tags": [],
+     "summary": [
+      "오픈AI가 개인 AI 에이전트 '닷츠(Dots)'에 전용 이메일 주소를 부여하는 기능을 출시했다.",
+      "이용자가 '챗GPT'를 열지 않고도 이메일로 업무를 맡기고 결과를 공유할 수 있도록 활용 범위를 넓혔다.",
+      "오픈AI는 8일(현지시간) 공식 발표를 통해 닷츠에 이메일로 작업을 요청하고 자체 주소로 답변을 받는 '닷메일(Dotmail)' 기능을 공개했다."
      ]
     },
     {
@@ -80,70 +107,62 @@
      ]
     },
     {
-     "id": "9fc7f8adfe10",
+     "id": "7c82cbcdcf22",
      "section": "ai",
-     "title": "Alpöge–Anonymous–Claude의 Lean 증명 검증",
-     "url": "https://news.hada.io/topic?id=39054&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "source": "긱뉴스",
-     "published": "2026-12-15T23:47:13+09:00",
-     "image": null,
+     "title": "구글, 맥용 제미나이 '컴퓨터 유즈' 무료 제공...한국도 포함",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218505",
+     "source": "AI타임스",
+     "published": "2026-12-16T17:50:39+09:00",
+     "image": "https://cdn.aitimes.com/news/photo/202612/218505_223154_158.png",
      "tags": [],
      "summary": [
-      "15개 Lean 프로젝트를 독립적으로 검증한 결과, Lean 커널이 abc 부등식과 확장 리만 가설 등을 포함해 사전에 공개한 41개 명제 모두 의 증명을 승인함 검증 대상은 Mathlib을 제외하고 100,327개 모듈, 14,577,554줄 의 Lean 코드로 구성됨 각 프로젝트를 샌드박스에서 빌드해 정리를 공개 명제와 대조했으며, 모든 증명이 Lean의 표준 공리 3개 에만 의존함을 확인함 여러 독립 증명 검사기로 재검증한 결과, 일부 검사기가 연산 횟수나 재귀 깊이 등의 한도에 도달했지만 증명을 거부한 사례는 없음 이번 검증으로 Lean이 공개된 명제의 …"
+      "구글이 맥용 제미나이(Gemini)의 컴퓨터 조작 기능인 '컴퓨터 유즈(Computer Use)'를 한국 등 4개국에서 무료로 제공하기 시작했다.",
+      "사용자가 컴퓨터로 다른 일을 하는 동안에도 AI가 파일과 프로그램을 직접 조작하며 업무를 대신 처리할 수 있는 기능이다.",
+      "구글은 15일(현지시간) 공식 업데이트 발표를 통해 지난 11월19일 유료 구독자를 대상으로 출시한 컴퓨터 유즈 기능을 무료 사용자에게도 개방한다고 밝혔다."
      ]
     },
     {
-     "id": "6a34cfb3132a",
+     "id": "e63044baf490",
      "section": "ai",
-     "title": "LLM 메모리 계산기",
-     "url": "https://news.hada.io/topic?id=39051&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "source": "긱뉴스",
-     "published": "2026-12-15T21:32:24+09:00",
-     "image": null,
+     "title": "메타, 개인용 AI 에이전트 '뮤즈' 윈도우 앱 출시...PC 직접 조작",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218506",
+     "source": "AI타임스",
+     "published": "2026-12-16T17:44:06+09:00",
+     "image": "https://cdn.aitimes.com/news/photo/202612/218506_223156_464.png",
      "tags": [],
      "summary": [
-      "모델의 가중치와 KV 캐시 가 차지하는 메모리를 합산해 LLM 추론에 필요한 GPU 메모리를 추정함 GPU 메모리 용량과 예비 공간을 지정하면, 해당 조건에 맞는 모델 중 선택한 평가 지표에서 점수가 높은 모델을 최대 5개 까지 찾을 수 있음 가중치는 한 번만 불러오지만 KV 캐시 는 컨텍스트 길이와 배치 크기에 따라 커져, Qwen3 8B에서는 4K 토큰 시퀀스 8개와 32K 토큰 시퀀스 1개의 메모리 추정치가 같음 Qwen3 8B로 32K 토큰을 처리할 때 가중치만 4비트로 줄이면 BF16 KV 캐시가 4.5GiB 로 모델 가중치 3.73GiB보다 커짐 추정치에는 활성 …"
+      "메타가 PC를 직접 조작하고 사용자의 업무를 대신 수행하는 개인용 AI 에이전트 '뮤즈(Muse)'의 윈도우용 앱을 출시했다.",
+      "오픈AI와 구글도 최근 컴퓨터 조작 기능을 강화하며 개인용 AI 에이전트 시장의 경쟁이 치열해지고 있다.",
+      "메타는 15일(현지시간) 뮤즈의 윈도우용 앱 출시를 발표했다."
      ]
     },
     {
-     "id": "fa48b2057f04",
+     "id": "34a3ba2bf050",
      "section": "ai",
-     "title": "쿤텍, AI 사이버공방 핵심기술 개발 성과 발표",
-     "url": "https://zdnet.co.kr/view/?no=20261215200725",
+     "title": "EL토닉, AI 시공간 빅데이터 고속 연산 기술로 국가 신기술 지정",
+     "url": "https://zdnet.co.kr/view/?no=20261216173932",
      "source": "ZDNet Korea",
-     "published": "2026-12-15T20:07:25+09:00",
-     "image": "https://image.zdnet.co.kr/2026/12/15/69a32279b73f9f8f9233a896fff156f3.png",
+     "published": "2026-12-16T17:39:32+09:00",
+     "image": "https://image.zdnet.co.kr/2026/12/16/d28f79684c808a4c45e7c6a31d6115e9.png",
      "tags": [],
      "summary": [
-      "사이버보안 전문기업 쿤텍(대표 방혁준)은 정부 연구개발사업인 '자가진화형 AI 기반 사이버 공방 핵심원천기술 개발' 과제를 통해 이기종 가상 사이버전장 생성 및 관리 기술을 고도화하고, AI 기반 사이버공방 플랫폼의 실환경 적용을 위한 핵심기술 개발을 추진하고 있다고 15일 밝혔다."
+      "디토닉이 자체 개발한 '시공간 빅데이터 고속 연산을 위한 시공간 탐색 및 궤적 압축·충돌 판별 기술'로 산업통상부 국가기술표준원의 신기술(NET, New Excellent Technology) 지정을 받았다.",
+      "불필요한 연산을 줄여 대규모 시공간 데이터를 빠르게 처리하고 컴퓨팅 자원을 효율화하는 AI 인프라 기술이다."
      ]
     },
     {
-     "id": "853c6dfce9af",
+     "id": "9dfbeb0a0c57",
      "section": "ai",
-     "title": "어윤호 한국상용AI소프트웨어협회장 \"AI 투자, 국산 SW 성장으로 이어져야\"",
-     "url": "https://zdnet.co.kr/view/?no=20261215190520",
+     "title": "하정우 부위원장 \"모두의 AI, 국민과 함께하는 국가적 도전\"",
+     "url": "https://zdnet.co.kr/view/?no=20261216170624",
      "source": "ZDNet Korea",
-     "published": "2026-12-15T19:07:30+09:00",
-     "image": "https://image.zdnet.co.kr/2026/12/15/e4671fdffde1753eda353c6526047c25.png",
+     "published": "2026-12-16T17:13:46+09:00",
+     "image": "https://image.zdnet.co.kr/2026/08/31/984b471a8e26a526ab9df02ce612b740.jpg",
      "tags": [],
      "summary": [
-      "어윤호 한국상용인공지능소프트웨어협회 회장은 15일 서울 삼정호텔에서 열린 '2026 송년의 밤'에서 정부 인공지능(AI) 투자가 국내 소프트웨어(SW) 기업 성장으로 이어져야 한다고 강조했다.",
-      "이날 행사에는 남철기 과학기술정보통신부 소프트웨어정책관과 회원사 대표, 유관기관 관계자 등이 참석했다.",
-      "협회는 올해 사업 성과를 공유하고 내년 창립 20주년을 앞두고 SW 기업 경쟁력 확보와 신규 시장 발굴 방향을 제시했다."
-     ]
-    },
-    {
-     "id": "21ed2a7c6d8e",
-     "section": "ai",
-     "title": "아모데이 앤트로픽 CEO \"AI 개발은 식물 기르기에 가까워…작동 원리 잘 몰라\"",
-     "url": "https://www.aipostkorea.com/news/articleView.html?idxno=13538",
-     "source": "AI포스트",
-     "published": "2026-12-15T15:41:34+09:00",
-     "image": "https://cdn.aipostkorea.com/news/photo/202612/13538_24539_4030.png",
-     "tags": [],
-     "summary": [
-      "다리오 아모데이 앤트로픽 최고경영자(CEO)는 최근 인공지능(AI) 개발을 놓고 수백만 줄의 코드를 찍어 내는 전통적인 공학과 달리 씨앗을 심고 햇빛과 물을 주며 어떤 줄기와 잎이 뻗어 나갈지 지켜보는 풍경에 가깝다고 표현했다."
+      "하정우 국가AI전략위원회 부위원장이 '모두의 AI'를 단순한 인공지능(AI) 서비스를 넘어 국민과 국내 AI 산업이 함께 성장하는 기반으로 만들겠다는 뜻을 밝혔다.",
+      "하 부위원장은 16일 사회관계망서비스(SNS) 페이스북을 통해 모두의 AI는 국민 AI 접근권을 보장하고 국내 AI 산업 선순환 체계를 구축하기 위한 국가적 도전이라고 강조했다.",
+      "국민이 안심하고 이용할 수 있는 에이전틱 AI 환경을 조성하는 데도 목적이 있다고 설명했다."
      ]
     }
    ]
@@ -152,6 +171,34 @@
    "id": "app_update",
    "title": "앱 새 기능",
    "cards": [
+    {
+     "id": "0110131bdbff",
+     "section": "app_update",
+     "title": "미래에셋증권, 홍콩서 'RWA 아레나' 출시...MAPS로 토큰화 자산 청약",
+     "url": "https://www.techm.kr/news/articleView.html?idxno=158400",
+     "source": "테크M",
+     "published": "2026-12-16T13:20:11+09:00",
+     "image": null,
+     "tags": [],
+     "summary": [
+      "미래에셋증권 홍콩법인은 글로벌 투자 플랫폼 'MAPS'에서 토큰화 자산을 조회하고 청약할 수 있는 전용 마켓플레이스 'RWA 아레나(RWA Arena)'를 현지에 출시했다고 16일 밝혔다.RWA 아레나는 실물연계자산(RWA)을 토큰화한 상품을 홍콩 MAPS 앱에서 이용할 수 있는 서비스다."
+     ]
+    },
+    {
+     "id": "2a4c5abdd9aa",
+     "section": "app_update",
+     "title": "\"플랫폼 아닌 AI 에이전트로 이동 확대\"...엠블, 수수료 없는 모빌리티 '돈택시' 출시",
+     "url": "https://www.techm.kr/news/articleView.html?idxno=158396",
+     "source": "테크M",
+     "published": "2026-12-16T12:07:00+09:00",
+     "image": null,
+     "tags": [],
+     "summary": [
+      "엠블(MVL)이 인공지능(AI) 에이전트를 기반으로 기존 모빌리티 시장의 구조를 바꾸는 데 나선다.",
+      "승객과 기사가 AI에이전트로 소통하며 이동 서비스의 편의성을 확대한다는 것이다.",
+      "이 과정에서 기존 모빌리티 플랫폼과 달리 운행 건당 수수료를 받지 않고 기사의 AI 에이전트 이용에 따른 월 구독료를 수익원으로 삼아 기사는 직접 고객 관리를, 이용자는 편리한 모빌리티 서비스를 경험할 수 있다."
+     ]
+    },
     {
      "id": "31fffd54c84c",
      "section": "app_update",
@@ -169,65 +216,26 @@
      "changed": "공격자는 새로 드러난 취약점을 곧바로 노릴 수 있다."
     },
     {
-     "id": "7b8e85ee0c04",
+     "id": "f27b38719ead",
      "section": "app_update",
-     "title": "‘1억·연 8% 대출시 최대 300만원 감면’…은행 고금리 원금 상환 지원",
-     "url": "https://www.bloter.net/news/articleView.html?idxno=681440",
-     "source": "블로터",
-     "published": "2026-12-15T16:43:16+09:00",
-     "image": "https://cdn.bloter.net/news/thumbnail/202612/681440_297084_5956_v150.jpg",
-     "tags": [],
-     "summary": [
-      "고금리 대출 이자 일부를 원금 상환에 쓰는 지원 방식이 은행권에 퍼지고 있지만 은행마다 기준 금리와 감면 한도가 다르다.",
-      "개인사업자가 연 8% 금리로 1억원을 빌렸을 때 감면액을 단순 연환산하면 국민은행과 농협은행은 300만원, 신한은행은 200만원이다.",
-      "신한은행은 기준 금리가 높은 대신 중소법인까지 지원 대상에 넣고 감면 규모를 공개했다."
-     ]
-    },
-    {
-     "id": "ca0a07237c31",
-     "section": "app_update",
-     "title": "답변 거부에 동문서답…출시 첫날부터 신뢰성 '글쎄'",
-     "url": "https://www.bloter.net/news/articleView.html?idxno=681391",
-     "source": "블로터",
-     "published": "2026-12-15T16:38:11+09:00",
-     "image": "https://cdn.bloter.net/news/thumbnail/202612/681391_297047_621_v150.jpg",
-     "tags": [],
-     "summary": [
-      "\"해당 내용은 언급하지 않도록 학습되었습니다.",
-      "저는 서비스 운영 정책을 준수합니다.",
-      "\"이용자가 많아 답변이 지연되고 있습니다."
-     ],
-     "changed": "국산 인공지능(AI) 모델을 기반으로 한 무료 대국민 서비스 '모두의 AI'가 15일 정식 출시된 가운데 SK텔레콤(SKT)·KT·카카오 등 3개 컨소시엄이 선보인 서비스에서 민감한 주제에 관한 답변을 거부하거나 질문의 취지와 동떨어진 답변을 내놓는 사례가 확인됐다."
-    },
-    {
-     "id": "9e8db12411fd",
-     "section": "app_update",
-     "title": "컴투스 '도원암귀' 日 정식 출시...원작 팬 맞춤 콘텐츠로 열도 공략",
-     "url": "https://www.techm.kr/news/articleView.html?idxno=158351",
-     "source": "테크M",
-     "published": "2026-12-15T12:00:00+09:00",
+     "title": "카카오톡, 11차 업데이트…프로필 ‘조용히 바꾸기’ 기능 추가",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GelAzMXJQYS13dy1pMU5DS3d0UVZoXzdXa0FDVWx4UXdlTnRfVWtoVG42R3J6UmtldnQ1dVE5dElQMUVYRFdBcEtfZW4waWlndERfZVlvbWd6X0hWSXZoWWtSVGZoSFNu?oc=5",
+     "source": "아이티데일리",
+     "published": "2026-12-16T01:51:06+00:00",
      "image": null,
      "tags": [],
-     "summary": [
-      "컴투스가 인기 만화·애니메이션 지식재산권(IP) 기반 턴제 RPG 신작 '도원암귀: 크림슨 인페르노(도원암귀)'를 일본 지역 정식 서비스를 시작하고 신작을 통한 글로벌 시장 공략에 박차를 가했다."
-     ],
-     "changed": "도원암귀는 현지 시장에 맞춰진 플랫폼 서비스부터 원작에 충실한 비주얼 및 전투 연출, 현재 인기리에 방영 중인 원작 애니메이션 등 IP 게임의 특색을 적극 활용한 출시 전략으로 흥행 기대감을 높였다.도원암귀는 15일 낮 12시 일본 PC, 모바일 버전 정식 서비스를 시작했다."
+     "summary": []
     },
     {
-     "id": "c8b005a98ee9",
+     "id": "7cd038585913",
      "section": "app_update",
-     "title": "\"은행 앱에서 설민석 강의까지\"…1850만 하나원큐, 금융 넘어 일상 플랫폼으로",
-     "url": "https://www.techm.kr/news/articleView.html?idxno=158346",
-     "source": "테크M",
-     "published": "2026-12-15T09:19:20+09:00",
-     "image": "https://cdn.techm.kr/news/thumbnail/202612/158346_227905_1911_v150.jpg",
+     "title": "구글·오픈AI 'AI 비서' 승부수…제미나이 에이전트 한국 출시",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWmU2QXQ0VTc5Rllzd1pFenlWNjdxM3lqNDVsMUNUam1qclhlcW53VkNtUl9kQ3VyY1VPM1BMR0JpdE9jYXlsMjdQQnUxSUNkc2hqLThFOC1MNmdKQnE1UlJTZHhZVHJYVE5idEFVZmZKRTIzNFU2V1VGa1RYMy1TUw?oc=5",
+     "source": "이데일리",
+     "published": "2026-12-14T20:14:36+00:00",
+     "image": null,
      "tags": [],
-     "summary": [
-      "하나은행이 모바일뱅킹 앱 '하나원큐'를 생활 콘텐츠 플랫폼으로 키우고 있다.",
-      "계좌 조회와 송금, 금융상품 가입에 집중됐던 서비스에 역사 강의와 자녀 교육, 자산관리 영상까지 더하며 고객 접점을 넓히는 전략이다.",
-      "은행 거래가 없는 날에도 앱을 찾도록 만드는 것이 목표다."
-     ],
-     "changed": "하나은행은 올해 2월 모바일 앱을 전면 개편하며 개인 맞춤형 홈 화면과 통합 알림, 음성·초성 검색 기능 등을 도입했다."
+     "summary": []
     }
    ]
   },
@@ -236,17 +244,62 @@
    "title": "요즘 뜨는 신규 앱",
    "cards": [
     {
-     "id": "2af62309f2ac",
+     "id": "da50734f6a0b",
      "section": "new_apps",
-     "title": "이음큐브",
-     "url": "https://apps.apple.com/kr/app/%EC%9D%B4%EC%9D%8C%ED%81%90%EB%B8%8C/id6824723650",
+     "title": "버드 - AI 얼리버드",
+     "url": "https://apps.apple.com/kr/app/%EB%B2%84%EB%93%9C-ai-%EC%96%BC%EB%A6%AC%EB%B2%84%EB%93%9C/id6838129845",
      "source": "App Store",
      "published": null,
-     "image": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f0/c4/50/f0c45078-df04-1c95-91d9-162175b5f4b1/Placeholder.mill/1200x630wa.jpg",
      "tags": [],
      "rank": 1,
-     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4d/a4/c1/4da4c125-fa3b-e208-f146-c3fb83e5779e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/aa/43/92/aa439256-7e2b-2b1c-4402-7806edfcc0ca/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+     "one_liner": "시키기 전에 물어다 주고, 말하기 전에 콕 집어 챙기는 AI 얼리버드, 버드",
+     "trend": "새로 나온 앱",
+     "genre": "생산성"
+    },
+    {
+     "id": "a75d3e7144f8",
+     "section": "new_apps",
+     "title": "이음큐브 - 모두의 AI",
+     "url": "https://apps.apple.com/kr/app/%EC%9D%B4%EC%9D%8C%ED%81%90%EB%B8%8C-%EB%AA%A8%EB%91%90%EC%9D%98-ai/id6824723650",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/46/a7/47/46a74729-9178-b3f1-d0a3-bb312b23cb76/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 2,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/25/72/de/2572deba-c69a-fc23-2955-0ed0a8c68216/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
      "one_liner": "무엇이든 물어보세요",
+     "trend": "새로 나온 앱",
+     "genre": "생산성"
+    },
+    {
+     "id": "eea4f3c765ef",
+     "section": "new_apps",
+     "title": "헬리녹스 개러지 - Helinox Garage",
+     "url": "https://apps.apple.com/kr/app/%ED%97%AC%EB%A6%AC%EB%85%B9%EC%8A%A4-%EA%B0%9C%EB%9F%AC%EC%A7%80-helinox-garage/id6802759022",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/af/79/be/af79bec3-f485-a661-4904-a96ae3536564/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 3,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a5/f4/cb/a5f4cbfb-bde4-3556-0426-861856fb1643/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+     "one_liner": "글로벌 아웃도어 브랜드 헬리녹스(Helinox)의 공식 앱, Helinox Garage. 내 기어의 모든…",
+     "trend": "새로 나온 앱",
+     "genre": "라이프스타일"
+    },
+    {
+     "id": "8cd002110b30",
+     "section": "new_apps",
+     "title": "Togethery - 장보기 목록·공유 투두리스트",
+     "url": "https://apps.apple.com/kr/app/togethery-%EC%9E%A5%EB%B3%B4%EA%B8%B0-%EB%AA%A9%EB%A1%9D-%EA%B3%B5%EC%9C%A0-%ED%88%AC%EB%91%90%EB%A6%AC%EC%8A%A4%ED%8A%B8/id6782287287",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e0/61/71/e061710e-b61d-54c5-6d5c-63355b49d9f2/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 4,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a9/71/26/a971267b-fc7d-e363-b16b-16f915ac8efb/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+     "one_liner": "Togethery는 세상 심플한 우리가족 공유 리스트예요.",
      "trend": "새로 나온 앱",
      "genre": "생산성"
     },
@@ -259,7 +312,7 @@
      "published": null,
      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7e/c6/bf/7ec6bf83-ba37-c6a2-f08d-e501dac65b19/Placeholder.mill/1200x630wa.jpg",
      "tags": [],
-     "rank": 2,
+     "rank": 5,
      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/33/4e/75/334e751e-025b-3ebb-be33-c55ed943d84d/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
      "one_liner": "누구나 필요한 순간에 안심하고 맡기는 모두의 AI, 에이닷올!",
      "trend": "순위 새로 진입",
@@ -272,73 +325,28 @@
      "url": "https://apps.apple.com/kr/app/%EB%AA%A8%EB%91%90%EC%9D%98-ai-%EB%AA%A8%EC%95%84%EC%9D%B4/id6747667342",
      "source": "App Store",
      "published": null,
-     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/49/03/5c/49035c3d-c325-d53f-6e20-206ad1805321/Placeholder.mill/1200x630wa.jpg",
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fe/d1/af/fed1af65-31d3-936a-bad3-9ac5a619b146/Placeholder.mill/1200x630wa.jpg",
      "tags": [],
-     "rank": 3,
-     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/79/1b/49/791b4905-2d2d-1902-50fe-a4edd8a98207/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+     "rank": 6,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/28/50/fa/2850fa85-8831-0da4-61d0-cfe737d7ddff/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
      "one_liner": "모아이는 다양한 앱 언어를 지원합니다.",
      "trend": "순위 새로 진입",
      "genre": "교육"
     },
     {
-     "id": "0908622c16c9",
+     "id": "89d7eaab87a6",
      "section": "new_apps",
-     "title": "배스킨라빈스-배라를 배라앱으로!",
-     "url": "https://apps.apple.com/kr/app/%EB%B0%B0%EC%8A%A4%ED%82%A8%EB%9D%BC%EB%B9%88%EC%8A%A4-%EB%B0%B0%EB%9D%BC%EB%A5%BC-%EB%B0%B0%EB%9D%BC%EC%95%B1%EC%9C%BC%EB%A1%9C/id6742874436",
+     "title": "ZARA",
+     "url": "https://apps.apple.com/kr/app/zara/id547951480",
      "source": "App Store",
      "published": null,
-     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/83/5e/67/835e6773-62d9-db0c-9a94-24baf6d89e9a/Placeholder.mill/1200x630wa.jpg",
-     "tags": [],
-     "rank": 4,
-     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dc/ea/a1/dceaa19f-a70e-d208-3e4e-e60f1a6c1faa/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
-     "one_liner": "내가 자주 먹는 맛을 저장해 간편하게 주문할 수 있는 마이 플레이버, 함께 아이스크림을 고르고 주문하는",
-     "trend": "순위 새로 진입",
-     "genre": "음식 및 음료"
-    },
-    {
-     "id": "ba6b561a796b",
-     "section": "new_apps",
-     "title": "a-Shell mini",
-     "url": "https://apps.apple.com/kr/app/a-shell-mini/id1543537943",
-     "source": "App Store",
-     "published": null,
-     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/07/39/6a/07396a85-9336-da92-4e99-aeffb0e356f5/Placeholder.mill/1200x630wa.jpg",
-     "tags": [],
-     "rank": 5,
-     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/68/17/ec/6817ec5b-1655-861f-2f0d-73d83c97e9d4/AppIcon-mini-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-     "one_liner": "a-Shell mini is a complete local terminal emulator, allowing to run most Unix commands on you iOS device.",
-     "trend": "순위 새로 진입",
-     "genre": "개발자 도구"
-    },
-    {
-     "id": "d41ce023145b",
-     "section": "new_apps",
-     "title": "bhc 치킨 - Tasty, Crispy, Juicy!",
-     "url": "https://apps.apple.com/kr/app/bhc-%EC%B9%98%ED%82%A8-tasty-crispy-juicy/id6740256361",
-     "source": "App Store",
-     "published": null,
-     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c2/a2/ba/c2a2ba3e-a475-a8c0-4689-41dd377fba84/Placeholder.mill/1200x630wa.jpg",
-     "tags": [],
-     "rank": 6,
-     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/73/7e/64/737e64d1-a3d6-f6af-c064-67a79bbd3e3b/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
-     "one_liner": "나만의 메뉴 퀵오더부터 간편한 배달·포장 주문과",
-     "trend": "순위 새로 진입",
-     "genre": "라이프스타일"
-    },
-    {
-     "id": "d03c7cc3e964",
-     "section": "new_apps",
-     "title": "케이뱅크",
-     "url": "https://apps.apple.com/kr/app/%EC%BC%80%EC%9D%B4%EB%B1%85%ED%81%AC/id1178872627",
-     "source": "App Store",
-     "published": null,
-     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/79/be/01/79be0178-a23f-0204-017d-e3001fe90793/Placeholder.mill/1200x630wa.jpg",
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f7/87/96/f787965c-5953-9916-2bd3-dbed74adf702/Placeholder.mill/1200x630wa.jpg",
      "tags": [],
      "rank": 7,
-     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/54/60/58/546058b0-7611-05ca-791b-04bfff2b6597/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
-     "one_liner": "기분 좋은 금융생활의 시작, 1금융권 은행 케이뱅크",
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/81/15/d6/8115d680-cb5e-38fb-ad00-96053763306e/AppIcon-0-0-1x_U007emarketing-0-0-0-8-0-0-sRGB-0-85-220.png/512x512bb.jpg",
+     "one_liner": "\"Zara의 여성, 남성 및 키즈 컬렉션을 만나보세요.",
      "trend": "순위 새로 진입",
-     "genre": "금융"
+     "genre": "쇼핑"
     }
    ]
   },
@@ -388,68 +396,67 @@
    "title": "PM 실무",
    "cards": [
     {
-     "id": "29f58b551e72",
+     "id": "8a95da166c20",
      "section": "pm",
-     "title": "당신의 아이디어가 새로울 필요가 없는 이유 (Copy a lot, but not all)",
-     "url": "https://surfit.io/link/9ZqX7?from=rss",
+     "title": "에이전트가 읽는 디자인시스템 MCP 구축기 2편",
+     "url": "https://surfit.io/link/7AyOQ?from=rss",
      "source": "서핏",
-     "published": "2026-12-15T01:04:52+09:00",
-     "image": "https://content.surfit.io/thumbs/image/3Lxe3/9ZqX7/17271475136b1bb34903232.jpg/cover-center-2x.jpg?w=656&h=400&fill=solid&bg=F5F3F0&cv=3",
+     "published": "2026-12-16T00:02:47+09:00",
+     "image": "https://content.surfit.io/thumbs/image/3BlL9/7AyOQ/3944986106b211921a655f.webp/cover-center-2x.jpg?w=656&h=400&mode=cover&cv=3",
      "tags": [],
      "summary": [
-      "NFX의 General Partner인 James Currier는 NFX가 공개한 강연에서, Stanford 경영대학원의 투자 프로그램에 지원한 75개 팀 중 68개 팀, 약 90%의 아이디어가 나쁜 아이디어였다고 이야기합니다.",
-      "재능과 추진력을 모두 갖춘 창업자들이, 몇 년의 시간을 허비하게 될 아이디어를 붙잡고 있었다는 것입니다."
+      "가이드 텍스트는 DB로, 피그마엔 컴포넌트만 — 여기어때"
      ],
      "author": "서핏",
      "org": "서핏",
      "points": [
-      "90%의 나쁜 아이디어",
-      "새로운 것에서 시작하지 않은 빅테크의 창업자들",
-      "실행 비용이 낮아진 시대의 창업자에게"
+      "가이드 텍스트는 DB로, 피그마엔 컴포넌트만 — 여기어때"
      ]
     },
     {
-     "id": "f4e7a273794c",
+     "id": "72f5c7f54ced",
      "section": "pm",
-     "title": "AI가 SaaS를 죽인다는데, 우리 팀은 왜 Jira를 더 쓰게 됐나",
-     "url": "https://surfit.io/link/z9Va6?from=rss",
+     "title": "10년 쓰던 연 1억짜리 CRM을 버렸다",
+     "url": "https://surfit.io/link/vnOAl?from=rss",
      "source": "서핏",
-     "published": "2026-12-15T01:04:52+09:00",
-     "image": "https://content.surfit.io/thumbs/image/KEmYo/z9Va6/13507674506b1dfa2ef1928.png/cover-center-2x.jpg?w=656&h=400&mode=cover&cv=3",
+     "published": "2026-12-16T00:02:47+09:00",
+     "image": "https://content.surfit.io/thumbs/image/3NZE3/vnOAl/986145466b2083368f1de.png/cover-center-2x.jpg?w=656&h=400&fill=edge&cv=3",
      "tags": [],
      "summary": [
-      "2026년 초, 소프트웨어 업계에는 SaaSpocalypse라는 말이 돌았습니다.",
-      "SaaS와 종말(Apocalypse)을 합친 말로, AI 에이전트가 사람의 일을 대신하면 사람이 쓰던 SaaS도 필요 없어질 것이라는 우려에서 나온 말입니다.",
-      "실제로 소프트웨어 기업들의 주가가 크게 하락했고, Jira를 만드는 Atlassian은 2월 한 달에만 36% 떨어졌습니다."
+      "지난여름, 버즈빌은 10년 넘게 쓰던 세일즈포스를 내려놓았다.",
+      "연 라이선스만 약 1억 원이었다.",
+      "숫자만 보면 \"그 비싼 걸 왜 이제야 끊었나\" 싶지만 실제로는 반대다."
      ],
      "author": "서핏",
      "org": "서핏",
      "points": [
-      "OpenClaw로 AIOps 하기 — Jira 기록을 함께 쓰는 운영 에이전트를 도입하고 운영한 이야기",
-      "문서 링크는 AI 탐색에 도움이 될까 — 에이전트가 쓰는 팀 지식베이스에 대한 실험"
+      "1억 원짜리 관성",
+      "코드는 AI가 짰고 병목은 사람에게 남았다",
+      "탄약은 넘치는데 배럴은 귀하다"
      ]
     },
     {
-     "id": "5a546379d434",
+     "id": "487ae1697cce",
      "section": "pm",
-     "title": "20억 물류 자동화 제안서, PM이 다시 짠 순서",
-     "url": "https://yozm.wishket.com/magazine/detail/4083",
+     "title": "마케터 2명이 제 ERP 화면을 다 바꿨습니다",
+     "url": "https://yozm.wishket.com/magazine/detail/4052",
      "source": "요즘IT",
      "published": null,
-     "image": "https://yozm.wishket.com/media/news/4083/img-01.jpg",
+     "image": null,
      "tags": [],
      "summary": [
-      "제안서 제출까지 약 2주일, 실제로 집중할 수 있는 시간은 1주일뿐이었습니다.",
-      "국내 1위 타이어 기업의 물류 자동화 프로젝트는 창사 이래 최대 규모였지만, 진행 속도도 제안서 수준도 기대에 미치지 못하고 있었습니다.",
-      "AI·로봇·자동화처럼 기술이 앞서는 회사에서 고객 제안을 맡은 PM이라면 비슷한 상황을 겪어 봤을 겁니다."
+      "개발자가 없는 전기·통신 자재 도매 회사에서, 지금은 마케터 두 명이 ERP 화면을 직접 고치고 개발 서버에 올려 확인합니다.",
+      "손으로 입력하는 데만 지난 12개월 동안 약 2,843시간이 들고 세금계산서까지 국세청 홈택스에서 손으로 발행하던 현장이었다면, 강의 두 번으로는 이 간극을 메울 수 없었던 셈이죠.",
+      "그래서 자료를 띄우는 교육을 접고 같이 일하며 막히는 지점마다 알려주는 방식으로 바꿨고, 제가 만들어 둔 화면은 거의 다 사라졌습니다."
      ],
      "author": "요즘IT",
      "org": "요즘IT",
      "points": [
-      "RFP를 다시 읽으니 고객의 문제가 보였습니다",
-      "차별화는 기술을 더 넣는 것이 아니라 우리가 할 수 있는 것을 아는 것이다",
-      "가장 싼 가격이 아니라, 책임질 범위를 반영한 가격"
-     ]
+      "개발자가 없는 전기·통신 자재 도매 회사에서, 지금은 마케터 두 명이 ERP 화면을 직접 고치고 개발 서버에 올려 확인합니다.",
+      "손으로 입력하는 데만 지난 12개월 동안 약 2,843시간이 들고 세금계산서까지 국세청 홈택스에서 손으로 발행하던 현장이었다면, 강의 두 번으로는 이 간극을 메울 수 없었던 셈이죠.",
+      "그래서 자료를 띄우는 교육을 접고 같이 일하며 막히는 지점마다 알려주는 방식으로 바꿨고, 제가 만들어 둔 화면은 거의 다 사라졌습니다."
+     ],
+     "backfill": true
     }
    ]
   }
