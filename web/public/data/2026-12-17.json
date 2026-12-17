@@ -1,0 +1,440 @@
+{
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17T01:42:53Z",
+ "try_today": {
+  "name": "Uber(우버) - 택시 호출 플랫폼",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/eb/30/f7/eb30f721-f15a-8c0f-2a8b-0f7009ef2d82/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg",
+  "reason": "오늘 인기 순위에 새로 들어온 여행 앱이에요. 모두의 편안한 이동을 위한 Uber 앱을 만나보세요.",
+  "link": "https://apps.apple.com/kr/app/uber-%EC%9A%B0%EB%B2%84-%ED%83%9D%EC%8B%9C-%ED%98%B8%EC%B6%9C-%ED%94%8C%EB%9E%AB%ED%8F%BC/id368677368",
+  "card_id": "e5262be24dcc"
+ },
+ "sections": [
+  {
+   "id": "reading",
+   "title": "오늘의 읽을거리",
+   "cards": [
+    {
+     "id": "b-d-667ad77c",
+     "section": "reading",
+     "title": "데이터의 보관 창고, 데이터베이스 기초 이해하기",
+     "url": "https://yozm.wishket.com/magazine/detail/2908/",
+     "source": "요즘IT",
+     "published": "2024-12",
+     "image": null,
+     "tags": [],
+     "kind": "basic",
+     "track": "개발",
+     "topic": "데이터베이스·SQL 기초",
+     "topic_no": 3,
+     "topic_total": 12,
+     "learn": "테이블 구조, RDB와 NoSQL의 차이"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI 트렌드",
+   "cards": [
+    {
+     "id": "23ee4ee1874e",
+     "section": "ai",
+     "title": "네이버, AI 에이전트 '버드' 출시...생태계 앞세워 에이전트 대전 참전",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218501",
+     "source": "AI타임스",
+     "published": "2026-12-16T11:54:24+09:00",
+     "image": "https://cdn.aitimes.com/news/photo/202612/218501_223151_597.png",
+     "tags": [],
+     "summary": [
+      "국내 인터넷·모바일 서비스를 지배해 온 네이버가 자사 서비스와 밀착 연동되는 '믿을 수 있는' AI 에이전트를 내걸고 AI 비서 대전에 참전했다.",
+      "메타 '뮤즈', 오픈AI '닷츠', 스타트업의 '피클'에 이어 지난 15일 정부의 '모두의 AI'까지 정식 오픈한 가운데, 이들과의 초기 시장 힘겨루기 결과에 관심이 모아지고 있다.",
+      "네이버는 16일 개인형 AI 에이전트 앱 '버드(Bird)'를 출시했다고 밝혔다."
+     ]
+    },
+    {
+     "id": "d6451b2b33bc",
+     "section": "ai",
+     "title": "유디엠, '한컴유디엠'으로 사명 변경…AI 기반 마케팅 사업 강화",
+     "url": "https://zdnet.co.kr/view/?no=20261217102827",
+     "source": "ZDNet Korea",
+     "published": "2026-12-17T10:28:37+09:00",
+     "image": "https://image.zdnet.co.kr/2026/12/17/66d4c167a4b8ef62de63a3d971f8297b.jpg",
+     "tags": [],
+     "summary": [
+      "한컴그룹 계열 통합 마케팅 기업 유디엠이 사명을 변경하고 인공지능(AI)·데이터 기반 마케팅 사업 경쟁력 강화에 나선다.",
+      "유디엠은 사명을 '한컴유디엠'으로 변경하고 새로운 기업 이미지(CI)를 공개했다고 17일 밝혔다.",
+      "정식 법인명은 '주식회사 한컴유디엠'이다."
+     ]
+    },
+    {
+     "id": "a8ff2ac4e501",
+     "section": "ai",
+     "title": "현대차그룹, 삼성 출신 AI·보안 전문가 영입…232명 임원인사",
+     "url": "https://zdnet.co.kr/view/?no=20261217101501",
+     "source": "ZDNet Korea",
+     "published": "2026-12-17T10:24:28+09:00",
+     "image": "https://image.zdnet.co.kr/2021/01/02/14693779b36a91b3ced16d0bab3ec276.jpg",
+     "tags": [],
+     "summary": [
+      "현대자동차그룹이 부사장·전무 승진 규모를 33% 늘리고 삼성SDS 출신 인공지능(AI)·보안 전문가를 영입했다.",
+      "경영 안정에 무게를 두면서도 완성차 기술 경쟁력과 미래 신사업 역량을 동시에 강화하는 데 초점을 맞췄다.",
+      "현대차그룹은 17일 이 같은 내용을 담은 2026년 정기 임원인사를 실시했다고 밝혔다."
+     ]
+    },
+    {
+     "id": "c74745bcbf82",
+     "section": "ai",
+     "title": "Show GN: ArachneControl – 로그인된 내 브라우저로 수집하는 셀프호스트 수집기 (클릭 레시피 · MCP 에이전트)",
+     "url": "https://news.hada.io/topic?id=39152&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "source": "긱뉴스",
+     "published": "2026-12-17T10:06:14+09:00",
+     "image": null,
+     "tags": [],
+     "summary": [
+      "이미 로그인해 둔 내 브라우저 가 수집을 대신 합니다.",
+      "무엇을 어떻게 모을지는 서버가 그때그때 내려 보냅니다.",
+      "북마크릿을 한 번 등록하면 다시 바꿀 일이 없고, 수집 로직을 고칠 때는 서버만 바꾸면 됩니다."
+     ]
+    },
+    {
+     "id": "4051b02726df",
+     "section": "ai",
+     "title": "AI 시대, 현장 배치 엔지니어(FDE)의 채용 공고가 400% 증가한 이유",
+     "url": "https://news.hada.io/topic?id=39150&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "source": "긱뉴스",
+     "published": "2026-12-17T10:00:03+09:00",
+     "image": null,
+     "tags": [],
+     "summary": [
+      "고객과 직접 일하며 문제 발견부터 제품 설계, 개발, 배포까지 책임지는 현장 배치 엔지니어(FDE) 의 채용 공고가 1년간 400% 증가해 전 세계 약 1,500개에 달함 Lenny's Podcast에서 기업가치 30억 달러 규모의 AI 스타트업 Serval 의 초기 FDE인 Jack Gaul이 직무의 성장 배경과 실제 업무 방식을 소개 AI 코딩 도구로 고객과 대화하는 도중에도 프로토타입을 만들 수 있게 되면서, 무엇을 만들고 무엇을 만들지 않을지 판단하는 능력 이 더욱 중요해짐 Serval은 창업 이후 전통적인 PM을 한 명도 채용하지 않고, 고객 전담 전략가와 현장 …"
+     ]
+    },
+    {
+     "id": "84c897e9f12e",
+     "section": "ai",
+     "title": "AI 시대에 개발자가 알아야 할 인프라 구성 배포 with 클로드 코드",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218282",
+     "source": "AI타임스",
+     "published": "2026-12-17T09:00:00+09:00",
+     "image": "https://cdn.aitimes.com/news/photo/202612/218282_222817_1013.jpg",
+     "tags": [],
+     "summary": [
+      "애플리케이션 코드만 다루던 개발자에게 배포와 운영까지 일이 되는 시대다.",
+      "쿠버네티스는 엄두가 안 나는데 클로드 코드가 인프라까지 만들어 주느냐는 질문이 독자들 사이에서 나온다.",
+      "클로드 코드와 함께 인프라를 단계별로 쌓아 가는 실습서가 길벗이 지난 6월 펴낸『AI 시대에 개발자가 알아야 할 인프라 구성 배포 with 클로드 코드』다."
+     ]
+    },
+    {
+     "id": "34e6c51e3275",
+     "section": "ai",
+     "title": "AI Native 조직으로 가는 길 ― 오늘의 문서가 내일 AI의 지식이 되기까지",
+     "url": "https://surfit.io/link/lDBR9?from=rss",
+     "source": "서핏",
+     "published": "2026-12-17T00:02:29+09:00",
+     "image": "https://content.surfit.io/thumbs/image/KglL3/lDBR9/3987994376b211118c8d15.png/cover-center-2x.jpg?w=656&h=400&fill=edge&cv=3",
+     "tags": [],
+     "summary": [
+      "병목은 플랫폼이 아니라, AI가 읽을 수 있는 지식 — 카카오 기술 블로그"
+     ]
+    },
+    {
+     "id": "8b6de6307361",
+     "section": "ai",
+     "title": "AI 에이전트에게 '망상적(Delusional)' 프롬프트를 던져야 하는 이유",
+     "url": "https://surfit.io/link/vnOl2?from=rss",
+     "source": "서핏",
+     "published": "2026-12-17T00:02:29+09:00",
+     "image": null,
+     "tags": [],
+     "summary": [
+      "무모해 보이는 목표를 주어야 모델이 보수적 한계를 넘어선다."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "app_update",
+   "title": "앱 새 기능",
+   "cards": [
+    {
+     "id": "b60ba92163e6",
+     "section": "app_update",
+     "title": "\"하던 대로 해 지창배답게\"…최윤범-지창배 카톡 법정에 나왔다",
+     "url": "https://www.bloter.net/news/articleView.html?idxno=681575",
+     "source": "블로터",
+     "published": "2026-12-17T08:00:00+09:00",
+     "image": "https://cdn.bloter.net/news/thumbnail/202612/681575_297290_439_v150.jpg",
+     "tags": [],
+     "summary": [
+      "최윤범 고려아연 회장이 회삿돈으로 초·중학교 동창인 지창배 원아시아파트너스 대표의 가족 회사를 지원했다는 의혹과 관련해 두 사람이 주고받은 카카오톡 대화가 법정에 제출됐다.",
+      "고려아연 자금이 지 대표 측 회사로 들어가던 무렵, 최 회장이 지 대표로부터 상황을 직접 보고받고 격려한 내용이다.",
+      "최 회장이 당시 거래를 처음부터 알고 있었다는 결정적 증거(스모킹건)라는 주장이 나온다."
+     ]
+    },
+    {
+     "id": "3aec1c1cf00e",
+     "section": "app_update",
+     "title": "KT '모두의 AI' 이음큐브...검색 대신 쓸만하지만, 서비스 연동은 부족해",
+     "url": "https://www.techm.kr/news/articleView.html?idxno=158384",
+     "source": "테크M",
+     "published": "2026-12-16T10:00:00+09:00",
+     "image": null,
+     "tags": [],
+     "summary": [
+      "모두를 위한 AI서비스가 지난 15일 베일을 벗었다.",
+      "정부 주도로 누구나 무료로 AI 에이전트 서비스를 누릴 수 있도록 하겠다는 취지의 '모두의 AI' 서비스는 SK텔레콤과 KT, 카카오가 주도하는 컨소시엄이 각각 서비스를 내놨다.",
+      "서비스명은 SK텔레콤 '에이닷올', KT '이음큐브', 카카오 '톡톡박사'다.출시된 당일, KT의 '이음큐브'를 체험했다."
+     ],
+     "changed": "향후 구형 단말로 서비스 적용범위가 확대될 예정이다"
+    },
+    {
+     "id": "0a2a54917f3d",
+     "section": "app_update",
+     "title": "정부 혜택 찾고 KTX 예매까지...카톡 속 AI 도우미 '톡톡박사'",
+     "url": "https://www.techm.kr/news/articleView.html?idxno=158376",
+     "source": "테크M",
+     "published": "2026-12-16T10:00:00+09:00",
+     "image": null,
+     "tags": [],
+     "summary": [
+      "주민등록등본을 발급받거나 기차표를 예매하고, 연말정산에 필요한 정보를 찾기 위해 여러 애플리케이션(앱)을 오갈 필요가 없어졌다.",
+      "카카오톡 속으로 들어온 '톡톡박사'와 함께라면 친구와 대화하듯 이야기해 관련 정보를 찾아주고 서비스 신청과 예약까지 도와준다.",
+      "톡톡박사는 AI 서비스 이용 경험이 적은 이용자도 일상에서 다양한 AI 서비스를 손쉽게 활용할 수 있도록 했다.15일 카카오 컨소시엄은 모두의 AI인 톡톡박사를 공개했다."
+     ]
+    },
+    {
+     "id": "53cca1e5cd6f",
+     "section": "app_update",
+     "title": "이제 카톡 프사 몰래 바꾼다…‘조용히 업데이트’ 기능 도입",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBhMlkxOXNicjZkLXBzVll1YXE4UzdyQkIyaTdzY2ExdjY2a2NTR0F6d1E1M0E2ODU1dnFBb2VCaGctZV9YR3hmZVFrSEM0SmNYZnFJeDl2cmk?oc=5",
+     "source": "국민일보",
+     "published": "2026-12-16T02:16:45+00:00",
+     "image": null,
+     "tags": [],
+     "summary": []
+    },
+    {
+     "id": "4c78e9eed376",
+     "section": "app_update",
+     "title": "카카오톡 11차 업데이트…사진·동영상 설명 검색",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYbUhvd2hjY3c1MF82ZEg1ZzNjUXhsaXBBYjQ2b1lxemdta0ZLbzlxRDA4VldJRnY0clFLZVJzOGJpcVQyb09OSnVQcFZ0aDlVWldvczZ3MlJGczdvNFhTTFhMeXd6Wl9E?oc=5",
+     "source": "뉴스1",
+     "published": "2026-12-16T01:02:07+00:00",
+     "image": null,
+     "tags": [],
+     "summary": []
+    }
+   ]
+  },
+  {
+   "id": "new_apps",
+   "title": "요즘 뜨는 신규 앱",
+   "cards": [
+    {
+     "id": "e5262be24dcc",
+     "section": "new_apps",
+     "title": "Uber(우버) - 택시 호출 플랫폼",
+     "url": "https://apps.apple.com/kr/app/uber-%EC%9A%B0%EB%B2%84-%ED%83%9D%EC%8B%9C-%ED%98%B8%EC%B6%9C-%ED%94%8C%EB%9E%AB%ED%8F%BC/id368677368",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9a/d3/4e/9ad34e2a-7b3a-9cc2-ff27-7f4931ac6fac/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 1,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/eb/30/f7/eb30f721-f15a-8c0f-2a8b-0f7009ef2d82/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg",
+     "one_liner": "모두의 편안한 이동을 위한 Uber 앱을 만나보세요.",
+     "trend": "순위 새로 진입",
+     "genre": "여행"
+    },
+    {
+     "id": "d3c4a5e8b274",
+     "section": "new_apps",
+     "title": "X",
+     "url": "https://apps.apple.com/kr/app/x/id333903271",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/79/ed/f7/79edf7fb-404e-d9af-df7d-73643cdd6b00/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 2,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0c/cd/3a/0ccd3af0-c219-2d2c-54ab-b481882dc828/ProductionAppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+     "one_liner": "스포츠, 테크, 음악, 정치 등 무엇에 열정이 있든, X는 전 세계에서 지금 일어나는 일을 가장 앞자리에서…",
+     "trend": "순위 새로 진입",
+     "genre": "뉴스"
+    },
+    {
+     "id": "05348ea1c1b8",
+     "section": "new_apps",
+     "title": "Massimo Dutti: 아웃핏 스토어",
+     "url": "https://apps.apple.com/kr/app/massimo-dutti-%EC%95%84%EC%9B%83%ED%95%8F-%EC%8A%A4%ED%86%A0%EC%96%B4/id373282826",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5f/f7/f1/5ff7f105-685d-d7b2-21cc-181dc1e0d691/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 3,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/91/27/d6/9127d60d-3c44-0576-be79-f685c7bbaccb/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
+     "one_liner": "새로운 브랜드 앱을 통해 Massimo Dutti 컬렉션을 만나보세요.",
+     "trend": "순위 새로 진입",
+     "genre": "쇼핑"
+    },
+    {
+     "id": "0b14b67db05b",
+     "section": "new_apps",
+     "title": "쿠팡(Coupang)-모바일 쇼핑",
+     "url": "https://apps.apple.com/kr/app/%EC%BF%A0%ED%8C%A1-coupang-%EB%AA%A8%EB%B0%94%EC%9D%BC-%EC%87%BC%ED%95%91/id454434967",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/02/b6/39/02b6398b-1d83-d279-6411-570b0d6cefeb/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 4,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/91/f2/65/91f265ad-4fb6-afe5-75ed-023dbb9a84a4/AppIcon-0-0-1x_U007emarketing-0-11-0-sRGB-85-220.png/512x512bb.jpg",
+     "one_liner": "'로켓배송'은 내일 도착",
+     "trend": "순위 새로 진입",
+     "genre": "쇼핑"
+    },
+    {
+     "id": "d41ce023145b",
+     "section": "new_apps",
+     "title": "bhc 치킨 - Tasty, Crispy, Juicy!",
+     "url": "https://apps.apple.com/kr/app/bhc-%EC%B9%98%ED%82%A8-tasty-crispy-juicy/id6740256361",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c2/a2/ba/c2a2ba3e-a475-a8c0-4689-41dd377fba84/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 5,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/73/7e/64/737e64d1-a3d6-f6af-c064-67a79bbd3e3b/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
+     "one_liner": "나만의 메뉴 퀵오더부터 간편한 배달·포장 주문과",
+     "trend": "순위 새로 진입",
+     "genre": "라이프스타일"
+    },
+    {
+     "id": "7102cfe175bd",
+     "section": "new_apps",
+     "title": "Discord - 대화, 플레이, 어울리기",
+     "url": "https://apps.apple.com/kr/app/discord-%EB%8C%80%ED%99%94-%ED%94%8C%EB%A0%88%EC%9D%B4-%EC%96%B4%EC%9A%B8%EB%A6%AC%EA%B8%B0/id985746746",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b3/94/50/b3945023-25f3-5f09-9248-401849fd3e5c/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 6,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4c/b5/81/4cb58180-f3b4-0fb8-7d4f-4b629872bdd5/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+     "one_liner": "Discord는 게임을 위해 설계되었으며 친구들과 편안하게 시간을 보내거나 커뮤니티를 만들기에 아주 좋은…",
+     "trend": "순위 새로 진입",
+     "genre": "소셜 네트워킹"
+    },
+    {
+     "id": "94a5a8017cb4",
+     "section": "new_apps",
+     "title": "당근",
+     "url": "https://apps.apple.com/kr/app/%EB%8B%B9%EA%B7%BC/id1018769995",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/75/3f/e9/753fe90c-c345-6340-de01-38d752b2b93e/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 7,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2e/0c/25/2e0c251d-1152-c74d-2139-2b1e2ac9c6bb/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+     "one_liner": "당근은 중고 거래부터 동네 정보까지, 이웃들이 함께하는 지역 생활 커뮤니티예요.",
+     "trend": "순위 새로 진입",
+     "genre": "소셜 네트워킹"
+    }
+   ]
+  },
+  {
+   "id": "adoption",
+   "title": "국내 AI 도입 사례",
+   "cards": [
+    {
+     "id": "2c4bb98d9b2d",
+     "section": "adoption",
+     "title": "오라클, AI 도입 가속 위한 새 구매 모델 '유니버설 크레딧' 공개",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1WcHp6NXhZa1BlbTF4Z3VvOVp6UlEzNVMybkw4Q0VLcU1KLTltYVhlOC1hS29IYUs2RHZFLTJ1cWNEVDZ3UkxwVV8yN2xEd0lza2hXcUNzNTh4cGlIVTRF?oc=5",
+     "source": "헬로티",
+     "published": "2026-12-16T01:44:15+00:00",
+     "image": null,
+     "tags": [],
+     "summary": [],
+     "company": "오라클"
+    },
+    {
+     "id": "cd9fa62f1c9e",
+     "section": "adoption",
+     "title": "오라클, AI·클라우드 서비스 구매 체계 통합…기업 AI 도입 가속",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sb3Y3VjFGblgyaWdpUHNjc2JlQnItNEtFUWNmOGdUX19ONkEzUGtWeHY5akF4Tno4UE9yZ1EtcWxWcUltS25LbWsyNlUwdWxzejVleGZB?oc=5",
+     "source": "지디넷코리아",
+     "published": "2026-12-16T01:14:15+00:00",
+     "image": null,
+     "tags": [],
+     "summary": [],
+     "company": "오라클"
+    }
+   ]
+  },
+  {
+   "id": "pm",
+   "title": "PM 실무",
+   "cards": [
+    {
+     "id": "29f58b551e72",
+     "section": "pm",
+     "title": "당신의 아이디어가 새로울 필요가 없는 이유 (Copy a lot, but not all)",
+     "url": "https://surfit.io/link/9ZqX7?from=rss",
+     "source": "서핏",
+     "published": "2026-12-15T01:04:52+09:00",
+     "image": "https://content.surfit.io/thumbs/image/3Lxe3/9ZqX7/17271475136b1bb34903232.jpg/cover-center-2x.jpg?w=656&h=400&fill=solid&bg=F5F3F0&cv=3",
+     "tags": [],
+     "summary": [
+      "NFX의 General Partner인 James Currier는 NFX가 공개한 강연에서, Stanford 경영대학원의 투자 프로그램에 지원한 75개 팀 중 68개 팀, 약 90%의 아이디어가 나쁜 아이디어였다고 이야기합니다.",
+      "재능과 추진력을 모두 갖춘 창업자들이, 몇 년의 시간을 허비하게 될 아이디어를 붙잡고 있었다는 것입니다."
+     ],
+     "author": "서핏",
+     "org": "서핏",
+     "points": [
+      "90%의 나쁜 아이디어",
+      "새로운 것에서 시작하지 않은 빅테크의 창업자들",
+      "실행 비용이 낮아진 시대의 창업자에게"
+     ]
+    },
+    {
+     "id": "f4e7a273794c",
+     "section": "pm",
+     "title": "AI가 SaaS를 죽인다는데, 우리 팀은 왜 Jira를 더 쓰게 됐나",
+     "url": "https://surfit.io/link/z9Va6?from=rss",
+     "source": "서핏",
+     "published": "2026-12-15T01:04:52+09:00",
+     "image": "https://content.surfit.io/thumbs/image/KEmYo/z9Va6/13507674506b1dfa2ef1928.png/cover-center-2x.jpg?w=656&h=400&mode=cover&cv=3",
+     "tags": [],
+     "summary": [
+      "2026년 초, 소프트웨어 업계에는 SaaSpocalypse라는 말이 돌았습니다.",
+      "SaaS와 종말(Apocalypse)을 합친 말로, AI 에이전트가 사람의 일을 대신하면 사람이 쓰던 SaaS도 필요 없어질 것이라는 우려에서 나온 말입니다.",
+      "실제로 소프트웨어 기업들의 주가가 크게 하락했고, Jira를 만드는 Atlassian은 2월 한 달에만 36% 떨어졌습니다."
+     ],
+     "author": "서핏",
+     "org": "서핏",
+     "points": [
+      "OpenClaw로 AIOps 하기 — Jira 기록을 함께 쓰는 운영 에이전트를 도입하고 운영한 이야기",
+      "문서 링크는 AI 탐색에 도움이 될까 — 에이전트가 쓰는 팀 지식베이스에 대한 실험"
+     ]
+    },
+    {
+     "id": "9ec19bde9b5b",
+     "section": "pm",
+     "title": "AI 에이전트로 유튜브 댓글 추천 서비스 만들기(프롬프트와 하네스 차이)",
+     "url": "https://yozm.wishket.com/magazine/detail/4050",
+     "source": "요즘IT",
+     "published": null,
+     "image": null,
+     "tags": [],
+     "summary": [
+      "결과물은 금방 나오고 그럴듯한데, 막상 돌려 보면 동작하지 않는 경험, 바이브 코딩을 해본 사람이라면 한 번쯤 겪었을 겁니다.",
+      "프롬프트는 그때그때 하는 부탁이고, 하네스는 에이전트가 매번 돌아와 일하는 작업장이라면, 결과의 안정성은 그 작업장이 얼마나 잘 갖춰졌는지에 달린 셈이죠."
+     ],
+     "author": "요즘IT",
+     "org": "요즘IT",
+     "points": [
+      "결과물은 금방 나오고 그럴듯한데, 막상 돌려 보면 동작하지 않는 경험, 바이브 코딩을 해본 사람이라면 한 번쯤 겪었을 겁니다.",
+      "프롬프트는 그때그때 하는 부탁이고, 하네스는 에이전트가 매번 돌아와 일하는 작업장이라면, 결과의 안정성은 그 작업장이 얼마나 잘 갖춰졌는지에 달린 셈이죠.",
+      "댓글 1만 2천여 개를 모아 유튜브 시청자가 반응할 '맛있는 댓글'을 추천하는 에이전트를 4개월간 만들며, 완료 기준과 비교 기준선 없이는 그럴듯함과 진짜를 가를 수 없다는 것을 배웠습니다."
+     ],
+     "backfill": true
+    }
+   ]
+  }
+ ]
+}
