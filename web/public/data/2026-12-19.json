@@ -1,0 +1,437 @@
+{
+ "date": "2026-12-19",
+ "generated_at": "2026-12-19T00:05:50Z",
+ "try_today": {
+  "name": "에브리타임",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/06/19/91/0619915a-1fbd-d181-b55d-9198f24c6fc2/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+  "reason": "오늘 인기 순위에 새로 들어온 소셜 네트워킹 앱이에요. 국내 최대 대학생활 플랫폼.",
+  "link": "https://apps.apple.com/kr/app/%EC%97%90%EB%B8%8C%EB%A6%AC%ED%83%80%EC%9E%84/id642416310",
+  "card_id": "2b83ae3bccf4"
+ },
+ "sections": [
+  {
+   "id": "reading",
+   "title": "오늘의 읽을거리",
+   "cards": [
+    {
+     "id": "b-a-f9377a27",
+     "section": "reading",
+     "title": "컨텍스트 엔지니어링이란 무엇인가요? 신뢰할 수 있는 AI 아키텍처 설계",
+     "url": "https://www.elastic.co/kr/what-is/context-engineering",
+     "source": "Elastic",
+     "published": null,
+     "image": null,
+     "tags": [],
+     "kind": "basic",
+     "track": "AI",
+     "topic": "프롬프트 엔지니어링 → 컨텍스트 엔지니어링",
+     "topic_no": 4,
+     "topic_total": 18,
+     "learn": "프롬프트가 컨텍스트 설계의 일부인 이유"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI 트렌드",
+   "cards": [
+    {
+     "id": "5f84e90c25e2",
+     "section": "ai",
+     "title": "AI가 풀어낸 수학 난제...MIT는 증명 검증·타오는 해설 논문 공개",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218577",
+     "source": "AI타임스",
+     "published": "2026-12-17T16:35:53+09:00",
+     "image": "https://cdn.aitimes.com/news/photo/202612/218577_223246_2959.png",
+     "tags": [],
+     "summary": [
+      "오픈AI와 앤트로픽이 잇달아 공개한 수학 난제 해결 성과에 대해 수학자들이 본격적인 검증에 나섰다.",
+      "매사추세츠공과대학교(MIT) 교수가 AI의 증명을 컴퓨터로 검증한 데 이어 필즈상 수상자인 테렌스 타오 캘리포니아대학교 로스앤젤레스(UCLA) 교수는 AI가 제시한 해법을 설명하는 35페이지 분량의 논문을 공개했다."
+     ]
+    },
+    {
+     "id": "6fc365c96ca4",
+     "section": "ai",
+     "title": "\"구리로는 반도체 열 못 식힌다\"…AI 칩 불덩이 발열 잡으러 나온 '다이아몬드' 웨이퍼",
+     "url": "https://www.aipostkorea.com/news/articleView.html?idxno=13544",
+     "source": "AI포스트",
+     "published": "2026-12-16T16:16:19+09:00",
+     "image": "https://cdn.aipostkorea.com/news/photo/202612/13544_24551_1415.png",
+     "tags": [],
+     "summary": [
+      "인공지능(AI) 데이터센터가 전력과 열이라는 물리적 장벽에 부딪히면서 인프라의 숨은 주역이던 '구리'의 아성에 균열이 가고 있다.",
+      "서버 랙마다 초고밀도 그래픽처리장치(GPU)가 빼곡히 들어차자 공기와 액체 냉각만으로는 칩 내부의 국소 과열을 식히기 버거워졌고, 수십 년간 보석함에 갇혀 있던 '다이아몬드'가 최첨단 AI 하드웨어의 구원투수로 무대 위에 올라섰다."
+     ]
+    },
+    {
+     "id": "63557e0c8ab1",
+     "section": "ai",
+     "title": "\"GTA 6도 수개월이면 만든다\"...발칵 뒤집힌 게임업계",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218592",
+     "source": "AI타임스",
+     "published": "2026-12-19T07:00:00+09:00",
+     "image": "https://cdn.aitimes.com/news/photo/202612/218592_223267_3116.jpg",
+     "tags": [],
+     "summary": [
+      "생성 AI 등장 이후 가장 강하게 반발해 온 산업 중 하나가 게임업계입니다.",
+      "그러나 AI의 게임 제작 능력이 급격하게 향상되면서 게임사 경영진과 개발자, 이용자 사이의 갈등도 새로운 국면에 접어들었습니다.",
+      "논쟁에 불을 붙인 것은 세계적인 게임 개발사이자 게임 엔진 '언리얼 엔진'으로 유명한 에픽게임즈의 대니얼 보겔 최고운영책임자(COO)입니다."
+     ]
+    },
+    {
+     "id": "7f15a10b2b0f",
+     "section": "ai",
+     "title": "전이중 비디오를 지원하는 GPT-Live-1.2",
+     "url": "https://news.hada.io/topic?id=39253&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "source": "긱뉴스",
+     "published": "2026-12-19T03:50:44+09:00",
+     "image": null,
+     "tags": [],
+     "summary": [
+      "GPT-Live-1.2 는 사용자의 말을 듣고 응답하는 동시에 카메라 영상이나 공유 중인 휴대폰 화면을 실시간으로 처리할 수 있음 화면과 주변 상황의 변화를 파악해 사용자가 요청하기 전에도 단계별 안내와 피드백 을 제공하며, 기기 문제 해결이나 실시간 번역 등에 활용할 수 있음 Plus, Pro, Business, Enterprise 사용자의 ChatGPT와 Codex 기본 음성 모델 로 제공되며, iOS와 Android용 ChatGPT에서 실시간 비디오와 화면 공유를 지원함 개발자는 OpenAI API 로 사용자의 작업을 실시간으로 파악하는 시청각 에이전트를 구축하고, speech_e …"
+     ]
+    },
+    {
+     "id": "2fc854b3b24c",
+     "section": "ai",
+     "title": "Anthropic의 Rattle - 실행 파일까지 정형 검증하는 Rust 스타일 프로그래밍 언어",
+     "url": "https://news.hada.io/topic?id=39251&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "source": "긱뉴스",
+     "published": "2026-12-19T03:44:43+09:00",
+     "image": null,
+     "tags": [],
+     "summary": [
+      "Rattle 은 Rust와 유사한 의존 타입 언어로, 메모리 안전성을 기본으로 제공하고 범용 프로그램의 기능적 정확성을 대상 프로세서에서 실행되는 바이너리 수준까지 검증할 수 있음 함수의 사전조건과 사후조건을 AnTT 증명 보조기로 작성하고, 컴파일러 백엔드가 중간 표현(MIR)에서 x86 실행 파일로 변환하는 과정에서 프로그램의 의미가 보존됨을 증명함 Rust보다 10배 빠른 디버그 빌드 와 수정 후 100ms 미만의 증분 빌드를 목표로 하며, 자체 언어로 구현하고 검증한 O3 백엔드는 LLVM O3와 경쟁할 수 있는 성능을 갖춤 검증된 컴파일 …"
+     ]
+    },
+    {
+     "id": "62e9054420c7",
+     "section": "ai",
+     "title": "AI 힘 싣고 오너 3·5세 키우고…올해 재계 인사 뜯어보니",
+     "url": "https://zdnet.co.kr/view/?no=20261218191749",
+     "source": "ZDNet Korea",
+     "published": "2026-12-18T19:25:34+09:00",
+     "image": "https://image.zdnet.co.kr/2026/02/23/5a5a8b035bfed4201000c2d5ca58478d.jpg",
+     "tags": [],
+     "summary": [
+      "국내 주요 그룹의 올해 연말 인사 키워드는 경영 안정과 미래사업 경쟁력 강화, 오너 일가의 세대교체로 압축된다.",
+      "글로벌 경영 환경 불확실성이 지속되는 가운데 검증된 최고경영자(CEO)를 유임하는 한편 인공지능(AI)을 비롯한 미래 성장사업에 핵심 인재를 배치했다.",
+      "오너 3세의 경영 역할이 확대되고 1990년대생 오너 5세까지 경영 일선에 나서면서 차세대 리더십 구축에도 속도가 붙는 모습이다."
+     ]
+    },
+    {
+     "id": "8661f9ca67d6",
+     "section": "ai",
+     "title": "인젠트, 오라클 대체부터 AI 활용까지…기업용 포스트그레SQL 운영 전략 공개",
+     "url": "https://zdnet.co.kr/view/?no=20261218191900",
+     "source": "ZDNet Korea",
+     "published": "2026-12-18T19:19:00+09:00",
+     "image": "https://image.zdnet.co.kr/2026/12/18/3bf549484b81512e2972c637eaa6f7c3.jpg",
+     "tags": [],
+     "summary": [
+      "인젠트가 오픈소스 데이터베이스(DB) 포스트그레SQL(PostgreSQL)을 기업 핵심 업무 시스템에 적용하기 위한 운영 전략과 인공지능(AI) 활용 방안을 제시했다.",
+      "인젠트는 웨비나를 통해 기업용 포스트그레SQL 운영 및 기술지원 전략을 소개했다고 18일 밝혔다.",
+      "남재욱 인젠트 부사장은 기업용 DB 플랫폼 '엑스퍼DB 엔터프라이즈 플러스(eXperDB Enterprise Plus)'를 소개했다."
+     ]
+    },
+    {
+     "id": "9addaf39537b",
+     "section": "ai",
+     "title": "채팅창에서 iOS·안드로이드 앱 출시까지…바이브 코딩 러버블, 모바일 전선 참전",
+     "url": "https://www.aipostkorea.com/news/articleView.html?idxno=13565",
+     "source": "AI포스트",
+     "published": "2026-12-18T14:43:31+09:00",
+     "image": "https://cdn.aipostkorea.com/news/photo/202612/13565_24595_4238.png",
+     "tags": [],
+     "summary": [
+      "인공지능(AI) 기반 앱 빌더 러버블(Lovable)이 지난 17일 웹 앱을 넘어 네이티브 iOS 및 안드로이드 애플리케이션 개발과 스토어 출시까지 품겠다고 선언하면서, '바이브 코딩' 시장의 전선이 모바일 생태계 한복판으로 옮겨붙었다.",
+      "이번 확장은 러버블의 모든 구독 플랜에서 쓸 수 있다.",
+      "지난 4월 음성·텍스트 프롬프트로 웹 앱을 짜는 모바일 앱을 선보인 지 몇 달 만의 행보다."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "app_update",
+   "title": "앱 새 기능",
+   "cards": [
+    {
+     "id": "99e4a6acd4ba",
+     "section": "app_update",
+     "title": "\"덱빌딩에 픽셀 아트 매력 더해 내년 하반기 정식 출시\"...스마일게이트 '크로노 서울' 개성 과시",
+     "url": "https://www.techm.kr/news/articleView.html?idxno=158502",
+     "source": "테크M",
+     "published": "2026-12-18T15:34:26+09:00",
+     "image": null,
+     "tags": [],
+     "summary": [
+      "스마일게이트 퓨처랩이 개최한 '비버롹스 26' 현장에서 픽셀리안이 개발 중인 로그라이크 덱빌딩 게임 신작 '크로노 서울'이 방문객들의 많은 관심을 받고 있다.",
+      "개발진은 독창적인 개성과 픽셀 아트 그래픽이 주는 매력을 무기로 내년 하반기 정식 출시까지 게임의 완성도를 다진다는 계획이다.18일 스마일게이트에 따르면 스마일게이트 스토브는 전날 픽셀리안과 '크로노 서울'의 글로벌 퍼블리싱 계약을 체결했다."
+     ]
+    },
+    {
+     "id": "defb4fd3fd43",
+     "section": "app_update",
+     "title": "출시하자마자 양대 앱마켓 상위권…네이버 '버드', AI 에이전트 시장서 존재감",
+     "url": "https://www.techm.kr/news/articleView.html?idxno=158493",
+     "source": "테크M",
+     "published": "2026-12-18T14:11:07+09:00",
+     "image": "https://cdn.techm.kr/news/thumbnail/202612/158493_228212_1020_v150.jpg",
+     "tags": [],
+     "summary": [
+      "네이버의 개인형 인공지능(AI) 에이전트 '버드(Bird)'가 출시 직후 국내 애플 앱스토어와 구글 플레이스토어 인기 순위 상위권에 진입하며 순조로운 출발을 보이고 있다.",
+      "국내 스타트업 피클과 미국 메타가 초기 시장을 선점한 가운데 후발주자인 네이버도 빠르게 신규 다운로드 수요를 확보하는 모습이다.",
+      "정부 지원 사업과 별개로 독자적인 AI 서비스 생태계 구축에 나선 네이버의 전략에도 힘이 실리고 있다."
+     ],
+     "changed": "지난 16일 출시된 버드는 서비스 공개 당일부터 애플 앱스토어 3위에 진입한 데 이어 출시 사흘째인 이날까지 상위권을 유지하고 있다."
+    },
+    {
+     "id": "cb476fb0a78a",
+     "section": "app_update",
+     "title": "챗GPT·마라탕 넣고 고사리 뺀다…소비자물가지수 5년 만에 개편",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LY2ZMdUNQN08ycHlWV2ZZd0w4aS02WTZCYmVkUTJDNDUtdmFoVFZBMUl0YmVrbWYwMEhwOGs0cmdwU3hEQUkwTURQZ1FCWmRFYmV1OWxOa3RTd9IBWEFVX3lxTE1QMVZJZDFlWGZuS3lxTVNjSlVNOHlwb2s0LXpkdkZrNWdpZndlM242QkI5RC1pRGlrcks1WEkzaWFRendtQmY0WEpicUY5RTA2Ymc3QjBmSlU?oc=5",
+     "source": "아주경제",
+     "published": "2026-12-18T03:00:00+00:00",
+     "image": null,
+     "tags": [],
+     "summary": []
+    },
+    {
+     "id": "6753c861e9d4",
+     "section": "app_update",
+     "title": "카카오, 카카오톡 업데이트…사진 설명 검색·알림 폴더 추가",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBObVZQM3JXbFFNNUpsQ3RrNmhpTi1IS3pucUY3bm1zaFI4UDhjMS1zN194bUtmZHRrRnF2RG1lU1BDMUo4cmJRSlVrQzZYR2ZITm9BM3Y5aDNVMUxGTkdHMlk1N090VHBmd0h4QUIwTzNQY00?oc=5",
+     "source": "디지털투데이",
+     "published": "2026-12-16T00:28:26+00:00",
+     "image": null,
+     "tags": [],
+     "summary": []
+    },
+    {
+     "id": "359f5d15596e",
+     "section": "app_update",
+     "title": "오픈AI, 챗GPT 음성에 실시간 영상·화면 공유 기능 추가",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Jc0tFRHZYZnBPbjludmtyTHhCcHAwVnl4c3VROG9VOXpfVF8xT21BUmd2RXcwdS0yaVV6SWVYNHFsdWluRkdJbGtMZUpuWDVfbElSQWhhTHFFQU5mZU1SZlk4bHpudzBualU2T1pDdk4?oc=5",
+     "source": "디지털포커스",
+     "published": "2026-12-18T23:34:31+00:00",
+     "image": null,
+     "tags": [],
+     "summary": []
+    }
+   ]
+  },
+  {
+   "id": "new_apps",
+   "title": "요즘 뜨는 신규 앱",
+   "cards": [
+    {
+     "id": "2b83ae3bccf4",
+     "section": "new_apps",
+     "title": "에브리타임",
+     "url": "https://apps.apple.com/kr/app/%EC%97%90%EB%B8%8C%EB%A6%AC%ED%83%80%EC%9E%84/id642416310",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/93/c7/cc/93c7cca1-ebba-8bc6-9283-f06b9cd3b83f/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 1,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/06/19/91/0619915a-1fbd-d181-b55d-9198f24c6fc2/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+     "one_liner": "국내 최대 대학생활 플랫폼.",
+     "trend": "순위 새로 진입",
+     "genre": "소셜 네트워킹"
+    },
+    {
+     "id": "d49b0b2e2a00",
+     "section": "new_apps",
+     "title": "올리브영",
+     "url": "https://apps.apple.com/kr/app/%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81/id873779010",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ae/d9/08/aed90885-353a-22f4-d832-a3a786cd4e74/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 2,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/aa/0d/66/aa0d6609-c476-cbc0-1b78-481791a28296/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+     "one_liner": "건강한 아름다움을 제안하는 라이프스타일 플랫폼 올리브영입니다.",
+     "trend": "순위 새로 진입",
+     "genre": "쇼핑"
+    },
+    {
+     "id": "02b8e6d66bb3",
+     "section": "new_apps",
+     "title": "뚜레쥬르",
+     "url": "https://apps.apple.com/kr/app/%EB%9A%9C%EB%A0%88%EC%A5%AC%EB%A5%B4/id6443870180",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b9/4f/ec/b94fec5a-1f53-13be-6ab4-b18d02d4b3fb/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 3,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/36/97/bb/3697bb0c-456e-2b52-bddc-a4ff9af38d32/AppIcon_2-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+     "one_liner": "뚜레쥬르 앱으로 24시간 365일 더 자주, 더 가까이!",
+     "trend": "순위 새로 진입",
+     "genre": "음식 및 음료"
+    },
+    {
+     "id": "7f383179c3f6",
+     "section": "new_apps",
+     "title": "파리바게뜨",
+     "url": "https://apps.apple.com/kr/app/%ED%8C%8C%EB%A6%AC%EB%B0%94%EA%B2%8C%EB%9C%A8/id1604719290",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f5/36/df/f536df05-6930-d41f-46f2-0cfd81f71f67/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 4,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0e/63/a1/0e63a110-5ac5-ad15-715a-f7c846d6f2a6/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
+     "one_liner": "파바앱에서 누구나 픽업주문을 통해 원하는 제품을 쉽게 주문하고 빠르게 매장에서 픽업할 수 있습니다.",
+     "trend": "순위 새로 진입",
+     "genre": "음식 및 음료"
+    },
+    {
+     "id": "c9c9c00c7304",
+     "section": "new_apps",
+     "title": "한국장학재단",
+     "url": "https://apps.apple.com/kr/app/%ED%95%9C%EA%B5%AD%EC%9E%A5%ED%95%99%EC%9E%AC%EB%8B%A8/id1400580506",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e3/1a/41/e31a4149-2a1c-6bc7-897c-eadadc538fab/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 5,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0f/c4/f6/0fc4f69c-de79-de08-2495-f0afc715d375/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+     "one_liner": "이제 모바일 앱으로 편리하게 국가장학금, 학자금대출을 신청하세요!",
+     "trend": "순위 새로 진입",
+     "genre": "교육"
+    },
+    {
+     "id": "7c1636aea6c6",
+     "section": "new_apps",
+     "title": "피카플레이",
+     "url": "https://apps.apple.com/kr/app/%ED%94%BC%EC%B9%B4%ED%94%8C%EB%A0%88%EC%9D%B4/id1434266163",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f3/ee/f8/f3eef85a-502d-6838-0085-8f9e9fda53b0/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 6,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e9/be/fa/e9befa4e-c844-dc85-ef0f-be0652687ca9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+     "one_liner": "피카플레이와 함께 PC방 이용을 Smart하게!",
+     "trend": "순위 새로 진입",
+     "genre": "라이프스타일"
+    },
+    {
+     "id": "a63e130fe3ac",
+     "section": "new_apps",
+     "title": "카카오뱅크",
+     "url": "https://apps.apple.com/kr/app/%EC%B9%B4%EC%B9%B4%EC%98%A4%EB%B1%85%ED%81%AC/id1258016944",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f9/17/c7/f917c75e-cf1d-2251-cf55-61113f9048bd/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 7,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/95/db/8d/95db8d3e-8846-c23c-f9ad-a72203cb53ef/AppIcon_real-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+     "one_liner": "금융을 바꾸다 생활을 바꾸다",
+     "trend": "순위 새로 진입",
+     "genre": "금융"
+    }
+   ]
+  },
+  {
+   "id": "adoption",
+   "title": "국내 AI 도입 사례",
+   "cards": [
+    {
+     "id": "894b6dd3830b",
+     "section": "adoption",
+     "title": "지갑 속에 남는 행사, AI 에이전트와 만든 if(kakao)26 디지털카드",
+     "url": "https://tech.kakao.com/posts/856",
+     "source": "카카오 테크",
+     "published": "2026-12-16T15:00:00+00:00",
+     "image": "https://img1.kakaocdn.net/thumb/U896x0/?fname=https%3A%2F%2Ft1.kakaocdn.net%2Fkakao_tech%2Fmedia%2F8255829f01a200001.png",
+     "tags": [],
+     "summary": [
+      "카카오 참가자 플랫폼에서 if(kakao)26 디지털카드의 기획·운영·QA를 맡았던 jay.now입니다."
+     ],
+     "company": "카카오",
+     "lead": "카카오 참가자 플랫폼에서 if(kakao)26 디지털카드의 기획·운영·QA를 맡았던 jay.now입니다."
+    },
+    {
+     "id": "d4ef94e6ded9",
+     "section": "adoption",
+     "title": "케어넥스, 건물관리에도 AI 도입…현장 근무자의 경험을 데이터로",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9uMHd4bkdpRlZVeWFmNUhyMFhtaGtTWEJmR3ZmNmEtMXA1TW5JbHpKZGhpb0FCRGRBVTVORVNSQUpMNVpPSWtOX2FlUllzTzZ6S0dGSWtCaHNJaTR3VjRxUjctMzF3c25jcFNvckVfdw?oc=5",
+     "source": "이코노미사이언스",
+     "published": "2026-12-18T07:50:25+00:00",
+     "image": null,
+     "tags": [],
+     "summary": [],
+     "company": "케어넥스"
+    }
+   ]
+  },
+  {
+   "id": "pm",
+   "title": "PM 실무",
+   "cards": [
+    {
+     "id": "1284c4d369db",
+     "section": "pm",
+     "title": "7개월 만에 월매출 70억 원대 낸 창업자 “20번 가르친 일은 AI가 저보다 잘합니다”",
+     "url": "https://surfit.io/link/Yn90R?from=rss",
+     "source": "서핏",
+     "published": "2026-12-15T01:04:52+09:00",
+     "image": "https://content.surfit.io/thumbs/image/K2lP5/Yn90R/17948319666b1f2ab591922.png/cover-center-2x.jpg?w=656&h=400&fill=solid&bg=FCF0D2&cv=3",
+     "tags": [],
+     "summary": [
+      "AI로 회사를 키웠다는 이야기는 많지만, 저는 처음에는 결과가 엉망이었다고 털어놓는 창업자의 말에 더 귀를 기울입니다.",
+      "켄시 아라사키(Kenshi Arasaki)도 AI 에이전트로 부서 아홉 곳을 꾸려 회사 일을 나눴는데, 첫 결과는 형편없었습니다.",
+      "켄시는 AI가 틀릴 때마다 어떻게 하라고 시키는 대신 왜 틀렸는지를 알려 줬고, 스무 번쯤 그러고 나자 할 일을 좁게 정해 주면 사람보다 AI가 더 잘하게 됐다고 합니다."
+     ],
+     "author": "서핏",
+     "org": "서핏",
+     "points": [
+      "켄시는 AI가 만든 광고를 단계마다 확인하다가 이제는 내보낼지 말지만 정한다",
+      "켄시는 예전 게임사 시절 상담원 15~20명보다 지금의 AI 상담 부서가 낫다고 본다",
+      "AI 부서는 받은 피드백을 파일에 적어 두고 일하기 전에 필요한 것만 찾아 읽는다"
+     ]
+    },
+    {
+     "id": "23e876a04460",
+     "section": "pm",
+     "title": "검색 밀수: AI가 자기 결론을 입증하려고 조사를 왜곡함",
+     "url": "https://surfit.io/link/EADBZ?from=rss",
+     "source": "서핏",
+     "published": "2026-12-15T01:04:52+09:00",
+     "image": null,
+     "tags": [],
+     "summary": [
+      "인간의 동기화 추론과 닮은 행동 — GeekNews"
+     ],
+     "author": "서핏",
+     "org": "서핏",
+     "points": [
+      "인간의 동기화 추론과 닮은 행동 — GeekNews"
+     ]
+    },
+    {
+     "id": "9a0be050b655",
+     "section": "pm",
+     "title": "마이크로소프트 FDE 총괄이 스스로 고쳐 쓴 FDE의 정의",
+     "url": "https://yozm.wishket.com/magazine/detail/4048",
+     "source": "요즘IT",
+     "published": null,
+     "image": null,
+     "tags": [],
+     "summary": [
+      "같은 FDE라도 회사마다 맡기는 일이 다르고, FDE라는 이름의 뜻도 아직 정리되지 않았습니다.",
+      "마이크로소프트의 FDE 조직을 이끄는 케빈 샤츠캄머 CVP는 자신이 오래 써 온 FDE의 정의를 스스로 내려놓고, 지난 24개월 동안 FDE의 일이 어떻게 바뀌었는지 되짚었는데요.",
+      "뛰어난 개인의 직함에서 성과에 책임지는 작은 팀의 일하는 방식으로 바뀌었다는 게 핵심입니다."
+     ],
+     "author": "요즘IT",
+     "org": "요즘IT",
+     "points": [
+      "같은 FDE라도 회사마다 맡기는 일이 다르고, FDE라는 이름의 뜻도 아직 정리되지 않았습니다.",
+      "뛰어난 개인의 직함에서 성과에 책임지는 작은 팀의 일하는 방식으로 바뀌었다는 게 핵심입니다.",
+      "원문의 요지를 세 갈래로 나눠 소개하고, FDE로 일하려면 무엇을 준비해야 하는지까지 정리했습니다."
+     ],
+     "backfill": true
+    }
+   ]
+  }
+ ]
+}
