@@ -1,0 +1,426 @@
+{
+ "date": "2026-12-21",
+ "generated_at": "2026-12-21T00:09:54Z",
+ "try_today": {
+  "name": "Club Avolta",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1e/6b/50/1e6b50a9-b518-18c7-350a-f93a0590f60f/Production-AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+  "reason": "오늘 인기 순위에 새로 들어온 여행 앱이에요. Red By Dufry를 개편하여 더욱 다양한 여행 경험을 선사하는 새로운 서비스입니다.",
+  "link": "https://apps.apple.com/kr/app/club-avolta/id1108485056",
+  "card_id": "29ae696375d5"
+ },
+ "sections": [
+  {
+   "id": "reading",
+   "title": "오늘의 읽을거리",
+   "cards": [
+    {
+     "id": "b-p-5a63b8a7",
+     "section": "reading",
+     "title": "웹 기획 산출물: 요구사항 정의서 작성하기",
+     "url": "https://yozm.wishket.com/magazine/detail/924",
+     "source": "요즘IT",
+     "published": "2021-08",
+     "image": null,
+     "tags": [],
+     "kind": "basic",
+     "track": "기획",
+     "topic": "기능 명세·요구사항 정의서",
+     "topic_no": 5,
+     "topic_total": 15,
+     "learn": "요구사항 ID와 항목 구성 방법"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI 트렌드",
+   "cards": [
+    {
+     "id": "d3e337207f7c",
+     "section": "ai",
+     "title": "엔비디아, GPU 판매 대신 임대료 배분 추진...시간당 5달러 우선 확보",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218620",
+     "source": "AI타임스",
+     "published": "2026-12-18T15:59:49+09:00",
+     "image": "https://cdn.aitimes.com/news/photo/202612/218620_223296_2321.png",
+     "tags": [],
+     "summary": [
+      "엔비디아가 해외 클라우드 업체에 AI 서버를 판매하는 대신 소유권을 유지하고 GPU 임대료를 나눠 갖는 사업 모델의 구체적인 조건을 제시했다.",
+      "GPU 한개당 시간당 임대료에서 5달러(약 6700원)를 우선 확보하는 방식이다.",
+      "블룸버그는 17일(현지시간) 사안에 정통한 소식통을 인용, 엔비디아가 차세대 AI 반도체 '베라 루빈 200'을 사용할 해외 클라우드 업체들과 이같은 조건으로 다년 계약을 추진하고 있다고 전했다."
+     ]
+    },
+    {
+     "id": "b9a4521b6ae9",
+     "section": "ai",
+     "title": "LLMOps에서 AgentOps로",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218561",
+     "source": "AI타임스",
+     "published": "2026-12-21T09:00:00+09:00",
+     "image": "https://cdn.aitimes.com/news/photo/202612/218561_223220_442.jpg",
+     "tags": [],
+     "summary": [
+      "저자는 현장의 혼란에서 출발해 데모 수준의 에이전트를 신뢰할 수 있는 시스템으로 전환하는 실전 운영 기준을 제시합니다.",
+      "이 책은 사내 비서 에이전트 프로젝트를 통해 구축, 관측, 통제의 간극을 메우며 AI 백엔드 개발자와 플랫폼 아키텍트가 즉시 적용할 수 있는 보안 거버넌스와 운영 체크리스트를 담았습니다.",
+      "에이전트를 만드는 일은 쉬워졌지만 서비스에 올려 굴리는 일은 전혀 다른 문제다."
+     ]
+    },
+    {
+     "id": "8def4484e158",
+     "section": "ai",
+     "title": "Muse Video 2 - 소리가 있는 영상을 생성하고 편집하는 Meta의 AI 모델",
+     "url": "https://news.hada.io/topic?id=39380&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "source": "긱뉴스",
+     "published": "2026-12-21T08:42:04+09:00",
+     "image": null,
+     "tags": [],
+     "summary": [
+      "Muse Video 2 는 텍스트와 참조 이미지, 영상, 오디오를 입력받아 소리가 포함된 영상을 생성함 720p 해상도 로 4~30초 길이의 영상을 만들 수 있으며, 21:9부터 9:16까지 6가지 화면 비율을 지원함 참조 자료를 바탕으로 캐릭터, 제품, 스타일의 일관성 을 유지하고, 기존 영상에 이어지는 장면을 생성하거나 캐릭터를 다시 등장시킬 수 있음 기존 영상의 시각적 스타일, 카메라 움직임, 동작, 소리 를 편집할 수 있음 muse-video-2.0 모델의 입력과 출력 요금은 각각 초당 0.08달러 임 Muse Video 2의 영상 생성 및 편집 기능 텍스트와 참조 …"
+     ]
+    },
+    {
+     "id": "b0e97169a988",
+     "section": "ai",
+     "title": "모든 사용자의 Gemini 채팅 제목을 실시간 피드로 받아봤다",
+     "url": "https://news.hada.io/topic?id=39375&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "source": "긱뉴스",
+     "published": "2026-12-21T07:36:55+09:00",
+     "image": null,
+     "tags": [],
+     "summary": [
+      "Gemini의 작업 상태 알림을 통해 다른 사용자의 채팅 제목과 대화 ID 를 실시간으로 받을 수 있었으며, Google 계정이나 상대방의 사용자 ID조차 필요하지 않았음 Google의 알림 서비스 Punctual에서 Gemini의 사용자별 알림은 공개 객체 로 설정돼 있었고, 사용자 ID는 접근 권한을 확인하는 대신 이벤트를 선별하는 데만 쓰였음 작업이 진행 중일 때부터 프롬프트를 바탕으로 생성한 채팅 제목 이 노출됐지만, 전체 프롬프트나 Gemini의 답변, 과거 대화 기록까지 열람할 수는 없었음 알림에 포함된 고정된 가명 식별자 로 같은 사용자의 여 …"
+     ]
+    },
+    {
+     "id": "34625875bb94",
+     "section": "ai",
+     "title": "기존 검사서 놓친 위험 신호…AI는 얼굴 보고 알아챘다",
+     "url": "https://zdnet.co.kr/view/?no=20261220225039",
+     "source": "ZDNet Korea",
+     "published": "2026-12-21T01:00:01+09:00",
+     "image": "https://image.zdnet.co.kr/2026/12/20/f4bfd562c51a368614efe3e121068974.jpg",
+     "tags": [],
+     "summary": [
+      "사람의 얼굴에 나타나는 미세한 변화만으로도 건강 상태와 사망 위험을 파악할 수 있다는 연구 결과가 나왔다.",
+      "덴마크 연구진이 환자의 얼굴 사진 한 장을 분석해 단기간 내 사망 위험을 예측하는 인공지능(AI) 기술을 개발했다.",
+      "최근 과학전문매체 사이언스데일리에 따르면 덴마크 코펜하겐대 연구진은 응급실 환자의 얼굴 사진을 활용해 기존 중증도 평가에서 놓칠 수 있는 고위험 환자를 선별하는 AI 모델을 개발했다."
+     ]
+    },
+    {
+     "id": "62986eae5030",
+     "section": "ai",
+     "title": "구글 AI 학습을 이끄는 11년 차 연구자 “제미나이를 혹평한 유튜브 영상도 30분 내내 봅니다”",
+     "url": "https://surfit.io/link/7AG6m?from=rss",
+     "source": "서핏",
+     "published": "2026-12-20T22:36:08+09:00",
+     "image": "https://content.surfit.io/thumbs/image/K2lP5/7AG6m/21097695456b247096b7c7d.png/cover-center-2x.jpg?w=656&h=400&fill=solid&bg=FCF0D2&cv=3",
+     "tags": [],
+     "summary": [
+      "개발자이자 유튜버인 테오는 구글이 제미나이 4의 첫 모델 아르곤과 다음 모델 카본을 내놓을 때마다 써 보고 영상을 올렸습니다.",
+      "멜빈 존슨(Melvin Johnson)은 혹평을 각오하면서도 두 영상을 모두 30분 내내 봤다고 해요.",
+      "11년 전 구글 번역팀에서 일을 시작한 존슨은 지금 구글 딥마인드에서 제미나이의 사후 학습을 맡고 있습니다."
+     ]
+    },
+    {
+     "id": "265ecd1d90d3",
+     "section": "ai",
+     "title": "AI 활용도 인사고과에 반영하던 메타...내년부터 직원별 '토큰 예산제'",
+     "url": "https://surfit.io/link/9ZP4r?from=rss",
+     "source": "서핏",
+     "published": "2026-12-20T22:36:08+09:00",
+     "image": "https://content.surfit.io/thumbs/image/KYAAM/9ZP4r/3807720796b23917cd2923.png/cover-center-2x.jpg?w=656&h=400&mode=cover&cv=3",
+     "tags": [],
+     "summary": [
+      "메타가 내년 1월부터 직원별로 월간 AI 토큰 사용 예산을 책정한다.",
+      "올해 초만 해도 AI 활용도를 인사 평가에 반영하며 사용을 독려해 사내에 '토큰맥싱' 열풍까지 불었던 메타가 불과 1년 만에 비용 관리에 나섰다는 점에서 눈길을 끈다.",
+      "디 인포메이션은 16일(현지시간) 앤드류 보스워스 메타 최고기술책임자(CTO)와 페드로 카나후아티 엔지니어링 부사장이 직원들에게 보낸 내부 메모를 인용해 이같이 전했다."
+     ]
+    },
+    {
+     "id": "c707dd702a59",
+     "section": "ai",
+     "title": "AI시대 '게 바구니'...부끄러운 자화상",
+     "url": "https://zdnet.co.kr/view/?no=20261220221738",
+     "source": "ZDNet Korea",
+     "published": "2026-12-20T22:17:38+09:00",
+     "image": "https://image.zdnet.co.kr/2026/03/14/f00e490ce89f2d91fe9ab28013ce9cf9.jpg",
+     "tags": [],
+     "summary": [
+      "AI는 시작을 몹시 쉽게 만들었다.",
+      "그림을 그리는 일, 코딩을 하는 일, 책을 쓰는 일, 연구를 하는 일까지 의지와 관심만 있으면 누구나 첫발을 뗄 수 있게 됐다.",
+      "그러니 얼마 전까지 나와 비슷했던 사람이 어느 날 무언가를 만들어 내놓는 일도 잦아진다."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "app_update",
+   "title": "앱 새 기능",
+   "cards": [
+    {
+     "id": "9ebe632c5356",
+     "section": "app_update",
+     "title": "친구 몰래 카톡 프사 바꾼다…카카오, 조용히 업데이트 도입",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8tU3pRTmlPLWZJcFNWSTdfZHU1X0w1SWplUEFyTHRtRGhPWnZiemx5WmNQOFc5QUZDNUQ5andrQWxzeHBrWWlSdU93WTlOTkUwWEwzc3FRRG9LWnVtUC1CWExEWVBEeU1fZ1E?oc=5",
+     "source": "nbn 시사경제",
+     "published": "2026-12-18T00:59:18+00:00",
+     "image": null,
+     "tags": [],
+     "summary": []
+    },
+    {
+     "id": "c978e62b09a5",
+     "section": "app_update",
+     "title": "리비안 전기차 R2에 유튜브 들어온다…구글 캐스트는 추후 지원",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9yUXR1eElnVFp5RlhlQ1FyOVdfN2IxNGQtWHVKbGRuMTRpaWNjb21tMVcwRGoyRGJZWDNWVXZvOWpCQy05MGg5bkNrQ0lBRnpCc0FNYTltZmZVSHgxMGlMTHJ1MDJhR3I4UUNnZm9SMnM2QXc?oc=5",
+     "source": "디지털투데이",
+     "published": "2026-12-21T00:03:08+00:00",
+     "image": null,
+     "tags": [],
+     "summary": []
+    },
+    {
+     "id": "560808d369b4",
+     "section": "app_update",
+     "title": "카카오, 이모티콘 연말결산 공개…카카오페이, 참여형 금융교육 도서 출간…카카오톡 11차 정기 업데이트",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1seW1iaG5OT2M2WlF6cm9zblZuNUk3WTJXN2VnU1pqbGQ0TlR5M3JNeGVlSzUxSmNvckRCRGVBenBsWU56WktSd1UxQm92RWFVUEJPRjJMVDdpdFZkR09pWWNRaTVVcGY0VXNKdUhEZF9Sdw?oc=5",
+     "source": "웹이코노미",
+     "published": "2026-12-19T12:07:47+00:00",
+     "image": null,
+     "tags": [],
+     "summary": []
+    },
+    {
+     "id": "25623ea6bf11",
+     "section": "app_update",
+     "title": "유튜브 뮤직, 전체 화면 앨범 아트 업데이트 시작",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1vUGhxOFk4OWd4YWt2akQ5UzZEQ3N4Q0tRYV9zdjlrZGdfNmRwZ1VzSVU5eVpjTlBkYThyMFhoMlF1WUljMXhzZmp0RXR3WHhKQ1lSUlRoT29CRFVBM3QtOXlrNUJxT1ZEMFRONHFIU0Q?oc=5",
+     "source": "디지털포커스",
+     "published": "2026-12-18T23:59:55+00:00",
+     "image": null,
+     "tags": [],
+     "summary": []
+    },
+    {
+     "id": "477361a25494",
+     "section": "app_update",
+     "title": "카카오톡 대화 요약부터 조용히 보내기까지, 유용한 신기능 7가지",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBpeDU2c2lSNGMxVUJLQU55NGM1SGhnYmM4WlRaSWplTGswQ3hvVVJ3dzktY05oREo3Z083NlAtaUFlU29jZWRKYVJFS19iLThtZTIzdm16U0w0c2RSa3RGVFZmYUZQZ0h3VjFvVEln?oc=5",
+     "source": "팸타임스 FAM Times",
+     "published": "2026-12-18T22:49:00+00:00",
+     "image": null,
+     "tags": [],
+     "summary": []
+    }
+   ]
+  },
+  {
+   "id": "new_apps",
+   "title": "요즘 뜨는 신규 앱",
+   "cards": [
+    {
+     "id": "29ae696375d5",
+     "section": "new_apps",
+     "title": "Club Avolta",
+     "url": "https://apps.apple.com/kr/app/club-avolta/id1108485056",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/61/b9/3b/61b93b3a-a947-67a6-186f-8753dfc51073/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 1,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1e/6b/50/1e6b50a9-b518-18c7-350a-f93a0590f60f/Production-AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+     "one_liner": "Red By Dufry를 개편하여 더욱 다양한 여행 경험을 선사하는 새로운 서비스입니다.",
+     "trend": "순위 새로 진입",
+     "genre": "여행"
+    },
+    {
+     "id": "575ae84dad2f",
+     "section": "new_apps",
+     "title": "클룩 KLOOK: 액티비티, 투어, 렌터카 예약",
+     "url": "https://apps.apple.com/kr/app/%ED%81%B4%EB%A3%A9-klook-%EC%95%A1%ED%8B%B0%EB%B9%84%ED%8B%B0-%ED%88%AC%EC%96%B4-%EB%A0%8C%ED%84%B0%EC%B9%B4-%EC%98%88%EC%95%BD/id961850126",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1f/44/ac/1f44ac31-604c-b09a-6c09-d9b1c72bbc45/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 2,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/92/9a/28/929a285c-4964-b60e-b884-9da2bf6242b7/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+     "one_liner": "숙소, 현지 액티비티, 렌터카, 일일 투어 등 전 세계 곳곳의 즐거움을 만날 수 있어요.",
+     "trend": "순위 새로 진입",
+     "genre": "여행"
+    },
+    {
+     "id": "b982c0cae2ce",
+     "section": "new_apps",
+     "title": "스파오 SPAO - 온라인 공식몰",
+     "url": "https://apps.apple.com/kr/app/%EC%8A%A4%ED%8C%8C%EC%98%A4-spao-%EC%98%A8%EB%9D%BC%EC%9D%B8-%EA%B3%B5%EC%8B%9D%EB%AA%B0/id1527037287",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f5/8a/6e/f58a6ef4-903b-f9b2-3613-3d007d6c9383/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 3,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/64/59/58/64595851-e33f-caac-3b24-816124a15314/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+     "one_liner": "(일부 매장 제외)",
+     "trend": "순위 새로 진입",
+     "genre": "쇼핑"
+    },
+    {
+     "id": "b7b40e5f9076",
+     "section": "new_apps",
+     "title": "Google",
+     "url": "https://apps.apple.com/kr/app/google/id284815942",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b9/2b/e9/b92be904-53be-a65c-c8bd-4a677537dc67/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 4,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b8/46/ba/b846ba8e-5fec-0db3-290f-d779a78f016d/SuperG_ios26-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-0-85-220.png/512x512bb.jpg",
+     "one_liner": "Google 앱을 사용하면 나에게 중요한 주제에 관한 최신 정보를 놓치지 않고 확인할 수 있습니다.",
+     "trend": "순위 새로 진입",
+     "genre": "유틸리티"
+    },
+    {
+     "id": "d433b705fb21",
+     "section": "new_apps",
+     "title": "폴센트 - 최저가 알림ㆍ가격비교ㆍ경유쇼핑ㆍ핫딜",
+     "url": "https://apps.apple.com/kr/app/%ED%8F%B4%EC%84%BC%ED%8A%B8-%EC%B5%9C%EC%A0%80%EA%B0%80-%EC%95%8C%EB%A6%BC%E3%86%8D%EA%B0%80%EA%B2%A9%EB%B9%84%EA%B5%90%E3%86%8D%EA%B2%BD%EC%9C%A0%EC%87%BC%ED%95%91%E3%86%8D%ED%95%AB%EB%94%9C/id1638569789",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/95/16/a2/9516a298-8834-95d3-998b-d6bed4558d3c/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 5,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/29/b6/a1/29b6a17c-d131-a927-8f90-e5aab4c85ab6/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
+     "one_liner": "상품의 가격변동을 추적하여 가격그래프를 확인하고 최저가 알림을 받을 수 있습니다.",
+     "trend": "순위 새로 진입",
+     "genre": "쇼핑"
+    },
+    {
+     "id": "3773c4cbe5b2",
+     "section": "new_apps",
+     "title": "Radisson Hotels 숙박",
+     "url": "https://apps.apple.com/kr/app/radisson-hotels-%EC%88%99%EB%B0%95/id1553779550",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/95/05/07/9505076e-85fb-002c-7364-49136eb80e60/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 6,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e1/ac/81/e1ac8186-bc31-4691-baf1-5e440d860d30/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+     "one_liner": "직접 예약: 최저가 보장,",
+     "trend": "순위 새로 진입",
+     "genre": "여행"
+    },
+    {
+     "id": "8094b323ca7d",
+     "section": "new_apps",
+     "title": "코스트코 홀세일 코리아",
+     "url": "https://apps.apple.com/kr/app/%EC%BD%94%EC%8A%A4%ED%8A%B8%EC%BD%94-%ED%99%80%EC%84%B8%EC%9D%BC-%EC%BD%94%EB%A6%AC%EC%95%84/id1477024315",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/80/bb/89/80bb895c-6a28-4d34-b1da-c963c7bcc6be/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 7,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d3/86/9d/d3869d74-c798-58af-d39c-4344b8ee7a1d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+     "one_liner": "코스트코 앱으로 언제 어디서나 간편하게 주문하고 배송받으세요!",
+     "trend": "순위 새로 진입",
+     "genre": "라이프스타일"
+    }
+   ]
+  },
+  {
+   "id": "adoption",
+   "title": "국내 AI 도입 사례",
+   "cards": [
+    {
+     "id": "54c157e75b6c",
+     "section": "adoption",
+     "title": "전력거래소, 재생에너지 100GW 대비... 전력망 운영에 AI 도입",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZdnhuM1JDQTJIX202bmpOY2RqRkRYTHVIajRjSWplZmhyVmZKTV93YldYRTAtY2ZIdU5YTkhlaHVqXzVMa0hxU0tWUXJ2MU44NHhKUXV3SGE5RkFPeFc2M2RLb3k2Z3cwOHlCRXBDVWnSAXRBVV95cUxQQ1JVaVR6VHdQYjg5MDFnNmFBcThXQml2ZnhmUmt2YUVEcHhaSDBjcUp4UHp0VHBqM2tDSzdwNldIT1JGX2FEUDRYYU53VDlJczBIbGs4SVkwQU8yWDZIQjVpbG1mdTR6QjFLRlV1MzlmN3pacw?oc=5",
+     "source": "뉴스워커",
+     "published": "2026-12-17T00:32:50+00:00",
+     "image": null,
+     "tags": [],
+     "summary": [],
+     "company": "전력거래소"
+    },
+    {
+     "id": "9517f38f49f4",
+     "section": "adoption",
+     "title": "카카오엔터, 멜론에 대화형 '멜론 AI' 도입…\"기분·상황·한국어 맥락까지 읽는다\"",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5FZ21Wb00wd0VsS0VDaHgyYnlQMkMyR21XSDlWb2JGQ3NOdE9Ha0hmaXFaTDRwbzFJT3BJM05VM01EbWxpWldGX05WN0stdHpQT2JEYTJSckh5RjNxR003eGtCc081eWZ6cnNLcA?oc=5",
+     "source": "뉴스버즈",
+     "published": "2026-12-16T23:49:16+00:00",
+     "image": null,
+     "tags": [],
+     "summary": [],
+     "company": "카카오엔터"
+    }
+   ]
+  },
+  {
+   "id": "pm",
+   "title": "PM 실무",
+   "cards": [
+    {
+     "id": "d14fdaccd451",
+     "section": "pm",
+     "title": "PRD 쓰기 전에 반드시 해야 할 것",
+     "url": "https://surfit.io/link/N1xWe?from=rss",
+     "source": "서핏",
+     "published": "2026-12-20T22:36:08+09:00",
+     "image": "https://content.surfit.io/thumbs/image/KEmm9/N1xWe/12411718376b23b22406b7c.png/cover-center-2x.jpg?w=656&h=400&fill=edge&cv=3",
+     "tags": [],
+     "summary": [
+      "#8에서 PRD의 기본 구조를 살펴봤다.",
+      "배경과 목적, 타겟 사용자, 핵심 기능, 성공 지표, 범위 밖.",
+      "어떤 양식에서든 빠지면 안 되는 다섯 칸이다."
+     ],
+     "author": "서핏",
+     "org": "서핏",
+     "points": [
+      "문제를 먼저 정의한다",
+      "이해관계자를 모두 파악한다",
+      "이해관계자 인터뷰를 제대로 한다"
+     ]
+    },
+    {
+     "id": "ecfba1ae8dd8",
+     "section": "pm",
+     "title": "피클부터 버드까지, 요즘 쏟아지는 AI 에이전트 6개 총정리",
+     "url": "https://surfit.io/link/dz4vE?from=rss",
+     "source": "서핏",
+     "published": "2026-12-20T22:36:08+09:00",
+     "image": "https://content.surfit.io/thumbs/image/5000z/dz4vE/13014850346b24047d3eec5.png/cover-center-2x.jpg?w=656&h=400&mode=cover&cv=3",
+     "tags": [],
+     "summary": [
+      "에이전트가 멈추는 단계를 살펴볼 만합니다."
+     ],
+     "author": "서핏",
+     "org": "서핏",
+     "points": [
+      "에이전트가 멈추는 단계를 살펴볼 만합니다."
+     ]
+    },
+    {
+     "id": "5a546379d434",
+     "section": "pm",
+     "title": "20억 물류 자동화 제안서, PM이 다시 짠 순서",
+     "url": "https://yozm.wishket.com/magazine/detail/4083",
+     "source": "요즘IT",
+     "published": null,
+     "image": null,
+     "tags": [],
+     "summary": [
+      "제안서 제출까지 2주, 실제로 쓸 수 있는 시간은 1주일뿐이었던 국내 1위 타이어 기업의 20억 원 물류 자동화 프로젝트.",
+      "연구소는 기술을, 영업은 약속을 말하는데 정작 고객이 왜 예산을 쓰는지는 제안서에 보이지 않았습니다."
+     ],
+     "author": "요즘IT",
+     "org": "요즘IT",
+     "points": [
+      "제안서 제출까지 2주, 실제로 쓸 수 있는 시간은 1주일뿐이었던 국내 1위 타이어 기업의 20억 원 물류 자동화 프로젝트.",
+      "연구소는 기술을, 영업은 약속을 말하는데 정작 고객이 왜 예산을 쓰는지는 제안서에 보이지 않았습니다."
+     ],
+     "backfill": true
+    }
+   ]
+  }
+ ]
+}
