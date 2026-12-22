@@ -1,0 +1,452 @@
+{
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T02:33:50Z",
+ "try_today": {
+  "name": "까지",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/10/8e/90/108e90ed-5de0-c6e2-652c-8347ec0aff0b/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+  "reason": "앱스토어에 새로 나온 내비게이션 앱이에요. 조금 더 여유로운 당신의 하루를 위해, 까지.",
+  "link": "https://apps.apple.com/kr/app/%EA%B9%8C%EC%A7%80/id6846968546",
+  "card_id": "7ef945c424bb"
+ },
+ "sections": [
+  {
+   "id": "reading",
+   "title": "오늘의 읽을거리",
+   "cards": [
+    {
+     "id": "b-a-66370137",
+     "section": "reading",
+     "title": "토스증권 추천과 검색은 어떻게 진화하고 있을까?",
+     "url": "https://toss.tech/article/52627",
+     "source": "토스 테크",
+     "published": "2026-08",
+     "image": null,
+     "tags": [],
+     "kind": "basic",
+     "track": "AI",
+     "topic": "RAG: 임베딩, 벡터DB, 청킹, 리랭킹",
+     "topic_no": 5,
+     "topic_total": 18,
+     "learn": "하이브리드 검색, 임베딩 버전, 리랭커"
+    },
+    {
+     "id": "fd1dc172d2a0",
+     "section": "reading",
+     "title": "출력 토큰 40% 줄이고 코딩 속도 2배…구글, 실전형 AI '제미나이 헬륨' 공개",
+     "url": "https://www.aipostkorea.com/news/articleView.html?idxno=13575",
+     "source": "AI포스트",
+     "published": "2026-12-21T13:22:33+09:00",
+     "image": null,
+     "tags": [],
+     "kind": "fresh",
+     "track": "AI",
+     "topic": "AI 에이전트: 루프, 플래닝, 멀티 에이전트"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI 트렌드",
+   "cards": [
+    {
+     "id": "3002ca6a7703",
+     "section": "ai",
+     "title": "오픈AI, 미공개 내부 모델 'GPT-에이다' 기업에 제한 개방",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218727",
+     "source": "AI타임스",
+     "published": "2026-12-22T06:52:30+09:00",
+     "image": "https://cdn.aitimes.com/news/photo/202612/218727_223449_01.png",
+     "tags": [],
+     "summary": [
+      "오픈AI가 반도체 설계와 로봇 제어, 게임 개발, 과학 연구 능력을 대폭 강화한 최고 성능 모델 'GPT-에이다(GPT-Ada)'를 선보였다.",
+      "일반 사용자에게는 공개하지 않고 일부 기업과 연구기관에만 제공하며, AI가 창출한 경제적 성과를 나누는 사업 방식도 검토하고 있다."
+     ]
+    },
+    {
+     "id": "498fd0679060",
+     "section": "ai",
+     "title": "에픽게임즈, 게임 개발엔 AI '올인'...포트나이트 AI 학습은 '금지'",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218701",
+     "source": "AI타임스",
+     "published": "2026-12-21T14:20:22+09:00",
+     "image": "https://cdn.aitimes.com/news/photo/202612/218701_223408_1053.jpeg",
+     "tags": [],
+     "summary": [
+      "게임 개발에 AI를 적극 활용하겠다고 선언한 에픽게임즈가 자사 게임의 코드와 콘텐츠를 생성 AI 학습에 사용하는 것은 금지해 논란이 일고 있다.",
+      "최근 경영진이 AI를 활용하면 'GTA 6'와 같은 대작 게임도 수개월 만에 개발할 수 있다고 주장한 것과 맞물려 이중잣대라는 비판이 나왔다.",
+      "에픽게임즈가 내년 1월21일 이용약관 개정을 앞둔 가운데, 기존 약관에 포함된 생성 AI 학습 금지 조항이 다시 주목받고 있다."
+     ]
+    },
+    {
+     "id": "a3469d958f12",
+     "section": "ai",
+     "title": "2027년 데이터 엔지니어링 전망 - AI 에이전트가 데이터를 읽고 직접 행동하는 시대",
+     "url": "https://news.hada.io/topic?id=39471&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "source": "긱뉴스",
+     "published": "2026-12-22T10:40:02+09:00",
+     "image": null,
+     "tags": [],
+     "summary": [
+      "AI 에이전트 가 기업 데이터의 주요 사용자가 되면서 2027년에는 정해진 시간에 데이터를 일괄 처리하던 시스템이 변경이 생길 때마다 최신 상태를 유지하는 구조 로 바뀔 것 고객의 구매 의도를 파악하려면 주문과 상담이 각각 몇 건이었는지에 더해 어떤 순서로 일어났는지 까지 보존해야 함 매출 하락의 원인을 찾는 에이전트 하나가 몇 분 만에 SQL 수백 건을 실행할 수 있어, 데이터 웨어하우스에도 에이전트별 연산 비용 한도 가 필요해짐 대시보드에서 사람이 확인하던 지표는 자동 검증 규칙 으로 바뀌어, 잘못된 데이터가 공개되거나 …"
+     ]
+    },
+    {
+     "id": "f459a8eb5064",
+     "section": "ai",
+     "title": "스콧 갤러웨이의 2027년 전망 - AI 쇼핑 에이전트는 과대평가됐고, 이미 지은 데이터센터가 가장 귀하다",
+     "url": "https://news.hada.io/topic?id=39470&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "source": "긱뉴스",
+     "published": "2026-12-22T10:30:02+09:00",
+     "image": null,
+     "tags": [],
+     "summary": [
+      "스콧 갤러웨이가 2027년 기술 업계에서 가장 값진 자산으로 이미 가동 중인 데이터센터 를 꼽음 북미 주요 시장의 데이터센터 공급이 1년 새 약 34% 늘어도 공실률은 1.4% 까지 떨어졌고, 신규 건설에 대한 반발은 기존 사업자에게 유리하게 작용 AI 쇼핑 에이전트 는 식료품과 여행처럼 가격 비교가 중요한 분야부터 자리 잡겠지만, 당장 소비 습관 전반을 바꾸기엔 이르다고 봄 우버는 여러 업체의 로보택시를 한곳에서 호출하는 자율주행차의 앱스토어 로 자리 잡고, 스트리밍 시장에서는 메타와 인기 크리에이터가 수혜를 볼 것으로 전망 …"
+     ]
+    },
+    {
+     "id": "b472df3051bb",
+     "section": "ai",
+     "title": "KT, 피클과 맞손...AI가 대신 건 전화인지 알린다",
+     "url": "https://zdnet.co.kr/view/?no=20261222101905",
+     "source": "ZDNet Korea",
+     "published": "2026-12-22T10:30:01+09:00",
+     "image": "https://image.zdnet.co.kr/2025/09/09/0036d426bd7bb9360937cab6cc03a65d.jpg",
+     "tags": [],
+     "summary": [
+      "AI 에이전트가 이용자를 대신해 전화를 걸면 수신자가 AI의 발신 여부를 확인할 수 있도록 하는 방안이 추진된다.",
+      "KT는 22일 서울 종로구 광화문 웨스트 사옥에서 개인 AI 에이전트 스타트업 피클과 AI 전환(AX) 사업 협력을 위한 업무협약을 체결했다고 밝혔다.",
+      "양사는 통신업계가 공동으로 활용할 수 있는 AI 에이전트 발신 통화 인증·표시 체계 마련에 나선다."
+     ]
+    },
+    {
+     "id": "d2e08b5af55c",
+     "section": "ai",
+     "title": "지마켓, 임직원 대상 'AI 컨퍼런스'…\"조직문화 혁신\"",
+     "url": "https://zdnet.co.kr/view/?no=20261222092726",
+     "source": "ZDNet Korea",
+     "published": "2026-12-22T09:57:24+09:00",
+     "image": "https://image.zdnet.co.kr/2026/12/22/90d2de5d6a0c1879c62bb6a6c7111e87.jpg",
+     "tags": [],
+     "summary": [
+      "지마켓은 지난 21일부터 오는 23일까지 3일간 임직원을 대상으로 'AI 컨퍼런스'를 개최해 조직문화 혁신에 나선다고 22일 밝혔다.",
+      "회사는 오픈AI·메타 등 해외 대형 기술기업과 연이어 협력 관계를 맺으며 AI 기반 상거래 시장에 대비하는 동시에 사내 구성원들의 기술 활용 능력도 끌어올린다는 방침이다."
+     ]
+    },
+    {
+     "id": "091a266889d1",
+     "section": "ai",
+     "title": "메타, AI 비서 '뮤즈'와 나눈 과거 대화까지 광고에 활용",
+     "url": "https://surfit.io/link/EAzXo?from=rss",
+     "source": "서핏",
+     "published": "2026-12-22T00:02:36+09:00",
+     "image": "https://content.surfit.io/thumbs/image/KYAAM/EAzXo/6919342096b273971aabbd.jpg/cover-center-2x.jpg?w=656&h=400&mode=cover&cv=3",
+     "tags": [],
+     "summary": [
+      "메타가 개인용 AI 에이전트 '뮤즈(Muse)'와 나눈 대화에서 파악한 사용자의 관심사와 쇼핑 성향을 페이스북과 인스타그램 광고에 활용한다.",
+      "기존 SNS 계정과 연결된 신규 이용자에게는 이 기능을 기본으로 적용하며, 정보 공유 기능을 활성화하기 전 나눈 대화까지 분석 대상에 포함한다.",
+      "메타는 지난 18일(현지시간) 공식 블로그를 통해 뮤즈에 '인터레스트(Interests)'라는 정보 공유 기능을 도입한다고 밝혔다."
+     ]
+    },
+    {
+     "id": "8f15ccc6171a",
+     "section": "ai",
+     "title": "앤트로픽, 외부용 클로드만 AI 개발 능력 제한...머스크 등 업계 반발",
+     "url": "https://surfit.io/link/BAXG9?from=rss",
+     "source": "서핏",
+     "published": "2026-12-22T00:02:36+09:00",
+     "image": "https://content.surfit.io/thumbs/image/KYAAM/BAXG9/2644784916b27163a3f5dd.jpg/cover-center-2x.jpg?w=656&h=400&mode=cover&cv=3",
+     "tags": [],
+     "summary": [
+      "앤트로픽이 외부 개발자들이 최신 '클로드'를 이용해 더 강력한 대형언어모델(LLM)을 개발하는 것을 제한하기로 했다.",
+      "하지만 자체 연구용 모델에는 같은 제한을 적용하지 않기로 해, 일론 머스크 CEO를 비롯한 AI 업계의 반발과 함께 기술 독점 논란이 불거졌다.",
+      "샘 맥캔들리시 앤트로픽 공동창립자 겸 책임 있는 확장 담당 책임자는 18일(현지시간) 공식 블로그를 통해 차기 '클로드 오퍼스'부터 LLM 사전학습에 관한 연구를 차단한다고 밝혔다."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "app_update",
+   "title": "앱 새 기능",
+   "cards": [
+    {
+     "id": "acbf0a0b5298",
+     "section": "app_update",
+     "title": "침실도 '코쿤' 열풍…시몬스, 디자인·디지털 편의성 잡은 프리미엄 프레임 출시",
+     "url": "https://www.techm.kr/news/articleView.html?idxno=158571",
+     "source": "테크M",
+     "published": "2026-12-22T10:21:43+09:00",
+     "image": "https://cdn.techm.kr/news/thumbnail/202612/158571_228412_2127_v150.jpg",
+     "tags": [],
+     "summary": [
+      "시몬스가 침실을 개인의 취향과 생활 방식에 맞춘 휴식 공간으로 꾸미려는 소비 수요를 겨냥해 프리미엄 침대 프레임 라인업을 확대한다.",
+      "몸을 감싸는 듯한 쿠션형 디자인에 디지털 기기 충전 기능과 저상형 구조를 결합한 신제품을 선보였다.",
+      "매트리스의 수면 품질뿐 아니라 침실 인테리어와 생활 편의성까지 아우르며 프리미엄 시장 공략에 힘을 싣는 모습이다."
+     ],
+     "changed": "22일 가구업계에 따르면 시몬스는 풍성한 쿠션형 디자인을 적용한 신제품 프레임 '세딜'을 출시했다."
+    },
+    {
+     "id": "fd5927ff5558",
+     "section": "app_update",
+     "title": "레드햇 오픈시프트 15년…자동화 4세대 넘어 AI 운영 5세대로",
+     "url": "https://www.bloter.net/news/articleView.html?idxno=682036",
+     "source": "블로터",
+     "published": "2026-12-21T23:18:52+09:00",
+     "image": "https://cdn.bloter.net/news/thumbnail/202612/682036_297989_135_v150.jpg",
+     "tags": [],
+     "summary": [
+      "기업용 리눅스로 이름을 알린 오픈소스 기업 레드햇은 2011년 퍼블릭 클라우드 위에 작은 실험을 하나 올렸다.",
+      "전통적인 자바 앱부터 가벼운 마이크로서비스까지 성격이 다른 앱을 한 플랫폼에서 돌릴 수 있을지 확인하려는 시도였다.",
+      "이 실험에 붙은 이름이 '오픈시프트'다."
+     ]
+    },
+    {
+     "id": "70d6d6dccc9d",
+     "section": "app_update",
+     "title": "메이플·던파·서든·카스…넥슨, 오프라인 열기 신년 업데이트로 잇는다",
+     "url": "https://www.bloter.net/news/articleView.html?idxno=682023",
+     "source": "블로터",
+     "published": "2026-12-21T17:23:05+09:00",
+     "image": "https://cdn.bloter.net/news/thumbnail/202612/682023_297961_1849_v150.jpg",
+     "tags": [],
+     "summary": [
+      "넥슨이 연말을 맞아 자사 핵심 라이브 게임 4종의 대규모 오프라인 행사를 연달아 개최하며 이용자와의 접점을 넓히고 있다.",
+      "특히 행사 현장에서 쏟아진 열기를 12월 말부터 2027년 초까지 이어지는 릴레이 업데이트로 연결하며 겨울 성수기와 새해 초반 흥행 몰이에 본격적으로 나서는 모습이다.",
+      "21일 업계에 따르면 연말 오프라인 행보의 포문은 ‘메이플스토리’가 열었다."
+     ],
+     "changed": "이날 김창섭 국내 총괄 디렉터는 다섯 차례의 온·오프라인 이용자 투표를 통해 신규 메카닉 스킨과 ‘제2회 금손 어워즈’ 출시작, 2월 ‘체인지 버닝’ 캐릭터, ‘썬데이 메이플’ 혜택 등을 직접 선정하며 소통을 강화했다."
+    },
+    {
+     "id": "967b364ab6cd",
+     "section": "app_update",
+     "title": "배민, '제너럴아이디어' 입점…패션 퀵커머스 확대",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE04UGI5MzlJNVA3a2ZrNXBJSGNNQkZwb21GSF8yc1FHZnZmWGRhZVBQTFVlMUM4cXBHRWIxTTVhRnkzZmdXbXdfLVNBSVRHZw?oc=5",
+     "source": "전자신문",
+     "published": "2026-12-22T00:14:32+00:00",
+     "image": null,
+     "tags": [],
+     "summary": []
+    },
+    {
+     "id": "08b23e3eb005",
+     "section": "app_update",
+     "title": "화면 꺼진 삼성 갤럭시에 Hey ChatGPT 부르는 기능 나온다",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB5c1F0ZTJYYlVScUZkYWJjdFcyOUxTNXYtbURtX1BmZFNxYjE1Q1pzVUx4ZDJBeFQyd0E3Sm9ob0FrcUdiY1BNdnE5bWFRTWpxTGhHTm9RdllWRnpncU9iZjVEbEtmanFHcGpZ?oc=5",
+     "source": "한국신용신문",
+     "published": "2026-12-21T09:16:00+00:00",
+     "image": null,
+     "tags": [],
+     "summary": []
+    }
+   ]
+  },
+  {
+   "id": "new_apps",
+   "title": "요즘 뜨는 신규 앱",
+   "cards": [
+    {
+     "id": "7ef945c424bb",
+     "section": "new_apps",
+     "title": "까지",
+     "url": "https://apps.apple.com/kr/app/%EA%B9%8C%EC%A7%80/id6846968546",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/32/99/be/3299bec6-20ee-b74f-7c45-b3d80f369f6e/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 1,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/10/8e/90/108e90ed-5de0-c6e2-652c-8347ec0aff0b/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+     "one_liner": "조금 더 여유로운 당신의 하루를 위해, 까지.",
+     "trend": "새로 나온 앱",
+     "genre": "내비게이션"
+    },
+    {
+     "id": "a9cd80ae10c0",
+     "section": "new_apps",
+     "title": "mote - 사진으로 그리는 그림일기",
+     "url": "https://apps.apple.com/kr/app/mote-%EC%82%AC%EC%A7%84%EC%9C%BC%EB%A1%9C-%EA%B7%B8%EB%A6%AC%EB%8A%94-%EA%B7%B8%EB%A6%BC%EC%9D%BC%EA%B8%B0/id6844396039",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3e/6f/9d/3e6f9dee-17de-9028-24b7-f3188d6abbb6/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 2,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b3/e4/3c/b3e43c34-20e5-3425-29e4-691767326f01/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+     "one_liner": "사진 한 장을 고르면 mote가 손으로 그린 듯한 스티커 그림으로 바꿔 줘요.",
+     "trend": "새로 나온 앱",
+     "genre": "라이프스타일"
+    },
+    {
+     "id": "0110278a4010",
+     "section": "new_apps",
+     "title": "건강보험25시",
+     "url": "https://apps.apple.com/kr/app/%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%9825%EC%8B%9C/id375279377",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a7/7e/62/a77e6221-ae39-4e7a-b373-81920d9ecb34/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 3,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cc/16/0b/cc160b54-003c-5e1e-ecae-9be3dab70782/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+     "one_liner": "쉽고 간편한 로그인",
+     "trend": "순위 새로 진입",
+     "genre": "의료"
+    },
+    {
+     "id": "29f9e93ec0e4",
+     "section": "new_apps",
+     "title": "모바일 건강보험증",
+     "url": "https://apps.apple.com/kr/app/%EB%AA%A8%EB%B0%94%EC%9D%BC-%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EC%A6%9D/id6444602589",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d3/bf/ed/d3bfedd8-dd43-2c4c-b601-2ad335164a1e/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 4,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4c/b6/f8/4cb6f853-cbd2-4913-6abe-4274883eec61/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+     "one_liner": "모바일 건강보험증은 본인확인 인증을 받아 발급받을 수 있습니다.",
+     "trend": "순위 새로 진입",
+     "genre": "의료"
+    },
+    {
+     "id": "cba57733eada",
+     "section": "new_apps",
+     "title": "운전면허 PLUS - 운전면허 필기시험(2026최신판)",
+     "url": "https://apps.apple.com/kr/app/%EC%9A%B4%EC%A0%84%EB%A9%B4%ED%97%88-plus-%EC%9A%B4%EC%A0%84%EB%A9%B4%ED%97%88-%ED%95%84%EA%B8%B0%EC%8B%9C%ED%97%98-2026%EC%B5%9C%EC%8B%A0%ED%8C%90/id644223359",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/11/95/c6/1195c648-084c-3eb3-8b3b-318b5a766119/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 5,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ef/c1/e6/efc1e601-b002-8de2-f6b3-e0c32c7eaa0a/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
+     "one_liner": "운전면허 필기시험 공부!! 아직도 책으로 준비하시나요?",
+     "trend": "순위 새로 진입",
+     "genre": "교육"
+    },
+    {
+     "id": "151ed38b02a2",
+     "section": "new_apps",
+     "title": "EZGuard - 이지가드",
+     "url": "https://apps.apple.com/kr/app/ezguard-%EC%9D%B4%EC%A7%80%EA%B0%80%EB%93%9C/id6458224180",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e0/22/f0/e022f0e4-78e0-2684-614f-e7239b57ddf9/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 6,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5a/af/fd/5aaffd8f-5883-7f48-6e4d-e7270014d9c4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+     "one_liner": "내부 보안을 위한 지능형 OTP 솔루션 이지가드(EZGuard) 입니다.",
+     "trend": "순위 새로 진입",
+     "genre": "생산성"
+    },
+    {
+     "id": "f56227faba75",
+     "section": "new_apps",
+     "title": "집지켜 - 청년매입임대·행복주택 신청하기",
+     "url": "https://apps.apple.com/kr/app/%EC%A7%91%EC%A7%80%EC%BC%9C-%EC%B2%AD%EB%85%84%EB%A7%A4%EC%9E%85%EC%9E%84%EB%8C%80-%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D-%EC%8B%A0%EC%B2%AD%ED%95%98%EA%B8%B0/id6448703854",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8b/03/f8/8b03f8bc-321e-baf7-fff5-c65750775f97/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 7,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/65/67/2a/65672a47-9b73-8f9a-ecb2-102402c53bb2/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+     "one_liner": "행복주택을 가장 쉽게.",
+     "trend": "순위 새로 진입",
+     "genre": "라이프스타일"
+    }
+   ]
+  },
+  {
+   "id": "adoption",
+   "title": "국내 AI 도입 사례",
+   "cards": [
+    {
+     "id": "f27354017ef8",
+     "section": "adoption",
+     "title": "넥센타이어, 창녕공장에 '피지컬 AI' 도입…\"물류 효율 높인다\"",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tRjlrQlNrbEFVTm5xaUthbFVBVHo2Y1RsZmdndHAxRU9VbE1fd0FOX3VlSGlVYjRmbFNOWUlRMGs0cUc2T2UxR3R4eVFPQXBxM0FtUDdJMWttZw?oc=5",
+     "source": "아주경제",
+     "published": "2026-12-21T23:57:57+00:00",
+     "image": null,
+     "tags": [],
+     "summary": [],
+     "company": "넥센타이어"
+    },
+    {
+     "id": "ee122b586ab2",
+     "section": "adoption",
+     "title": "우리은행, AI 에이전트 도입…은행권 'AX' 속도",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aeFh2Q2J5RTFGa3lzSGJUOFp6WmUxUXYzVkU3MXE4UU9DN3pCTkg3YklnV0hRdnBuX3RmRG1uYi1VVlZpVkVmRk9qbnVOcnZ0WWxXMWg0NlhQdU0tS3ROOUY0T01ZQ181ZVdr?oc=5",
+     "source": "매일경제TV",
+     "published": "2026-12-21T07:48:00+00:00",
+     "image": null,
+     "tags": [],
+     "summary": [],
+     "company": "우리은행"
+    }
+   ]
+  },
+  {
+   "id": "pm",
+   "title": "PM 실무",
+   "cards": [
+    {
+     "id": "c17c1e6a22a0",
+     "section": "pm",
+     "title": "오픈AI \"기존 답변 형식이 AI 활용에 걸림돌\"...UI 생성 기술 공개",
+     "url": "https://surfit.io/link/D0EaW?from=rss",
+     "source": "서핏",
+     "published": "2026-12-22T00:02:36+09:00",
+     "image": "https://content.surfit.io/thumbs/image/KYAAM/D0EaW/20280138606b27639de8f0f.jpg/cover-center-2x.jpg?w=656&h=400&mode=cover&cv=3",
+     "tags": [],
+     "summary": [
+      "오픈AI가 사용자의 질문에 따라 AI가 직접 답변 화면을 설계하는 '인텔리전트 UI(Intelligent UI)'의 작동 원리를 공개했다.",
+      "AI의 성능이 급격하게 향상되면서 오히려 텍스트 중심의 기존 답변 방식이 모델의 능력을 충분히 활용하는 데 걸림돌이 됐다는 설명이다.",
+      "오픈AI는 18일(현지시간) 공식 블로그를 통해 인텔리전트 UI의 기술 구조와 개발 과정을 소개했다."
+     ],
+     "author": "서핏",
+     "org": "서핏",
+     "points": [
+      "AI의 성능이 급격하게 향상되면서 오히려 텍스트 중심의 기존 답변 방식이 모델의 능력을 충분히 활용하는 데 걸림돌이 됐다는 설명이다.",
+      "이처럼 정보를 전달하는 데 그치지 않고 사용자가 직접 조작하며 결과를 확인할 수 있는 도구까지 즉석에서 만들어 주는 방식이다.",
+      "모델이 버튼과 차트, 이미지 등 기본 구성 요소를 조합해 화면을 만들도록 해 모든 코드를 처음부터 작성하는 데 필요한 시간과 토큰 사용량을 줄였다."
+     ]
+    },
+    {
+     "id": "291cf2878b39",
+     "section": "pm",
+     "title": "코드로 만든 시안, 동료에게 보내려면? (Vercel)",
+     "url": "https://surfit.io/link/4nY7P?from=rss",
+     "source": "서핏",
+     "published": "2026-12-22T00:02:36+09:00",
+     "image": "https://content.surfit.io/thumbs/image/3aMO3/4nY7P/2822002406b25c93124997.png/cover-center-2x.jpg?w=656&h=400&fill=edge&cv=3",
+     "tags": [],
+     "summary": [
+      "버셀과 깃허브로 동료에게 보낼 웹 링크 만들기 — 브런치: 디자인 스토리"
+     ],
+     "author": "서핏",
+     "org": "서핏",
+     "points": [
+      "버셀과 깃허브로 동료에게 보낼 웹 링크 만들기 — 브런치: 디자인 스토리"
+     ]
+    },
+    {
+     "id": "70620ef7bda6",
+     "section": "pm",
+     "title": "초보 AX 담당자가 놓치는 AX 순서: 유통 회사 8곳 사례",
+     "url": "https://yozm.wishket.com/magazine/detail/4102",
+     "source": "요즘IT",
+     "published": null,
+     "image": "https://yozm.wishket.com/media/news/4102/img-01.png",
+     "tags": [],
+     "summary": [
+      "유통 회사에서 AX를 처음 맡은 담당자분들을 만나면 자주 듣는 이야기입니다.",
+      "그리고 대개 새 시스템이나 AI로 이 일을 줄일 수 있느냐는 질문으로 이어집니다.",
+      "그런데 실제로 먼저 바꾼 일은 달랐습니다."
+     ],
+     "author": "요즘IT",
+     "org": "요즘IT",
+     "points": [
+      "AI를 원했던 회사가 ERP부터 만든 이유",
+      "카카오톡 주문은 그대로 두고, 확실한 주문만 AI에게",
+      "여덟 회사가 기준으로 삼은 네 단계"
+     ]
+    }
+   ]
+  }
+ ]
+}
