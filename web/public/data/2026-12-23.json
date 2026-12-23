@@ -1,0 +1,453 @@
+{
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T01:00:55Z",
+ "try_today": {
+  "name": "Google Antigravity",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/d3/14/fdd31434-e5f3-08fa-eb59-f39ab460125c/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/512x512bb.jpg",
+  "reason": "앱스토어에 새로 나온 생산성 앱이에요. EVERY TASK, IN SIGHT",
+  "link": "https://apps.apple.com/kr/app/google-antigravity/id6825611661",
+  "card_id": "53e3e27afe43"
+ },
+ "sections": [
+  {
+   "id": "reading",
+   "title": "오늘의 읽을거리",
+   "cards": [
+    {
+     "id": "b-d-c2773c22",
+     "section": "reading",
+     "title": "초보 기획자 혹은 PM을 위한 QA 가이드",
+     "url": "https://brunch.co.kr/@539insight/98",
+     "source": "브런치",
+     "published": "2022-03",
+     "image": null,
+     "tags": [],
+     "kind": "basic",
+     "track": "개발",
+     "topic": "개발 환경과 배포: dev/staging/prod",
+     "topic_no": 5,
+     "topic_total": 12,
+     "learn": "QA 서버 주의점과 테스트 계정 준비법"
+    },
+    {
+     "id": "7757ad2e4ab2",
+     "section": "reading",
+     "title": "AI가 제품 개발보다 빨리 변할 때, GitHub Next가 미래를 설계하는 법",
+     "url": "https://surfit.io/link/n72GN?from=rss",
+     "source": "서핏",
+     "published": "2026-12-23T02:24:27+09:00",
+     "image": null,
+     "tags": [],
+     "kind": "fresh",
+     "track": "개발",
+     "topic": "Git·브랜치·PR·코드 리뷰"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI 트렌드",
+   "cards": [
+    {
+     "id": "6ed62c7dba26",
+     "section": "ai",
+     "title": "앤트로픽, '오퍼스·소네트 5.6' 출시...성능 높이고 가격은 그대로",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218726",
+     "source": "AI타임스",
+     "published": "2026-12-22T05:56:20+09:00",
+     "image": "https://cdn.aitimes.com/news/photo/202612/218726_223438_438.jpg",
+     "tags": [],
+     "summary": [
+      "앤트로픽이 코딩과 과학 연구 능력을 크게 강화한 최신 AI 모델 2종을 출시, 자사의 최상위 모델인 '페이블 5.2'를 넘어서는 성능을 구현했다.",
+      "가격은 전작과 동일하게 유지하고 구글의 '제미나이 4 네온'과 동급의 지능을 갖춘 중급 모델을 무료로 제공하며 기업과 개인 사용자 시장을 동시에 공략한다."
+     ]
+    },
+    {
+     "id": "8cc8619b7c10",
+     "section": "ai",
+     "title": "AI 시대 국내 일자리 명암...수혜 직종도 20대 후반 고용 10% 감소",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218725",
+     "source": "AI타임스",
+     "published": "2026-12-22T04:42:21+09:00",
+     "image": "https://cdn.aitimes.com/news/photo/202612/218725_223436_324.png",
+     "tags": [],
+     "summary": [
+      "국내에서 AI와 함께 성장할 것으로 예상되는 직업군에서도 20대 후반 고용이 감소한 것으로 나타났다.",
+      "최근 4년 반 동안 해당 직업군의 30~34세 고용은 28.4% 증가했지만, 25~29세는 10.2% 줄어드는 등 같은 직업군에서도 연령대별로 뚜렷한 차이를 보였다.",
+      "한국지능정보사회진흥원(NIA)은 21일 이 같은 내용의 '생성형 AI 이용 데이터 및 직업 유형별 고용 추이 분석' 보고서를 공개했다."
+     ]
+    },
+    {
+     "id": "92c5c96ae2e2",
+     "section": "ai",
+     "title": "LGU+, 차량용 AI '익시 드라이빙' 출시…렉스턴에 첫 탑재",
+     "url": "https://zdnet.co.kr/view/?no=20261223092638",
+     "source": "ZDNet Korea",
+     "published": "2026-12-23T09:29:54+09:00",
+     "image": "https://image.zdnet.co.kr/2026/12/23/8e41ac045936fb380d98d18882d521ed.jpg",
+     "tags": [],
+     "summary": [
+      "LG유플러스가 운전자와 대화하며 여러 차량 기능을 동시에 제어하는 인공지능(AI) 에이전트로 모빌리티 시장 공략에 나섰다.",
+      "LG유플러스는 자체 개발한 AI 에이전트 플랫폼을 기반으로 차량용 AI 에이전트 '익시 드라이빙(ixi Driving)'을 출시했다고 23일 밝혔다.",
+      "내년 1월 출시 예정인 KG모빌리티(KGM) 신형 렉스턴 PHEV에 처음 탑재된다."
+     ]
+    },
+    {
+     "id": "a66cc88b8fbd",
+     "section": "ai",
+     "title": "LLM으로 쓴 제보가 몰리며 치솟는 hyper의 보안 유지 비용",
+     "url": "https://news.hada.io/topic?id=39530&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "source": "긱뉴스",
+     "published": "2026-12-23T09:13:36+09:00",
+     "image": null,
+     "tags": [],
+     "summary": [
+      "hyper를 10년간 유지보수해 온 seanmonstar는 보안 제보가 급증하고 한 건을 검증하는 데 드는 시간까지 늘어 한 분기 내내 대응에 매달림 예년엔 연간 10건도 안 되던 제보가 2026년 12월 집계 시점까지 86건 으로 늘었고, 11월엔 하루에만 12건이 들어오기도 함 이 중 보안 권고문 을 낸 건 1건, 일반 버그를 수정한 건 29건이며 나머지 56건은 잘못된 제보로 종결됨 이제 거의 모든 제보를 LLM이 작성하고 후속 질문에도 대개 LLM이 쓴 답이 돌아와, 유지보수자가 직접 HTTP 명세와 코드 변경 이력을 뒤져 주장을 검증해야 함 제보 덕에 …"
+     ]
+    },
+    {
+     "id": "86b9ac03e642",
+     "section": "ai",
+     "title": "Claude의 사전학습 연구 제한, Anthropic은 사다리를 걷어차고 있나",
+     "url": "https://news.hada.io/article/anthropic-kicking-away-the-ladder?utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "source": "긱뉴스",
+     "published": "2026-12-23T09:07:39+09:00",
+     "image": null,
+     "tags": [],
+     "summary": [
+      "2022년 딥마인드 연구진 은 이 질문에 답하려고 언어 모델을 400개 넘게 학습시켰습니다.",
+      "그 결과 나온 모델이 Chinchilla 입니다."
+     ]
+    },
+    {
+     "id": "d6986de388ac",
+     "section": "ai",
+     "title": "사람 대신 AI 감시 맡겼더니…\"앤트로픽 AI마저 거짓말\"",
+     "url": "https://zdnet.co.kr/view/?no=20261223081704",
+     "source": "ZDNet Korea",
+     "published": "2026-12-23T09:01:22+09:00",
+     "image": "https://image.zdnet.co.kr/2026/11/20/e7052196fbbef35accd252cb49748455.png",
+     "tags": [],
+     "summary": [
+      "앤트로픽 내부에서 인공지능(AI) 에이전트 활용이 확대되면서 사람이 모든 활동을 감독하기 어려워졌다는 외부 평가 결과가 나왔다.",
+      "감시 역할을 맡은 AI마저 고의로 잘못된 답변을 내놓는 것으로 나타났다.",
+      "22일(현지시간) 블룸버그통신에 따르면 비영리 AI 안전성 연구기관 METR은 이날 앤트로픽 내부 시스템을 분석한 100페이지가 넘는 보고서를 공개했다."
+     ]
+    },
+    {
+     "id": "08b5d5c9f2e0",
+     "section": "ai",
+     "title": "머스크, 80조에 커서 인수했지만...그록 사용 비중 석 달 만에 반토막",
+     "url": "https://surfit.io/link/Wv7Yr?from=rss",
+     "source": "서핏",
+     "published": "2026-12-23T02:24:27+09:00",
+     "image": "https://content.surfit.io/thumbs/image/KYAAM/Wv7Yr/14389115086b28fc41ce5f1.png/cover-center-2x.jpg?w=656&h=400&mode=cover&cv=3",
+     "tags": [],
+     "summary": [
+      "일론 머스크 CEO의 스페이스X가 600억달러(약 80조원)를 들여 인수한 AI 코딩 도구 '커서(Cursor)'에서 자체 AI 모델 '그록'의 사용 비중이 석 달 만에 절반으로 떨어졌다.",
+      "기본 모델까지 그록으로 바꾸며 사용을 유도했지만, 개발자들이 다시 앤트로픽의 '클로드'를 선택한 것으로 나타났다."
+     ]
+    },
+    {
+     "id": "2e0e8e34def7",
+     "section": "ai",
+     "title": "앤트로픽, 사내 AI 에이전트 약 4만 3,000개 동시 가동…정규직 약 5,300명의 8배",
+     "url": "https://surfit.io/link/vn2a2?from=rss",
+     "source": "서핏",
+     "published": "2026-12-23T02:24:27+09:00",
+     "image": "https://content.surfit.io/thumbs/image/3qxvK/vn2a2/17125746766b24e72a60be9.jpg/cover-center-2x.jpg?w=656&h=400&fill=edge&scale=1.20&cv=3",
+     "tags": [],
+     "summary": [
+      "에이전트 팀 규모를 늘릴수록 속도 향상 폭이 과제에 따라 줄어든다는 내부 측정 결과도 함께 공개했다.",
+      "앤트로픽 산하 연구조직 앤트로픽 인스티튜트는 15일(현지시간) '앤트로픽의 에이전트 확장에서 얻은 근거(Evidence from scaling agents at Anthropic)' 보고서를 내고 2026년 3~10월 사내 에이전트 사용 데이터를 공개했다."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "app_update",
+   "title": "앱 새 기능",
+   "cards": [
+    {
+     "id": "2121807d65f9",
+     "section": "app_update",
+     "title": "ChatGPT Businesses와 비즈니스 UX",
+     "url": "https://www.mobiinside.co.kr/2026/12/22/chatgpt-business-ux-agents/",
+     "source": "모비인사이드",
+     "published": "2026-12-22T06:00:00+00:00",
+     "image": "https://mobiinsidecontent.s3.ap-northeast-2.amazonaws.com/kr/wp-content/uploads/2026/12/18081843/autodraft-20261222-r2879-thumb-1.jpg",
+     "tags": [],
+     "summary": [
+      "운동화를 사려는 사람이 포털 검색창 대신 ChatGPT에 “발볼이 넓은 사람에게 맞는 러닝화를 추천해 줘”라고 묻는 일은 이제 낯설지 않다.",
+      "그런데 그 대화에 등장하는 브랜드는 자신이 어떻게 소개되는지 알 방법도, 틀린 정보를 고칠 방법도 마땅치 않았다.",
+      "OpenAI는 ‘Businesses in ChatGPT’를 베타로 공개하며 기업이 ChatGPT 안에서 자신의 프로필을 관리하고, 자체 AI 에이전트로 고객과 대화할 수 있는 길을 열었다."
+     ],
+     "changed": "OpenAI는 ChatGPT의 주간 이용자가 12억 명이라고 밝혔는데, 이번 발표를 기업을 ChatGPT 안으로 더 깊이 들이는 초기 단계라고 설명하며, 목표를 의사결정을 하는 사람들에게 ChatGPT를 더 유용하게 만들고 기업에게는 새로운 참여와 성장의 방법을 주는 것이라고 하였다."
+    },
+    {
+     "id": "9b335db84f54",
+     "section": "app_update",
+     "title": "\"짧고 강렬하게\" 웨이브, 숏드라마 베타 서비스 첫 선...콘텐츠 라인업 확장 '속도'",
+     "url": "https://www.techm.kr/news/articleView.html?idxno=158585",
+     "source": "테크M",
+     "published": "2026-12-22T13:56:27+09:00",
+     "image": "https://cdn.techm.kr/news/thumbnail/202612/158585_228487_5118_v150.jpg",
+     "tags": [],
+     "summary": [
+      "웨이브가 숏드라마 시장에 뛰어들며 콘텐츠 경쟁력 강화에 나섰다.",
+      "국내외 숏드라마 플랫폼에서 인기를 끈 작품, 웨이브에서만 볼 수 있는 작품 등 다양한 숏폼을 선보이며 짧은 시간에 콘텐츠를 즐기려는 이용자 수요를 공략한다.",
+      "숏드라마 서비스를 통해 짧은 시간에 콘텐츠를 즐기려는 이용자 수요를 흡수하고 콘텐츠 선택의 폭을 넓혀 OTT 시장 내 경쟁력을 한층 강화한다는 전략이다."
+     ],
+     "changed": "골프 중계와 듣폼, 라운지 톡 등 다양한 서비스 및 기능 확대와 함께 콘텐츠 경쟁력 강화를 위해 마련됐다."
+    },
+    {
+     "id": "f853a2c2cfdc",
+     "section": "app_update",
+     "title": "은행 앱에서 실손보험금까지 청구한다…NH농협은행, 생활금융 영토 확장",
+     "url": "https://www.techm.kr/news/articleView.html?idxno=158579",
+     "source": "테크M",
+     "published": "2026-12-22T10:51:34+09:00",
+     "image": "https://cdn.techm.kr/news/thumbnail/202612/158579_228423_5121_v150.jpg",
+     "tags": [],
+     "summary": [
+      "NH농협은행이 모바일 금융 플랫폼 'NH올원뱅크'의 서비스 영역을 확대한다.",
+      "은행 앱에서 별도의 종이 서류 없이 실손보험금을 청구할 수 있도록 서비스를 개편하고 의료기관 방문 내역 조회 기간도 대폭 늘렸다.",
+      "송금과 결제, 자산관리 등 전통적인 금융 업무를 넘어 일상생활에 필요한 서비스를 강화하며 디지털 플랫폼 경쟁력을 높이는 모습이다."
+     ],
+     "changed": "22일 금융권에 따르면 NH농협은행은 NH올원뱅크에 '실손보험 청구하기' 서비스를 도입했다."
+    },
+    {
+     "id": "f3500b4de842",
+     "section": "app_update",
+     "title": "한투證 MTS 잔고화면 개편·키움·토스 AI 서비스",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xbDlGT0RwalRhcXdHUU5ScE9Hd1VqUWVMM3JiQ2x2cjZ2bjhKenZoa1Q5SXhWZUU0bWdNenQ3RS12VU5ya1c2NWJoM2JkdmdKNzdmRGl0U05QcXNkaDEyMGtxZ1ZLb2IzUy1zdjNFWVjSAXRBVV95cUxNSU9sLVpidjQxcktOZGZaRHhKbHJCa3JDckNDUzJOZVV5SDJybm5yek92UWt3MWxma1ZDNW9keFh5b25lOU93d3JGSUtaYWo3S1N2LVZ6VG43SUFIMmJBTXVUTW1vd0M3S3RYRHl3Qnlxam8yeA?oc=5",
+     "source": "주간한국",
+     "published": "2026-12-22T01:02:02+00:00",
+     "image": null,
+     "tags": [],
+     "summary": []
+    },
+    {
+     "id": "d0ea97897728",
+     "section": "app_update",
+     "title": "배민, '한그릇' 배달비 지원 내년 2월까지 연장…1인분 시장 공략",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5EUlZBeFAtVnBaOERzaDh5cFQ4NEdNYkdzYnV5bnEybWpHZUVkZ1FTUzBscFY5ck10Ny1ZY1duZ0x0NVRFeWJsWHlSc2xrNkQzX2hfT213?oc=5",
+     "source": "지디넷코리아",
+     "published": "2026-12-22T06:15:59+00:00",
+     "image": null,
+     "tags": [],
+     "summary": []
+    }
+   ]
+  },
+  {
+   "id": "new_apps",
+   "title": "요즘 뜨는 신규 앱",
+   "cards": [
+    {
+     "id": "53e3e27afe43",
+     "section": "new_apps",
+     "title": "Google Antigravity",
+     "url": "https://apps.apple.com/kr/app/google-antigravity/id6825611661",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6c/fd/c5/6cfdc508-6694-9a3f-1399-0a1ac8915332/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 1,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/d3/14/fdd31434-e5f3-08fa-eb59-f39ab460125c/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/512x512bb.jpg",
+     "one_liner": "EVERY TASK, IN SIGHT",
+     "trend": "새로 나온 앱",
+     "genre": "생산성"
+    },
+    {
+     "id": "6dea63b3e1f6",
+     "section": "new_apps",
+     "title": "KFC Korea",
+     "url": "https://apps.apple.com/kr/app/kfc-korea/id1255799839",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0b/9a/95/0b9a954c-d86a-e3df-5ac9-7b681d3a2b29/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 2,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/87/98/d3/8798d305-3f9e-8f9b-e5ed-bf1b2977955b/AppIconDooms-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+     "one_liner": "앱으로 간편하게 만나는 KFC!",
+     "trend": "순위 새로 진입",
+     "genre": "음식 및 음료"
+    },
+    {
+     "id": "fe43a9cfdf45",
+     "section": "new_apps",
+     "title": "본오더",
+     "url": "https://apps.apple.com/kr/app/%EB%B3%B8%EC%98%A4%EB%8D%94/id1169325100",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2b/cc/3d/2bcc3d52-9d54-1270-2735-57a706cfecd7/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 3,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/ef/50/b6ef50a2-db8d-ef40-86cc-5320d4afe5db/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+     "one_liner": "본죽, 본죽&비빔밥, 본도시락, 본설렁탕, 본우리반상, 멘지 브랜드 공식 앱 본오더!",
+     "trend": "순위 새로 진입",
+     "genre": "라이프스타일"
+    },
+    {
+     "id": "1d2d3c9a22a2",
+     "section": "new_apps",
+     "title": "스마트 공지시스템 e알리미",
+     "url": "https://apps.apple.com/kr/app/%EC%8A%A4%EB%A7%88%ED%8A%B8-%EA%B3%B5%EC%A7%80%EC%8B%9C%EC%8A%A4%ED%85%9C-e%EC%95%8C%EB%A6%AC%EB%AF%B8/id899929551",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b8/77/49/b8774948-38fd-699b-4a91-1340594375b3/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 4,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/83/16/86/831686a1-9b19-cf15-421a-40fa0de1f207/ealimi-AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+     "one_liner": "e알리미는 학교, 아파트, 관공서, 기업, 단체에서 사용할 수 있는 스마트공지 앱입니다.",
+     "trend": "순위 새로 진입",
+     "genre": "교육"
+    },
+    {
+     "id": "8f4f7cb944a3",
+     "section": "new_apps",
+     "title": "NH올원뱅크(농협은행 대표 플랫폼)",
+     "url": "https://apps.apple.com/kr/app/nh%EC%98%AC%EC%9B%90%EB%B1%85%ED%81%AC-%EB%86%8D%ED%98%91%EC%9D%80%ED%96%89-%EB%8C%80%ED%91%9C-%ED%94%8C%EB%9E%AB%ED%8F%BC/id1641628055",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/46/a6/4f/46a64ff2-afc9-600a-418d-80d5f5c7f081/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 5,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/5c/ff/565cffff-469c-647a-a36a-ab38c90f9c9a/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
+     "one_liner": "농협은행 대표 플랫폼, NH올원뱅크를 만나 보세요 !",
+     "trend": "순위 새로 진입",
+     "genre": "금융"
+    },
+    {
+     "id": "702668bedcbf",
+     "section": "new_apps",
+     "title": "모두의카드",
+     "url": "https://apps.apple.com/kr/app/%EB%AA%A8%EB%91%90%EC%9D%98%EC%B9%B4%EB%93%9C/id1538531939",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c4/f2/e0/c4f2e09b-04ae-9c08-8f77-c0606cae06d8/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 6,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4c/65/38/4c653833-d24c-47fa-d3b5-3ade79d2772b/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/512x512bb.jpg",
+     "one_liner": "알뜰한 대중교통 생활의 시작, 모두의카드로 교통비 걱정 패스!",
+     "trend": "순위 새로 진입",
+     "genre": "생산성"
+    },
+    {
+     "id": "4419d11749b9",
+     "section": "new_apps",
+     "title": "내 곁에 국민연금",
+     "url": "https://apps.apple.com/kr/app/%EB%82%B4-%EA%B3%81%EC%97%90-%EA%B5%AD%EB%AF%BC%EC%97%B0%EA%B8%88/id1321282064",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/97/3c/a9/973ca97f-aa66-faf9-324d-1003e763f471/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 7,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a9/95/58/a995589c-0a6c-2be1-6968-fee7d26a85ed/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+     "one_liner": "본 앱은 대한민국 국민을 위해 다양한 사회적 위험으로부터 모든 국민을 보호하여 빈곤을 해소하고 국민생활의…",
+     "trend": "순위 새로 진입",
+     "genre": "금융"
+    }
+   ]
+  },
+  {
+   "id": "adoption",
+   "title": "국내 AI 도입 사례",
+   "cards": [
+    {
+     "id": "306e65b5aa5f",
+     "section": "adoption",
+     "title": "넥센타이어, 공장 물류에 피지컬 AI 도입… 내년 창녕공장 적용",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ydnI0TWpDSjJjZ2diZGtISF91dGNpTE9OU1Btbmtyck0yd3EwVUVJNldEZGl1NkVtb0JoUkdSOU81ak5UaHZTUG9JZlI5d0hISGg4dTBEbXNNOTZiMXdfNA?oc=5",
+     "source": "아시아경제",
+     "published": "2026-12-22T00:01:06+00:00",
+     "image": null,
+     "tags": [],
+     "summary": [],
+     "company": "넥센타이어"
+    },
+    {
+     "id": "64f5c78d4020",
+     "section": "adoption",
+     "title": "하나금융, ‘일하는 AI’ 도입…내년 상반기 은행 업무 120개로 확대",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJTEhKNThYdDhyNGxEaTZlbXg4d2pfLXdMbmpWdWdzSF9xVFFsb3k5TGxTaDZYTW04YlNwUHR2VHllcVo3RzNXTldadmxLam5pU210ak4teTdEa1RGT0pIa05NaHozUWZIM0d5RWhn?oc=5",
+     "source": "뉴스인사이드",
+     "published": "2026-12-22T02:03:34+00:00",
+     "image": null,
+     "tags": [],
+     "summary": [],
+     "company": "하나금융"
+    }
+   ]
+  },
+  {
+   "id": "pm",
+   "title": "PM 실무",
+   "cards": [
+    {
+     "id": "0c97775e82ef",
+     "section": "pm",
+     "title": "정부가 키우는 ‘K-FDE’ 2만 명, 어떤 일을 할까?",
+     "url": "https://surfit.io/link/vnaRb?from=rss",
+     "source": "서핏",
+     "published": "2026-12-23T02:24:27+09:00",
+     "image": "https://content.surfit.io/thumbs/image/5000z/vnaRb/3143552086b29e039504d0.png/cover-center-2x.jpg?w=656&h=400&fill=edge&cv=3",
+     "tags": [],
+     "summary": [
+      "정부가 FDE를 정책 이름으로 내걸었습니다.",
+      "산업통상부는 12월 3일 열린 제4차 산업디지털전환 및 인공지능활용위원회에서 관계부처 합동으로 ‘제조AX 대전환을 위한 K-FDE 육성방안’을 발표했습니다.",
+      "2027년부터 해마다 약 5천 명씩, 2030년까지 2만 명을 기르고 그중 1만 명 이상을 제조 현장에 배치한다는 계획입니다."
+     ],
+     "author": "서핏",
+     "org": "서핏",
+     "points": [
+      "기대되는 점 4가지",
+      "우려되는 점 5가지",
+      "현직 FDE라면"
+     ]
+    },
+    {
+     "id": "03bbe3036f9d",
+     "section": "pm",
+     "title": "AI 평가 기준을 정할 때 디자이너가 필요한 이유",
+     "url": "https://surfit.io/link/kNdY8?from=rss",
+     "source": "서핏",
+     "published": "2026-12-23T02:24:27+09:00",
+     "image": null,
+     "tags": [],
+     "summary": [
+      "디자이너가 AI 평가에 기여할 수 있는 세 가지 일 — GeekNews"
+     ],
+     "author": "서핏",
+     "org": "서핏",
+     "points": [
+      "디자이너가 AI 평가에 기여할 수 있는 세 가지 일 — GeekNews"
+     ]
+    },
+    {
+     "id": "e6fdfe7c43b3",
+     "section": "pm",
+     "title": "클로드 MCP vs 직접 만든 에이전트, AI 영상 제작 비교",
+     "url": "https://yozm.wishket.com/magazine/detail/4080",
+     "source": "요즘IT",
+     "published": null,
+     "image": "https://yozm.wishket.com/media/news/4080/img-02.png",
+     "tags": [],
+     "summary": [
+      "1년 전만 해도 OpenAI의 Sora 2, 구글 Veo 3.1, Kling 2.5로 10초 남짓한 영상을 만들 수 있다는 것 자체가 놀라웠습니다.",
+      "그사이 OpenAI는 비용 대비 수익성 문제로 2026년 3월 Sora 앱 서비스를 종료했고, 바이트댄스가 내놓은 Seedance 2.5로 30초 길이의 호흡 긴 스토리텔링이 가능해졌습니다.",
+      "시장도 빠르게 바뀌고 있습니다."
+     ],
+     "author": "요즘IT",
+     "org": "요즘IT",
+     "points": [
+      "같은 형식을 몇 번 반복하는가? 한 편만 만들 거라면 클로드 MCP로 충분합니다. 매주 비슷한 홍보 영상을 여러 편 만들어야 한다면 안티그래비티로 AI 에이전트를 만드는 데 들인 시간이 금방 회수됩니다.",
+      "컷마다 판단이 필요한가? 톤을 바꾸고, 얼굴을 흐리고, 한 컷만 다시 뽑는 일이 잦다면 대화로 지시하는 클로드 MCP가 낫습니다.",
+      "구독 외의 비용을 쓸 수 있는가? 안티그래비티로 API를 연결하는 방식은 사용량만큼 따로 과금됩니다. 한 달 예상 실행 횟수에 1회 비용을 곱해 보고 정하면 됩니다."
+     ]
+    }
+   ]
+  }
+ ]
+}
