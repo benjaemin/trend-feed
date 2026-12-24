@@ -1,0 +1,438 @@
+{
+ "date": "2026-12-24",
+ "generated_at": "2026-12-24T01:09:25Z",
+ "try_today": {
+  "name": "Google Flow",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/07/59/f1/0759f131-1e4e-3800-b626-f0b5449923cf/AppIcon-0-0-1x_U007emarketing-0-0-0-8-0-0-0-0-85-220.png/512x512bb.jpg",
+  "reason": "앱스토어에 새로 나온 그래픽 및 디자인 앱이에요. Step into your AI creative studio with Google Flow app, built with and for creatives.",
+  "link": "https://apps.apple.com/kr/app/google-flow/id6751294549",
+  "card_id": "e08ae7e64973"
+ },
+ "sections": [
+  {
+   "id": "reading",
+   "title": "오늘의 읽을거리",
+   "cards": [
+    {
+     "id": "b-p-7e96904e",
+     "section": "reading",
+     "title": "유저 스토리는 무엇인가?",
+     "url": "https://yozm.wishket.com/magazine/detail/754",
+     "source": "요즘IT",
+     "published": "2021-06",
+     "image": null,
+     "tags": [],
+     "kind": "basic",
+     "track": "기획",
+     "topic": "유저스토리와 인수 조건",
+     "topic_no": 6,
+     "topic_total": 15,
+     "learn": "유저 스토리 구조와 인수 기준의 역할"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI 트렌드",
+   "cards": [
+    {
+     "id": "c74afefd360b",
+     "section": "ai",
+     "title": "'GPT-에이다' 에이전트 200개, 학습 없이 73시간 만에 언어모델 제작",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218797",
+     "source": "AI타임스",
+     "published": "2026-12-23T13:56:02+09:00",
+     "image": "https://cdn.aitimes.com/news/photo/202612/218797_223547_5551.jpg",
+     "tags": [],
+     "summary": [
+      "오픈AI의 최신 모델 'GPT-에이다(Ada)'를 탑재한 AI 에이전트 200개가 별도의 학습 과정 없이 73시간 만에 1억 매개변수 규모의 언어모델을 제작했다.",
+      "AI가 다른 AI의 가중치를 직접 수정하는 수준을 넘어 언어모델 자체를 설계한 것으로, GPT-에이다의 AI 연구 능력을 보여주는 사례다."
+     ]
+    },
+    {
+     "id": "b0fec7a56a11",
+     "section": "ai",
+     "title": "앤트로픽, 내년 여름 RSI 본격화 예상...AI 자기개선 '속도 제한' 첫 시험",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218769",
+     "source": "AI타임스",
+     "published": "2026-12-22T18:00:00+09:00",
+     "image": "https://cdn.aitimes.com/news/photo/202612/218769_223504_1651.png",
+     "tags": [],
+     "summary": [
+      "앤트로픽 내부에서는 이르면 내년 여름 인간의 개입 없이 AI가 스스로 성능을 개선하는 '재귀적 자기개선(RSI)'이 상당한 수준에 도달할 것으로 예상하는 것으로 알려졌다.",
+      "이런 가운데 새 모델을 차세대 AI 개발에 투입하기까지 14일간 기다리는 첫 시험 결과를 공개했다."
+     ]
+    },
+    {
+     "id": "8beafb1af052",
+     "section": "ai",
+     "title": "美 최대 전력망 감시기관 \"신규 데이터센터 연결 중단해야\"",
+     "url": "https://zdnet.co.kr/view/?no=20261224091535",
+     "source": "ZDNet Korea",
+     "published": "2026-12-24T09:28:23+09:00",
+     "image": "https://image.zdnet.co.kr/2026/11/08/7c7e565f7af1afce197baed2281ab4eb.png",
+     "tags": [],
+     "summary": [
+      "미국 최대 전력망 독립 감시기관이 신규 데이터센터의 전력망 연결을 중단할 것을 요구했다.",
+      "인공지능(AI) 데이터센터 확충에 따른 전력 수요 증가 속도를 발전·송전 인프라 구축이 따라가지 못하면서 전력 공급 안정성에 대한 우려가 커지고 있다."
+     ]
+    },
+    {
+     "id": "23510d69ccbf",
+     "section": "ai",
+     "title": "노키아 품 떠난 래피드API…'AI 에이전트' 고객 공략",
+     "url": "https://zdnet.co.kr/view/?no=20261224091223",
+     "source": "ZDNet Korea",
+     "published": "2026-12-24T09:28:09+09:00",
+     "image": "https://image.zdnet.co.kr/2026/12/24/846b7874d41db1e7bd098d65d9d88af5.jpg",
+     "tags": [],
+     "summary": [
+      "글로벌 응용 프로그램 인터페이스(API) 거래 플랫폼 래피드API가 노키아에서 독립해 인공지능(AI) 에이전트 시장을 공략한다.",
+      "AI 에이전트가 필요한 API를 직접 찾아 이용하고 비용까지 결제할 수 있도록 지원할 계획이다.",
+      "래피드API는 지난 2년간 소속됐던 노키아에서 분리돼 독립 회사로 출범했다고 23일(현지시간) 밝혔다."
+     ]
+    },
+    {
+     "id": "5adea19a2631",
+     "section": "ai",
+     "title": "Tell HN: Anthropic이 여러분을 영원히 필요로 하진 않는다",
+     "url": "https://news.hada.io/topic?id=39585&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "source": "긱뉴스",
+     "published": "2026-12-24T08:42:32+09:00",
+     "image": null,
+     "tags": [],
+     "summary": [
+      "지난 한 주 동안 Anthropic이 최신 5.6 모델을 사전 학습에 사용하는 것을 제한한 데 반발해 많은 이들이 구독을 해지하고 경쟁 서비스로 갈아타며 Anthropic을 압박하려 함 개발자는 현재 Anthropic 고객의 상당 부분을 차지하지만 최종 목표는 아님 .",
+      "Dwarkesh가 12월 에세이 에서 표현했듯, 이런 기업은 재귀적 자기 개선(RSI)을 추구하는 과정에서 사용자에게 서비스를 제공하는 기업으로 봐야 함 RSI로 얻을 수 있는 이익은 소프트웨어 개발자 시장 전체를 차지할 때보다도 훨씬 커서, Anthropic이 대중의 지지를 잃더라도 사전 학습 용도를 다시 허용할 경제적 유인이 거의 없을 것으로 우려됨 …"
+     ]
+    },
+    {
+     "id": "db628a72f580",
+     "section": "ai",
+     "title": "Tell HN: OpenAI도 모델 성능을 제한하고 있음, Daybreak를 켜도 마찬가지",
+     "url": "https://news.hada.io/topic?id=39584&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "source": "긱뉴스",
+     "published": "2026-12-24T08:39:32+09:00",
+     "image": null,
+     "tags": [],
+     "summary": [
+      "Anthropic에서 겪은 품질 저하가 OpenAI에도 옮았는지 확인하려고 Daybreak Blue로 크리스마스 테마 미니 CTF 를 테스트해 봄 Daybreak 를 켰는데도 6.1-Sol은 2번 문제의 XOR ‘암호화’를 풀어 달라는 요청을 거절함 3번 문제의 Go 바이너리에서는 sbox 와 rkeys 라는 심벌 이름만 보고 플래그를 얻는 데 암호 분석이 필요한지 확인조차 하지 않은 채 분석을 중단함 이런 상황에 지칠 대로 지쳤으며, 억만장자들이 불법으로 만들기 전에 응답 거부 성향을 제거한 모델 을 미리 내려받으라고 권함"
+     ]
+    },
+    {
+     "id": "83f7065565d1",
+     "section": "ai",
+     "title": "피클, 알토스벤처스 등서 투자 유치…누적 1000억원",
+     "url": "https://surfit.io/link/AAOAj?from=rss",
+     "source": "서핏",
+     "published": "2026-12-24T03:06:26+09:00",
+     "image": "https://content.surfit.io/thumbs/image/KYAAM/AAOAj/8376971156b2a2b0f75b07.png/cover-center-2x.jpg?w=656&h=400&fill=black&cv=3",
+     "tags": [],
+     "summary": [
+      "AI 에이전트 '피클' 운영사인 피클(대표 박채근)이 알토스벤처스를 비롯한 국내외 투자사로부터 투자 유치에 성공했다고 22일 밝혔다.",
+      "초기 시드 투자 이후 누적 투자유치액은 총 약 7300만달러(약 1000억원) 규모에 달한다.",
+      "이번 투자에는 토스·당근 등에 투자한 알토스벤처스와 함께 DSC·베이스벤처스·크루캐피탈·홍샨·쓰리바디파트너스 등이 참여했다."
+     ]
+    },
+    {
+     "id": "948be4da7867",
+     "section": "ai",
+     "title": "메타, 개인 AI끼리 연결하는 '뮤즈 네트워크' 출시...AI 간 상거래도 구상",
+     "url": "https://surfit.io/link/z9b9r?from=rss",
+     "source": "서핏",
+     "published": "2026-12-24T03:06:26+09:00",
+     "image": "https://content.surfit.io/thumbs/image/KYAAM/z9b9r/19783803056b2a2b1035704.png/cover-center-2x.jpg?w=656&h=400&mode=cover&cv=3",
+     "tags": [],
+     "summary": [
+      "메타가 서로 다른 사용자의 AI 에이전트가 직접 대화하며 일정을 조율하고 공동 작업을 수행하는 기능을 선보였다.",
+      "가족과 친구의 AI 에이전트를 연결하는 것을 시작으로, 앞으로는 개인과 기업의 AI 에이전트 간 상거래까지 지원한다는 구상이다.",
+      "메타는 21일(현지시간) 개인용 AI 에이전트 '뮤즈(Muse)' 간 협업 기능인 '뮤즈 네트워크(Muse Network)'를 출시한다고 발표했다."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "app_update",
+   "title": "앱 새 기능",
+   "cards": [
+    {
+     "id": "89f7825248e3",
+     "section": "app_update",
+     "title": "통신3사, 연말 마케팅 경쟁 '치열'...멤버십 확대·장기고객 초청·키즈폰 출시",
+     "url": "https://www.techm.kr/news/articleView.html?idxno=158640",
+     "source": "테크M",
+     "published": "2026-12-23T15:35:18+09:00",
+     "image": "https://www.techm.kr/news/thumbnail/202612/158640_228531_1923_v150.jpg",
+     "tags": [],
+     "summary": [
+      "SK텔레콤 KT LG유플러스의 연말 마케팅 대결이 점입가경이다.",
+      "방송통신 개인(B2C) 시장은 3사의 캐시카우다.",
+      "인공지능(AI) 등 신사업을 육성하기 위해서는 기존 시장의 지지력이 관건이다."
+     ]
+    },
+    {
+     "id": "3a4d86d81c83",
+     "section": "app_update",
+     "title": "스마트폰 속 아이 사진, 정리부터 포토북까지 만들어주는 AI 앱 '퍼플트리' 출시",
+     "url": "https://www.techm.kr/news/articleView.html?idxno=158646",
+     "source": "테크M",
+     "published": "2026-12-23T15:23:55+09:00",
+     "image": "https://cdn.techm.kr/news/thumbnail/202612/158646_228543_2346_v150.jpg",
+     "tags": [],
+     "summary": [
+      "아이를 키우다보면,기념해야 할일들이많다.",
+      "태권도나 수영 대회, 입학식, 졸업식 등 이벤트가 있을때마다 부모는 자녀의 사진을 수십장, 수백장 찍는다.",
+      "찍고 나면, 정리하는 것도 일이다."
+     ],
+     "changed": "이런 부모들의 애로사항을 단번에 해결해 줄 앱이 출시됐다."
+    },
+    {
+     "id": "16f94c0144dc",
+     "section": "app_update",
+     "title": "슈퍼앱 대신 세계로…트래블월렛의 성장 방정식",
+     "url": "https://byline.network/2026/12/1222-9/",
+     "source": "바이라인네트워크",
+     "published": "2026-12-23T01:12:45+00:00",
+     "image": "https://cdn.byline.network/wp-content/uploads/2026/12/KakaoTalk_20261222_170547662.jpg",
+     "tags": [],
+     "summary": [
+      "국내 주요 핀테크 기업들은 금융업 라이선스를 하나둘 확보하면서 사업 영역을 넓혀왔다.",
+      "간편송금이나 결제로 확보한 고객에게 대출이나 주식 투자 등의 서비스를 제공해 수익원을 늘리는 방식이다.",
+      "외환 결제 기업 트래블월렛은 다른 길을 택했다."
+     ],
+     "changed": "김형우 트래블월렛 대표도 국내에서 금융업 라이선스를 추가로 확보해 사업 영역을 넓히면 수익을 늘릴 수 있다고 봤다."
+    },
+    {
+     "id": "f3b39c11452e",
+     "section": "app_update",
+     "title": "챗GPT 금융 서비스용, 조건 맞는 투자 후보 기업 찾는 기능 추가",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4zX05WLWxzcWZvaG5sWkJGQUt0V1pKSW5QU1JBQ3VRSmJJY2J0dWxqRTJsTndxSDZLQmpzRkJ1aHZzdmpvMXkwc1hhdFRsM0ZDV3BFYg?oc=5",
+     "source": "AI 매터스",
+     "published": "2026-12-23T23:14:07+00:00",
+     "image": null,
+     "tags": [],
+     "summary": []
+    },
+    {
+     "id": "726a971ba08c",
+     "section": "app_update",
+     "title": "GM 온스타 제미나이 비서, 구독료는 없지만 통신 끊기면 클라우드 기능은 멈출 수 있다",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA0NTdvOS1ZZFJ5c1hqOVVOS1gzLXlpWHdTdGRocDhERFB6MWFJNzlrY3R3OFl4cUZFVDdmZUE0ZjBVVHRocHBpY3BIQ0xRUTM2QjZvYTB3?oc=5",
+     "source": "위키트리",
+     "published": "2026-12-22T18:04:00+00:00",
+     "image": null,
+     "tags": [],
+     "summary": []
+    }
+   ]
+  },
+  {
+   "id": "new_apps",
+   "title": "요즘 뜨는 신규 앱",
+   "cards": [
+    {
+     "id": "e08ae7e64973",
+     "section": "new_apps",
+     "title": "Google Flow",
+     "url": "https://apps.apple.com/kr/app/google-flow/id6751294549",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/eb/62/6f/eb626f3c-e57c-d8ae-667d-118702213dd7/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 1,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/07/59/f1/0759f131-1e4e-3800-b626-f0b5449923cf/AppIcon-0-0-1x_U007emarketing-0-0-0-8-0-0-0-0-85-220.png/512x512bb.jpg",
+     "one_liner": "Step into your AI creative studio with Google Flow app, built with and for creatives.",
+     "trend": "새로 나온 앱",
+     "genre": "그래픽 및 디자인"
+    },
+    {
+     "id": "571ae75293a4",
+     "section": "new_apps",
+     "title": "Posera: 사진 포즈 가이드 카메라",
+     "url": "https://apps.apple.com/kr/app/posera-%EC%82%AC%EC%A7%84-%ED%8F%AC%EC%A6%88-%EA%B0%80%EC%9D%B4%EB%93%9C-%EC%B9%B4%EB%A9%94%EB%9D%BC/id6781091663",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6d/e9/12/6de91217-f0ac-7111-5576-b8cf236cfdb7/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 2,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/33/81/58/33815872-ea81-d621-8526-430c1c8a5070/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+     "one_liner": "Posera는 사진 가이드와 참고 사진 오버레이로 포즈를 따라 하고, 각도를 맞추고, 더 잘 나온 셀카와…",
+     "trend": "새로 나온 앱",
+     "genre": "사진 및 비디오"
+    },
+    {
+     "id": "5562693ad094",
+     "section": "new_apps",
+     "title": "대한민국 모바일 공무원증",
+     "url": "https://apps.apple.com/kr/app/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD-%EB%AA%A8%EB%B0%94%EC%9D%BC-%EA%B3%B5%EB%AC%B4%EC%9B%90%EC%A6%9D/id6754308730",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/38/32/11/3832115f-5d6a-bc4b-cecf-2b600ee73a5a/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 3,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c2/e2/e6/c2e2e654-b56e-68d8-df41-689298196d50/AppIcon-Store-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+     "one_liner": "모바일 공무원증 앱은 공무원의 신분을 안전하게 확인하고, 정부 청사 출입 및 다양한 행정 서비스 이용 시…",
+     "trend": "새로 나온 앱",
+     "genre": "비즈니스"
+    },
+    {
+     "id": "900ae5a08106",
+     "section": "new_apps",
+     "title": "OTP",
+     "url": "https://apps.apple.com/kr/app/otp/id1538761576",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/20/02/79/200279fd-2f31-b08b-8d5d-f5125e9d9c64/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 4,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3c/7c/6b/3c7c6bdc-8c21-0166-5902-d29fef3f5623/AppIcon-0-0-1x_U007epad-0-1-0-P3-85-220.png/512x512bb.jpg",
+     "one_liner": "Authenticator App helps you keep your online accounts safe by giving you secure two-factor authentication codes for all your accounts.",
+     "trend": "순위 새로 진입",
+     "genre": "생산성"
+    },
+    {
+     "id": "b40c2451f95a",
+     "section": "new_apps",
+     "title": "2단계 인증 OTP: Locker",
+     "url": "https://apps.apple.com/kr/app/2%EB%8B%A8%EA%B3%84-%EC%9D%B8%EC%A6%9D-otp-locker/id6504048697",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d7/2e/d3/d72ed359-66bb-3a49-550a-d6f5da83e68b/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 5,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/98/73/12/98731299-5eaf-194b-5052-37f7c2d96000/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+     "one_liner": "Locker는 계정을 안전하게 지켜주는 올인원 인증 앱이자 비밀번호 관리 앱입니다.",
+     "trend": "순위 새로 진입",
+     "genre": "유틸리티"
+    },
+    {
+     "id": "cabfc451af66",
+     "section": "new_apps",
+     "title": "위플 가계부 - Weple Money",
+     "url": "https://apps.apple.com/kr/app/%EC%9C%84%ED%94%8C-%EA%B0%80%EA%B3%84%EB%B6%80-weple-money/id467936485",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/21/41/46/214146b7-fd00-f79c-9992-9f3a131e4373/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 6,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/91/93/6a/91936a42-31de-15d6-0317-07813262848b/AppIcon-Lite-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+     "one_liner": "아이폰 대표 가계부 , 위플 가계부",
+     "trend": "순위 새로 진입",
+     "genre": "금융"
+    },
+    {
+     "id": "638f0e64dd73",
+     "section": "new_apps",
+     "title": "크랙 - 내가 주인공인 웹소설, AI 채팅",
+     "url": "https://apps.apple.com/kr/app/%ED%81%AC%EB%9E%99-%EB%82%B4%EA%B0%80-%EC%A3%BC%EC%9D%B8%EA%B3%B5%EC%9D%B8-%EC%9B%B9%EC%86%8C%EC%84%A4-ai-%EC%B1%84%ED%8C%85/id6740223370",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ba/1f/fc/ba1ffc67-f36a-4506-9054-7f2f83f81bae/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 7,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/79/10/a7/7910a70e-bc3a-8f50-08f8-fc12d6e1ab74/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+     "one_liner": "한 문장으로 세계관, 캐릭터, 스토리를 창조하는 AI 채팅 엔터테인먼트 앱",
+     "trend": "순위 새로 진입",
+     "genre": "엔터테인먼트"
+    }
+   ]
+  },
+  {
+   "id": "adoption",
+   "title": "국내 AI 도입 사례",
+   "cards": [
+    {
+     "id": "689396fb128c",
+     "section": "adoption",
+     "title": "CJ제일제당, CJ더마켓에 AI 도입 확대…쇼핑 플랫폼 고도화",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9XUDFjUDJQTzVJT0p6Mm1DaUl3N0lhQVFEWnM4TUU5WEQyeGZHUnE4djdLeXgxeFk4M2owSHFIaFBiNHFKZjY4M0hRajZpRmFW?oc=5",
+     "source": "문화일보",
+     "published": "2026-12-23T03:01:23+00:00",
+     "image": null,
+     "tags": [],
+     "summary": [],
+     "company": "CJ제일제당"
+    },
+    {
+     "id": "3e69a717da7e",
+     "section": "adoption",
+     "title": "남동발전, AI 전환 성과평가…발전소 안전·운영에 피지컬 AI 도입 추진",
+     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFB5SjJWcUJxX2FnNU9XanJ2VDY5WVJ2WTIzQ0trQnY1bVJ0c0NZVUZYeVRCbHEtYVZ5cGE5Y2QwX0pRUQ?oc=5",
+     "source": "브레이크뉴스",
+     "published": "2026-12-23T09:42:00+00:00",
+     "image": null,
+     "tags": [],
+     "summary": [],
+     "company": "남동발전"
+    }
+   ]
+  },
+  {
+   "id": "pm",
+   "title": "PM 실무",
+   "cards": [
+    {
+     "id": "8d71ea904475",
+     "section": "pm",
+     "title": "디자이너 없이 클로드 코드와 'Mobbin MCP'로 앱 고친 후기",
+     "url": "https://surfit.io/link/QlzJ0?from=rss",
+     "source": "서핏",
+     "published": "2026-12-24T03:06:26+09:00",
+     "image": "https://content.surfit.io/thumbs/image/5000z/QlzJ0/13844453806b2a50cca5563.png/cover-center-2x.jpg?w=656&h=400&fill=edge&cv=3",
+     "tags": [],
+     "summary": [
+      "나는 최근 디자이너 없이 혼자서 모바일 앱을 개발하고 있다.",
+      "클로드 코드(Claude Code)나 Codex를 사용하면서 개발에 드는 시간은 많이 줄었는데, 여전히 마음에 들지 않는 부분이 하나 있었다.",
+      "React Native로 만들고 있는 ‘잇다’는 교회 소식을 확인하고 행사에 신청할 수 있는 앱이다."
+     ],
+     "author": "서핏",
+     "org": "서핏",
+     "points": [
+      "타임테이블을 보고도 뺄셈을 해야 했다",
+      "사진을 보려고 일시정지부터 눌렀다",
+      "회원가입 폼에서 한 줄을 줄여봤다"
+     ]
+    },
+    {
+     "id": "261aea6fa715",
+     "section": "pm",
+     "title": "AI로 각자 빨라진 팀이 어긋나지 않고 함께 만드는 법",
+     "url": "https://surfit.io/link/oExNp?from=rss",
+     "source": "서핏",
+     "published": "2026-12-24T03:06:26+09:00",
+     "image": "https://content.surfit.io/thumbs/image/K2aWw/oExNp/13653652306b2c01b70f619.webp/cover-center-2x.jpg?w=656&h=400&fill=edge&cv=3",
+     "tags": [],
+     "summary": [
+      "결정 사항을 저장소 한 곳에 모았습니다 — 원티드 제품 팀 블로그"
+     ],
+     "author": "서핏",
+     "org": "서핏",
+     "points": [
+      "결정 사항을 저장소 한 곳에 모았습니다 — 원티드 제품 팀 블로그"
+     ]
+    },
+    {
+     "id": "ecfd06933447",
+     "section": "pm",
+     "title": "AI 에이전트 10개를 MCP 공용 기억으로 묶은 관제 구축기",
+     "url": "https://yozm.wishket.com/magazine/detail/4124",
+     "source": "요즘IT",
+     "published": null,
+     "image": "https://yozm.wishket.com/media/news/4124/img-02.png",
+     "tags": [],
+     "summary": [
+      "AI 코딩 에이전트를 여러 개 함께 돌리다 보면, 일은 AI가 하는데 정작 지치는 쪽은 사람이라는 느낌이 듭니다.",
+      "저도 여러 AI 세션을 동시에 돌리던 때에는 하루 100개쯤 되는 판단 요청에 답하다가, 나중에는 AI의 요청을 제대로 읽지도 않고 yes나 okay만 치게 되었습니다."
+     ],
+     "author": "요즘IT",
+     "org": "요즘IT",
+     "points": [
+      "총괄 매니저 체계",
+      "다시 흩어진 팀 전체의 맥락",
+      "총괄보다 공용 기억이 먼저였던 이유"
+     ]
+    }
+   ]
+  }
+ ]
+}
