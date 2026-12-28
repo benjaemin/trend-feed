@@ -1,0 +1,423 @@
+{
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28T00:34:38Z",
+ "try_today": {
+  "name": "DOOD - 매일을 그림일기로",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/6d/ce/d16dceb5-3a46-6eda-ba9c-c47dd9ad9834/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+  "reason": "앱스토어에 새로 나온 라이프스타일 앱이에요. 평범한 일상 사진이 귀여운 낙서로 변하는 순간.",
+  "link": "https://apps.apple.com/kr/app/dood-%EB%A7%A4%EC%9D%BC%EC%9D%84-%EA%B7%B8%EB%A6%BC%EC%9D%BC%EA%B8%B0%EB%A1%9C/id6807305133",
+  "card_id": "abd521bd82e6"
+ },
+ "sections": [
+  {
+   "id": "reading",
+   "title": "오늘의 읽을거리",
+   "cards": [
+    {
+     "id": "b-a-99828ea6",
+     "section": "reading",
+     "title": "Claude 블로그 되짚어보기 #62 — Structured Outputs, AI를 결정론적 컴포넌트로",
+     "url": "https://velog.io/@panicv/claude-blog-revisit-62-structured-outputs",
+     "source": "velog",
+     "published": "2026-04",
+     "image": null,
+     "tags": [],
+     "kind": "basic",
+     "track": "AI",
+     "topic": "툴 호출(function calling), 구조화 출력",
+     "topic_no": 7,
+     "topic_total": 18,
+     "learn": "스키마로 출력을 강제하는 원리와 한계"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI 트렌드",
+   "cards": [
+    {
+     "id": "7eada17cec8c",
+     "section": "ai",
+     "title": "백엔드 개발자를 위한 시스템 설계 with 클로드 코드",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218775",
+     "source": "AI타임스",
+     "published": "2026-12-28T09:00:00+09:00",
+     "image": "https://cdn.aitimes.com/news/photo/202612/218775_223517_3458.jpg",
+     "tags": [],
+     "summary": [
+      "저자는 온라인 경매 서비스를 처음부터 끝까지 구축하면서 이벤트 스토밍, 유스케이스 분석, 도메인 주도 설계의 실제 적용 방법을 보여줍니다.",
+      "독자는 아키텍처 선택, 이벤트 기반 연동, 동시성 설계 등 실무 문제를 해결하며 AI 시대에 필요한 설계 역량을 기를 수 있습니다.",
+      "AI는 몇 분 만에 수천 줄의 코드를 내놓지만, 어디서 경계를 나누고 어떤 규칙을 지킬지까지 정해 주지는 않는다."
+     ]
+    },
+    {
+     "id": "5746663d30e6",
+     "section": "ai",
+     "title": "코딩 에이전트의 파일 작업엔 Bash 하나면 충분하다",
+     "url": "https://news.hada.io/topic?id=39819&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "source": "긱뉴스",
+     "published": "2026-12-28T06:53:30+09:00",
+     "image": null,
+     "tags": [],
+     "summary": [
+      "ytimesy의 파일 편집 실험에서 GPT와 Claude는 Bash만으로 120회 모두 통과 했고, read , write , edit 를 추가로 제공해도 결과는 같았음 Bash만 쓴 쪽이 10개 과제 모두에서 입력 토큰을 덜 썼고, 절감 폭은 20~38% 네 가지 도구를 모두 제공한 120회 중 read 를 호출한 경우는 한 번도 없었음 8주간의 실제 Claude Code 작업 기록에서도 Opus 5.6은 코드를 수정할 때 edit 를 한 번도 쓰지 않음 ytimesy는 파일 작업 전용 도구 세 개를 삭제 하고 코드 모드와 계획 수립 등 다른 도구는 유지함 셸 편집이 까다로운 과제 10개로 비교 이전 모델 …"
+     ]
+    },
+    {
+     "id": "76608303c551",
+     "section": "ai",
+     "title": "대변 속 세균을 분석해 대장암 환자의 90%를 찾아낸 머신러닝 모델",
+     "url": "https://news.hada.io/topic?id=39817&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "source": "긱뉴스",
+     "published": "2026-12-28T06:47:30+09:00",
+     "image": null,
+     "tags": [],
+     "summary": [
+      "제네바대 연구팀 이 개발한 머신러닝 모델은 대변 속 세균 정보만으로 대장암 환자의 90%를 식별 함 같은 종에 속한 세균도 암 발생에 미치는 영향이 다를 수 있어, 종과 균주의 중간 단계인 아종(subspecies) 단위로 분석함 연구팀이 비교 기준으로 제시한 대장내시경의 암 검출률은 94%이며, 보도자료에는 암이 없는 사람의 위양성률이 제시되지 않음 연구팀은 대변 검사를 1차 선별에 쓰고 양성이 나오면 대장내시경으로 암 여부를 확인 하는 방식을 구상 중 암의 진행 단계와 병변 유형에 따라 얼마나 잘 검출하는지 확인하기 위해 제네 …"
+     ]
+    },
+    {
+     "id": "054825545962",
+     "section": "ai",
+     "title": "\"AI 단 1기가바이트도 없다\"…HBO '해리 포터'가 증명한 '수작업'의 값어치",
+     "url": "https://www.aipostkorea.com/news/articleView.html?idxno=13625",
+     "source": "AI포스트",
+     "published": "2026-12-27T21:20:15+09:00",
+     "image": "https://cdn.aipostkorea.com/news/photo/202612/13625_24745_1918.png",
+     "tags": [],
+     "summary": [
+      "생성형 인공지능(AI)이 할리우드 제작 현장에 녹아들수록, 역설적으로 '사람이 만든 흔적'은 가장 비싼 희소 자원이 되고 있다.",
+      "HBO가 야심 차게 꺼내 든 새 시리즈 '해리 포터'를 두고 총괄 감독 마크 마일로드는 \"생성형 AI가 단 한 조각도 없다\"며 선을 그었다.",
+      "첫날 성적표는 나쁘지 않다."
+     ]
+    },
+    {
+     "id": "a235baa33011",
+     "section": "ai",
+     "title": "클로드, 하네스 스스로 고쳐 성능 향상...AI 7종 모두 자기개선 성공",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218905",
+     "source": "AI타임스",
+     "published": "2026-12-27T19:47:27+09:00",
+     "image": "https://cdn.aitimes.com/news/photo/202612/218905_223709_4010.jpg",
+     "tags": [],
+     "summary": [
+      "AI가 자신의 실행 환경인 '하네스(Harness)'를 스스로 수정하고, 개선된 환경에서 다시 자기개선을 진행해 성능을 높일 수 있다는 연구 결과가 나왔다.",
+      "실험에 참여한 주요 AI 모델 7종 모두 성능이 향상됐으며, 앤트로픽의 '클로드 오퍼스 5'가 가장 큰 개선 효과를 보였다."
+     ]
+    },
+    {
+     "id": "09cf3587eed3",
+     "section": "ai",
+     "title": "\"사비로 클로드 코드 결제해 개발\"…'모두의 AI' 개발자 주장 글 확산, 진위는 미확인",
+     "url": "https://www.aipostkorea.com/news/articleView.html?idxno=13624",
+     "source": "AI포스트",
+     "published": "2026-12-27T19:32:56+09:00",
+     "image": "https://cdn.aipostkorea.com/news/photo/202612/13624_24743_3153.png",
+     "tags": [],
+     "summary": [
+      "정부가 국민 누구나 이용할 수 있도록 내놓은 인공지능(AI) 서비스 '모두의 AI'를 둘러싼 잡음이 이어지는 가운데, 개발 과정의 고충을 토로하는 익명 게시물이 온라인 커뮤니티를 중심으로 빠르게 퍼지고 있다.",
+      "출시 12일 만에 예산과 성능, 완성도 등을 두고 설왕설래가 오가는 상황에서, 실제 사업 참여자를 자처한 인물의 주장이 더해지며 논쟁이 증폭되는 모양새다."
+     ]
+    },
+    {
+     "id": "6c45cc6681db",
+     "section": "ai",
+     "title": "국민 주문에 달라진 ‘모두의 AI’...전화·길찾기 불편 고쳤다",
+     "url": "https://zdnet.co.kr/view/?no=20261227184147",
+     "source": "ZDNet Korea",
+     "published": "2026-12-27T18:41:47+09:00",
+     "image": "https://image.zdnet.co.kr/2026/12/24/be12b819baec302b50b0d015ead39b82.jpg",
+     "tags": [],
+     "summary": [
+      "휴대전화에 저장된 지인의 전화번호를 되묻던 AI가 이제는 이름만 듣고 대신 전화를 건다.",
+      "대중교통 이용 경로를 제대로 안내하지 못하던 AI에는 지도 서비스를 연동했다.",
+      "정부의 ‘모두의 AI(모두아이)’가 국민들이 직접 써보고 제기한 불편을 하나씩 해소하고 있다."
+     ]
+    },
+    {
+     "id": "50e88583756d",
+     "section": "ai",
+     "title": "크래프톤, 올해 투자처 살펴보니…모빌리티부터 AI 데이터센터까지",
+     "url": "https://zdnet.co.kr/view/?no=20261227132550",
+     "source": "ZDNet Korea",
+     "published": "2026-12-27T14:31:48+09:00",
+     "image": "https://image.zdnet.co.kr/2026/08/31/2f524f009893e2ac1a0833c2eb9fa614.jpg",
+     "tags": [],
+     "summary": [
+      "크래프톤이 게임을 넘어 모빌리티와 엔터테인먼트, 인공지능(AI) 반도체 등으로 투자 영역을 넓히고 있다.",
+      "올해 3분기까지 신규 출자액 약 68%를 이들 분야 기업에 투입한 데 이어 4분기에는 5000억원이 넘는 AI 인프라 투자 계획을 확정하며 신사업 확대에 속도를 내고 있다."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "app_update",
+   "title": "앱 새 기능",
+   "cards": [
+    {
+     "id": "505fbe12bf44",
+     "section": "app_update",
+     "title": "구글홈 12월 업데이트: 제미나이, '말 많은 AI'에서 '한 번에 끝내는 AI'로",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9MeEhVdV9PSk9rTUtEaDNCUC1sX0dHSTdvc2I1NWJDT0h3UzNoTFFlbldfTGJZTzVSazZJS2E5bm1IZWdGUFZDWjlB?oc=5",
+     "source": "얼리어답터뉴스",
+     "published": "2026-12-27T18:14:01+00:00",
+     "image": null,
+     "tags": [],
+     "summary": []
+    },
+    {
+     "id": "53bd41b89519",
+     "section": "app_update",
+     "title": "구글, 제미나이가 암호 해독에 쓰이지 않도록 안전장치 추가",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5YTG9rdkRkdlhsajlQR29IRDJMNkdTcHVldjhVYW0zNFJnZEF2anM4aV8zX1lvLXpQc0VjQkNvaFVhSnkzV29vRDNWWVdMTTd5MV9uSDVoXzh4SGVsaldpU25ndlE3YnBuYVlZb3lFVGY?oc=5",
+     "source": "디지털포커스",
+     "published": "2026-12-27T22:27:12+00:00",
+     "image": null,
+     "tags": [],
+     "summary": []
+    },
+    {
+     "id": "203b9d36ee15",
+     "section": "app_update",
+     "title": "토스뱅크 K-패스 체크카드, 출시 300일 만에 100만 고객 돌파 外",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBbGlHbVlZNTA5cUt1RWxfNTFVOVpVTWtlZ080YkNyQ1dob2JQcmJmT051aEVsNWI3alZYY2txbnRqZHRXVUZPdDFfTDJsTnVyUDFMenNVZXREUlZSdHBmaGZ6cUY5b0ty0gFsQVVfeXFMTmhweTdaUUhvV1BCbVZTSHNUYldLTXMzZldMV0hzelZCOFl4ZFAtcmNxX0ZDei1DTUhfSzB3VVlGSEhRNHFlMFRUX3dGY2gyREZ1ZzdLSGF4S2RrVGRMd2UzVVlpQnd1VWw4YXdC?oc=5",
+     "source": "리얼캐스트",
+     "published": "2026-12-27T03:22:47+00:00",
+     "image": null,
+     "tags": [],
+     "summary": []
+    },
+    {
+     "id": "96ddf0569a61",
+     "section": "app_update",
+     "title": "CU, '포켓CU MCP' 오픈…챗GPT부터 카카오툴즈까지 연동",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE53T3VfSFF3eHNLM3poTG13dUtURE9QNTRqeGFHRXJZM2RJYWFKaHFGY3NOcGdSVFdSX00wbk9EM0VWUnplbTRXc1c1VUhrUQ?oc=5",
+     "source": "전자신문",
+     "published": "2026-12-27T00:23:26+00:00",
+     "image": null,
+     "tags": [],
+     "summary": []
+    },
+    {
+     "id": "c986ab08c8ff",
+     "section": "app_update",
+     "title": "오픈AI, 금융 전문가용 챗GPT에 ‘GPT-6.3 아스트라’ 적용…문서 검색과 오피스 연동 강화",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93bE1QWTQ1Z3k5dGp4ZDh6OVNkVG8xSlhuX3lwaE1MS25TZ1ZkbWI2ZE10RV9CdU4yLWd6Y3hBcDlXUm1OdUFjcEVqRFN4NHNEMzhjLUFxcWY4Z2NlU2NfaTNXdDFrdHBtV2VLVdIBcEFVX3lxTE1IWnJsZUlndkhBMFVCRmVrdlBnQUpZT1dQZmVIWUFUaVJVM1hocVNicDQ0RDF5WmNDT3BwRkpLd0EtcHNEcHZxRHBjdzZVY2trRlpWMXhsRWhNdWtjdnRkR05naUZqWUQzNE9BUUxWQ1A?oc=5",
+     "source": "한국미디어창업뉴스",
+     "published": "2026-12-26T07:36:34+00:00",
+     "image": null,
+     "tags": [],
+     "summary": []
+    }
+   ]
+  },
+  {
+   "id": "new_apps",
+   "title": "요즘 뜨는 신규 앱",
+   "cards": [
+    {
+     "id": "abd521bd82e6",
+     "section": "new_apps",
+     "title": "DOOD - 매일을 그림일기로",
+     "url": "https://apps.apple.com/kr/app/dood-%EB%A7%A4%EC%9D%BC%EC%9D%84-%EA%B7%B8%EB%A6%BC%EC%9D%BC%EA%B8%B0%EB%A1%9C/id6807305133",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/45/91/13/459113a7-50c3-a6cc-aae0-77e259a46306/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 1,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/6d/ce/d16dceb5-3a46-6eda-ba9c-c47dd9ad9834/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+     "one_liner": "평범한 일상 사진이 귀여운 낙서로 변하는 순간.",
+     "trend": "새로 나온 앱",
+     "genre": "라이프스타일"
+    },
+    {
+     "id": "f720ab8b4255",
+     "section": "new_apps",
+     "title": "버거킹 - 햄버거 킹오더·딜리버리",
+     "url": "https://apps.apple.com/kr/app/%EB%B2%84%EA%B1%B0%ED%82%B9-%ED%96%84%EB%B2%84%EA%B1%B0-%ED%82%B9%EC%98%A4%EB%8D%94-%EB%94%9C%EB%A6%AC%EB%B2%84%EB%A6%AC/id1017567032",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/25/82/31/25823110-3faa-c86a-8363-9d0d845c13fa/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 2,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ac/7d/29/ac7d297d-c595-427f-7766-cb784216e412/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+     "one_liner": "새로워진 버거킹 앱, 킹오더·딜리버리로 더 간편하게!",
+     "trend": "순위 새로 진입",
+     "genre": "음식 및 음료"
+    },
+    {
+     "id": "b0181766fc37",
+     "section": "new_apps",
+     "title": "GoodShort - 숏드라마 허브",
+     "url": "https://apps.apple.com/kr/app/goodshort-%EC%88%8F%EB%93%9C%EB%9D%BC%EB%A7%88-%ED%97%88%EB%B8%8C/id6448176203",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/22/d4/c2/22d4c22e-4193-e33b-f1e1-2109dbb16426/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 3,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0d/93/2c/0d932c64-bef3-e5b4-72e5-d46445bf6a9f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+     "one_liner": "GoodShort: 이 시대 필수앱!",
+     "trend": "순위 새로 진입",
+     "genre": "엔터테인먼트"
+    },
+    {
+     "id": "a4a2f23d2040",
+     "section": "new_apps",
+     "title": "오르조: 기출문제, 수능·내신·공무원·자격증CBT·토익",
+     "url": "https://apps.apple.com/kr/app/%EC%98%A4%EB%A5%B4%EC%A1%B0-%EA%B8%B0%EC%B6%9C%EB%AC%B8%EC%A0%9C-%EC%88%98%EB%8A%A5-%EB%82%B4%EC%8B%A0-%EA%B3%B5%EB%AC%B4%EC%9B%90-%EC%9E%90%EA%B2%A9%EC%A6%9Dcbt-%ED%86%A0%EC%9D%B5/id1529046013",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/41/09/17/4109175e-5970-d6b2-0913-55694d72e4bd/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 4,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/15/fe/59/15fe59f0-3bc0-385d-a67b-a9057e437c87/ORZO-PRD-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+     "one_liner": "교육/학습 앱 1위, 160만 수험생들의 선택",
+     "trend": "순위 새로 진입",
+     "genre": "교육"
+    },
+    {
+     "id": "8be876193302",
+     "section": "new_apps",
+     "title": "컬리 - 마켓컬리, 뷰티컬리",
+     "url": "https://apps.apple.com/kr/app/%EC%BB%AC%EB%A6%AC-%EB%A7%88%EC%BC%93%EC%BB%AC%EB%A6%AC-%EB%B7%B0%ED%8B%B0%EC%BB%AC%EB%A6%AC/id1080244833",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/51/6e/ba/516eba04-1605-323c-eb6d-fe6a7b84c64a/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 5,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9b/4c/6f/9b4c6fda-1ba4-abbd-dfb0-9651369dc624/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
+     "one_liner": "Better Life for All. 현명한 소비자를 위한 (주)컬리가 제공하는 모바일 커머스입니다.",
+     "trend": "순위 새로 진입",
+     "genre": "쇼핑"
+    },
+    {
+     "id": "84aa931526d2",
+     "section": "new_apps",
+     "title": "KREAM(크림)",
+     "url": "https://apps.apple.com/kr/app/kream-%ED%81%AC%EB%A6%BC/id1490580239",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9d/7c/4e/9d7c4eaf-d9fe-e059-bb98-d82ff5d8e87c/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 6,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/49/9a/f9/499af99a-f43b-393a-d37f-f82c7639c796/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+     "one_liner": "트렌드를 거래하다, 크림",
+     "trend": "순위 새로 진입",
+     "genre": "쇼핑"
+    },
+    {
+     "id": "1b5bdd6866db",
+     "section": "new_apps",
+     "title": "알바몬 - 대한민국 1위 아르바이트 플랫폼",
+     "url": "https://apps.apple.com/kr/app/%EC%95%8C%EB%B0%94%EB%AA%AC-%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD-1%EC%9C%84-%EC%95%84%EB%A5%B4%EB%B0%94%EC%9D%B4%ED%8A%B8-%ED%94%8C%EB%9E%AB%ED%8F%BC/id382535825",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1b/f5/5b/1bf55b72-f8e7-020d-1f86-e49a2556865c/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 7,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/89/37/7e/89377ebc-8e3f-4cb0-d629-61e5b15ddf4d/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+     "one_liner": "꿀알바는 원래 알바몬인 이유!",
+     "trend": "순위 새로 진입",
+     "genre": "비즈니스"
+    }
+   ]
+  },
+  {
+   "id": "adoption",
+   "title": "국내 AI 도입 사례",
+   "cards": [
+    {
+     "id": "00839377d454",
+     "section": "adoption",
+     "title": "우리은행, 전사 'AI 에이전트' 도입…기업여신 40% 빨라진다",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1MNXhicjZFMExzMEN2bTFES1QyUjVpcGxEbnE0WF9XLUUtcGlSeXpzMk5zbWVUdUQteTVtWTZXNmozQk1rQmFTd3F5QXY5QQ?oc=5",
+     "source": "전자신문",
+     "published": "2026-12-21T06:35:22+00:00",
+     "image": null,
+     "tags": [],
+     "summary": [],
+     "company": "우리은행"
+    },
+    {
+     "id": "9c1d08299aec",
+     "section": "adoption",
+     "title": "한컴유디엠, 광고 제작 전 과정에 AI 도입…콘텐츠 자동화 컨설팅 사업 확대",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0ME5PLVhhX1JoaEttcFdSTEJ4RE5ZZXNtQllXYmYyN0JxRGI1ekdzeHVoeGVXRndtVWFUMUdmY2xKYWU1eDdrVzh4b3FqODdnUjBkelhfbkhRYlhEWjFCVm1NcDVUVWM?oc=5",
+     "source": "인공지능신문",
+     "published": "2026-12-27T02:55:04+00:00",
+     "image": null,
+     "tags": [],
+     "summary": [],
+     "company": "한컴유디엠"
+    }
+   ]
+  },
+  {
+   "id": "pm",
+   "title": "PM 실무",
+   "cards": [
+    {
+     "id": "f2d79b2c59f7",
+     "section": "pm",
+     "title": "네이버의 AI 에이전트, ‘버드’의 UX 설계 뜯어보기",
+     "url": "https://surfit.io/link/kNJzP?from=rss",
+     "source": "서핏",
+     "published": "2026-12-25T23:00:35+09:00",
+     "image": "https://content.surfit.io/thumbs/image/KpWLw/kNJzP/14502533856b2ccf90852de.png/cover-center-2x.jpg?w=656&h=400&fill=edge&cv=3",
+     "tags": [],
+     "summary": [
+      "결제와 예약 앞에서 사람이 승인하는 UX — Digital Insight"
+     ],
+     "author": "서핏",
+     "org": "서핏",
+     "points": [
+      "결제와 예약 앞에서 사람이 승인하는 UX — Digital Insight"
+     ]
+    },
+    {
+     "id": "b6f5ff05dd0a",
+     "section": "pm",
+     "title": "FDE 해커톤 대상 수상자가 구현보다 먼저 한 일",
+     "url": "https://yozm.wishket.com/magazine/detail/4125",
+     "source": "요즘IT",
+     "published": null,
+     "image": "https://yozm.wishket.com/media/news/4125/img-02.jpg",
+     "tags": [],
+     "summary": [
+      "해커톤이라고 하면 보통 정해진 시간 안에 누가 더 완성도 높은 결과물을 만드는지 겨루는 자리를 떠올립니다.",
+      "이번 포워드톤 대상 수상자 정정훈 님의 답은 조금 달랐습니다.",
+      "그는 만드는 시간은 오히려 줄이고, 그 시간을 기업과 다른 참가자들의 이야기를 듣는 데 썼다고 말합니다."
+     ],
+     "author": "요즘IT",
+     "org": "요즘IT",
+     "points": [
+      "포워드톤 대상 수상자",
+      "AX 컨설턴트라는 새로운 길",
+      "‘위시켓 AIDP’에서 FDE를 찾습니다"
+     ]
+    },
+    {
+     "id": "a4a94af1b0ab",
+     "section": "pm",
+     "title": "이케아는 AI 시대 오프라인 UX를 어떻게 실험할까?",
+     "url": "https://yozm.wishket.com/magazine/detail/4127",
+     "source": "요즘IT",
+     "published": null,
+     "image": "https://yozm.wishket.com/media/news/4127/img-01.png",
+     "tags": [],
+     "summary": [
+      "2026년 12월 16일, 이케아 코리아가 연 엑스플로어 스튜디오(Xplore Studio) 오픈 행사에 다녀왔다.",
+      "엑스플로어 스튜디오는 완성된 제품이나 서비스를 선보이는 쇼룸이 아니라 매장과 온라인몰 등 실제 구매가 일어나는 현장에서 아이디어를 직접 실험하고 검증하는 곳이다."
+     ],
+     "author": "요즘IT",
+     "org": "요즘IT",
+     "points": [
+      "Inspiration ↔ Explore: 문제 탐색 단계",
+      "Ideation ↔ Develop: 솔루션 개발 단계",
+      "Implementation ↔ Deploy: 솔루션 실행 및 정착 단계"
+     ]
+    }
+   ]
+  }
+ ]
+}
