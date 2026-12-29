@@ -1,0 +1,458 @@
+{
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29T03:29:02Z",
+ "try_today": {
+  "name": "LICI 리치: 프레임 듀얼 카메라",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/89/f9/cd/89f9cdd7-c155-c49a-b025-8201ccec3e6c/AppIcon-0-0-1x_U007ephone-0-1-P3-85-220.png/512x512bb.jpg",
+  "reason": "앱스토어에 새로 나온 사진 및 비디오 앱이에요. 어디선가 본 힙한 프레임들, LICI에 다 모아놨습니다.",
+  "link": "https://apps.apple.com/kr/app/lici-%EB%A6%AC%EC%B9%98-%ED%94%84%EB%A0%88%EC%9E%84-%EB%93%80%EC%96%BC-%EC%B9%B4%EB%A9%94%EB%9D%BC/id6837200709",
+  "card_id": "fe7f2f257ff2"
+ },
+ "sections": [
+  {
+   "id": "reading",
+   "title": "오늘의 읽을거리",
+   "cards": [
+    {
+     "id": "b-d-1e9e414a",
+     "section": "reading",
+     "title": "개발PM이 알려주는 테크상식! Git과 Github란?",
+     "url": "https://brunch.co.kr/@joohyung-im/9",
+     "source": "브런치",
+     "published": "2024-01",
+     "image": null,
+     "tags": [],
+     "kind": "basic",
+     "track": "개발",
+     "topic": "Git·브랜치·PR·코드 리뷰",
+     "topic_no": 7,
+     "topic_total": 12,
+     "learn": "Git과 GitHub의 차이, 협업에 쓰이는 이유"
+    },
+    {
+     "id": "01d8bb948fbf",
+     "section": "reading",
+     "title": "개인정보위, AI 비서 개인정보 책임·수집 범위 가이드라인 제시",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218935",
+     "source": "AI타임스",
+     "published": "2026-12-29T11:10:37+09:00",
+     "image": null,
+     "tags": [],
+     "kind": "fresh",
+     "track": "AI",
+     "topic": "AI 에이전트: 루프, 플래닝, 멀티 에이전트"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI 트렌드",
+   "cards": [
+    {
+     "id": "61771caff210",
+     "section": "ai",
+     "title": "'클로드'로 미출시 게임 20분 만에 모방...인디 개발자 반발",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218932",
+     "source": "AI타임스",
+     "published": "2026-12-28T17:56:11+09:00",
+     "image": "https://cdn.aitimes.com/news/photo/202612/218932_223742_459.png",
+     "tags": [],
+     "summary": [
+      "유명 인터넷 방송인이 앤트로픽의 AI 모델 클로드를 이용해 한 인디 개발자가 1년 넘게 제작한 미출시 게임의 핵심 플레이 방식을 20분 만에 재현해 논란이 일고 있다.",
+      "AI를 이용한 게임 제작이 쉬워지면서 출시 전 홍보를 위해 공개하는 체험판마저 모방에 악용될 수 있다는 지적이 나온다."
+     ]
+    },
+    {
+     "id": "954226208425",
+     "section": "ai",
+     "title": "\"2027년 AI판 체르노빌 온다\"…'AI 대부' 제프리 힌턴 \"우리를 왜 살려두겠나\"",
+     "url": "https://www.aipostkorea.com/news/articleView.html?idxno=13629",
+     "source": "AI포스트",
+     "published": "2026-12-28T14:45:45+09:00",
+     "image": "https://cdn.aipostkorea.com/news/photo/202612/13629_24754_4427.png",
+     "tags": [],
+     "summary": [
+      "인공지능(AI)의 기틀을 닦아 'AI 대부'로 불리는 노벨 물리학상 수상자 제프리 힌턴 캐나다 토론토대 명예교수가 또다시 가장 서늘한 경고장을 날렸다.",
+      "단순한 기술 오작동이나 일자리 감소 수준이 아니다.",
+      "그는 2027년이 인류가 AI의 '체르노빌 원전 사고'를 목격하는 해가 될 수 있다며, 지금 같은 개발 속도를 멈추지 않으면 인간보다 똑똑해진 AI가 인류를 곁에 남겨둘 이유가 없다고 직격했다."
+     ]
+    },
+    {
+     "id": "cf8d07b1ae10",
+     "section": "ai",
+     "title": "엔비디아, 코딩 AI로 'GPT-에이다' 영상 재현...3D 제작 도구 공개",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218894",
+     "source": "AI타임스",
+     "published": "2026-12-27T17:34:17+09:00",
+     "image": "https://cdn.aitimes.com/news/photo/202612/218894_223689_2931.jpg",
+     "tags": [],
+     "summary": [
+      "엔비디아가 AI 에이전트를 515회 가동해 오픈AI의 'GPT-에이다(GPT-Ada)'가 선보인 3D 영상을 재현하고, 관련 제작 도구를 오픈소스로 공개했다.",
+      "영상 자체를 생성하는 것이 아니라 3D 모델링과 물리 시뮬레이션, 카메라 연출 등 전문 영상 제작 공정을 범용 AI에 맡기는 방식이다.",
+      "엔비디아의 위캉 첸 연구원은 24일(현지시간) X를 통해 코드 기반 영상 제작 프레임워크 '나노 코드2비디오(nano-code2video)'를 공개했다."
+     ]
+    },
+    {
+     "id": "ffc4394cb28a",
+     "section": "ai",
+     "title": "오픈AI, 미공개 모델 7종 성능 공개...수면 위로 드러나는 '내부 AI' 경쟁",
+     "url": "https://surfit.io/link/M19qV?from=rss",
+     "source": "서핏",
+     "published": "2026-12-25T22:53:45+09:00",
+     "image": "https://content.surfit.io/thumbs/image/KYAAM/M19qV/8569045766b2dd3107a9d9.jpg/cover-center-2x.jpg?w=656&h=400&mode=cover&cv=3",
+     "tags": [],
+     "summary": [
+      "오픈AI가 그동안 외부에 공개하지 않았던 내부 AI 모델 7종의 성능 평가 결과를 공개했다.",
+      "앤트로픽에 이어 오픈AI도 내부 모델의 존재와 성능을 잇달아 공개하면서, 일반에 출시된 모델만으로는 주요 AI 개발사의 실제 기술 수준을 파악하기 어렵다는 사실이 드러나고 있다.",
+      "오픈AI는 23일(현지시간) AI 연구 가속화 보고서를 업데이트하고, 내부 모델의 성능과 연구 생산성에 관한 추가 데이터를 공개했다."
+     ]
+    },
+    {
+     "id": "0daeff280957",
+     "section": "ai",
+     "title": "AI가 일자리가 아니라 성장의 계단을 지운다",
+     "url": "https://zdnet.co.kr/view/?no=20261228101721",
+     "source": "ZDNet Korea",
+     "published": "2026-12-29T10:59:11+09:00",
+     "image": "https://image.zdnet.co.kr/2026/12/28/53436c5bd19d0b8199bdab529f28f787.png",
+     "tags": [],
+     "summary": [
+      "안녕하세요, AMEET 기자입니다.",
+      "에스엘즈라는 회사가 낡은 공장의 설계 그림인 도면을 AI로 되살리는 실증을 마쳤는데, 작업 시간이 무려 92%나 줄었다고 해요.",
+      "반가운 소식이지만 걱정도 따라와요."
+     ]
+    },
+    {
+     "id": "71c0457e6c48",
+     "section": "ai",
+     "title": "Show GN: LogoPure - AI로 생성한 로고 PNG를 SVG 및 인쇄·웹용 파일 묶음으로 변환하는 도구",
+     "url": "https://news.hada.io/topic?id=39910&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "source": "긱뉴스",
+     "published": "2026-12-29T10:56:13+09:00",
+     "image": null,
+     "tags": [],
+     "summary": [
+      "LogoPure는 AI로 만든 로고 PNG를 브라우저에서 깔끔한 SVG와 실사용 파일 묶음(투명 PNG, PDF, 파비콘, 다크/라이트 버전 등 최대 20개)으로 변환해 주는 도구입니다.",
+      "회원가입이나 이메일 입력 없이 바로 로고 이미지를 올려 변환 결과를 미리보고, 원본과 확대 비교해 볼 수 있습니다.",
+      "제주에서 혼자 앱과 웹 툴을 만들고 있는 제작자입니다."
+     ]
+    },
+    {
+     "id": "f0c39669dde1",
+     "section": "ai",
+     "title": "젠스파크, MS 손잡고 기업용 AI 에이전트 사업 확대",
+     "url": "https://zdnet.co.kr/view/?no=20261229104258",
+     "source": "ZDNet Korea",
+     "published": "2026-12-29T10:43:08+09:00",
+     "image": "https://image.zdnet.co.kr/2026/12/29/f2d1491988af64c0b8d326ee17f8a158.jpg",
+     "tags": [],
+     "summary": [
+      "젠스파크가 마이크로소프트(MS)와 협력해 기업용 인공지능(AI) 에이전트 사업 확대에 나선다.",
+      "젠스파크는 MS와의 협업을 기반으로 기업 업무 환경에 AI 에이전트를 연계하고 조직 내부 지식 활용을 지원하고 있다고 29일 밝혔다.",
+      "젠스파크는 MS AI 에이전트 관리 플랫폼 'MS 에이전트 365' 출시 파트너로 참여했다."
+     ]
+    },
+    {
+     "id": "ca283f3f3249",
+     "section": "ai",
+     "title": "FastAPI에 FastMCP 기반 MCP 서버 기능 추가",
+     "url": "https://news.hada.io/topic?id=39898&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "source": "긱뉴스",
+     "published": "2026-12-29T08:43:17+09:00",
+     "image": null,
+     "tags": [],
+     "summary": [
+      "FastAPI를 mcp 옵션과 함께 설치하면 app.mcp() 로 FastMCP 기반 MCP 서버 를 만들 수 있음 파이썬 함수에 @mcp.tool 을 붙이면 AI 애플리케이션이 도구를 발견하고 호출할 수 있음 의존성이 없는 함수에 데코레이터 두 개를 붙여 HTTP 엔드포인트와 MCP 도구로 동시에 등록 할 수 있음 FastAPI의 인증 의존성은 MCP 도구에 적용되지 않으므로 MCP 서버를 보호하려면 FastMCP 인증 제공자를 별도로 설정해야 함 두 프레임워크의 Depends() 를 하나의 Annotated 타입에 함께 선언하면 동일한 의존성 함수를 재사용할 수 있음 MCP 서버 생성과 도 …"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "app_update",
+   "title": "앱 새 기능",
+   "cards": [
+    {
+     "id": "ecccac9d435d",
+     "section": "app_update",
+     "title": "HK이노엔 2028년 비만약 출시 예고…사이윈드와 나눌 상업화 이익",
+     "url": "https://www.bloter.net/news/articleView.html?idxno=682565",
+     "source": "블로터",
+     "published": "2026-12-28T17:20:26+09:00",
+     "image": "https://cdn.bloter.net/news/thumbnail/202612/682565_298675_2511_v150.jpg",
+     "tags": [],
+     "summary": [
+      "HK이노엔이 개발 중인 비만 치료제 ‘에크노글루타이드’가 식품의약품안전처의 신속심사(GIFT) 품목으로 지정되면서 상업화에 속도를 내고 있다.",
+      "회사의 출시 목표 시점은 2028년이다.",
+      "회사가 상업화에 성공하면 국내 제약사가 개발한 두 번째 글루카곤 유사 펩타이드1(GLP-1) 비만치료제가 탄생하게 된다."
+     ],
+     "changed": "이런 가운데 지난 10월 출시된 에페의 시장 점유율은 아직 한 자릿수에 그친다."
+    },
+    {
+     "id": "a50660bc509c",
+     "section": "app_update",
+     "title": "AI 앱은 망했고 레딧 글이 월 4,400만 원 벌었다",
+     "url": "https://www.mobiinside.co.kr/2026/12/28/ai-product-validation-customer-first-growth/",
+     "source": "모비인사이드",
+     "published": "2026-12-28T02:00:00+00:00",
+     "image": "https://mobiinsidecontent.s3.ap-northeast-2.amazonaws.com/kr/wp-content/uploads/2026/12/18134418/autodraft-20261228-r2895-thumb-1.png",
+     "tags": [],
+     "summary": [
+      "만든 걸 알리려고 커뮤니티에 글을 올린다.",
+      "한 시간 뒤 다시 들어가 보면 글이 없다.",
+      "두어 번 더 올리면 관리자가 계정을 정지한다."
+     ]
+    },
+    {
+     "id": "d5d80e591158",
+     "section": "app_update",
+     "title": "\"새해 첫 카톡 안 터지면 어쩌지?\"…이통3사, 'AI'로 불통 막는다",
+     "url": "https://www.bloter.net/news/articleView.html?idxno=682607",
+     "source": "블로터",
+     "published": "2026-12-29T09:47:40+09:00",
+     "image": "https://cdn.bloter.net/news/thumbnail/202612/682607_298714_4530_v150.jpg",
+     "tags": [],
+     "summary": [
+      "SK텔레콤, KT, LG유플러스 등 이동통신 3사가 연말연시 타종식과 해맞이 인파로 인한 통신 트래픽 급증에 대비해 일제히 특별 소통 대책에 돌입한다.",
+      "올해는 3사 모두 자체 개발한 인공지능(AI) 기반 네트워크 운영 플랫폼을 전면에 내세워 실시간 트래픽 예측부터 이상 감지, 복구까지 자동화된 대응 체계를 가동하는 것이 특징이다."
+     ]
+    },
+    {
+     "id": "d32bb78ce50d",
+     "section": "app_update",
+     "title": "구글, 차량용 인포테인먼트에 생성형 AI ‘제미나이’ 본격 도입",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAyUVY4bW01c2JjQ203RC1NdHJHVTNkSXIwWTVHdUFvWDliLUp6Yjg4RFBaQ25KNnRIVDdVQkdfV0NyaU9uNTdWOUZvVkpUZHlFSS1iX25KeDBCVy1ZNWc?oc=5",
+     "source": "다나와 자동차",
+     "published": "2026-12-27T13:41:30+00:00",
+     "image": null,
+     "tags": [],
+     "summary": []
+    },
+    {
+     "id": "f2e06947eecc",
+     "section": "app_update",
+     "title": "카카오·토스보다 한발 앞선 케이뱅크…기업뱅킹 개편하고 법인대출 준비",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1PX21hUmJjVDFGVE5BS0I0dnRTOTJmbFoxNzZwNEg1aWVycTR3Zlh5YVpxWWhDcnI4R0dxSWlUOC16QjVJNEpacHVOZTF4ZklseU1hVkxXTDFFbllFd2pEQmUxVEk?oc=5",
+     "source": "www.ppss.kr",
+     "published": "2026-12-29T00:56:47+00:00",
+     "image": null,
+     "tags": [],
+     "summary": []
+    }
+   ]
+  },
+  {
+   "id": "new_apps",
+   "title": "요즘 뜨는 신규 앱",
+   "cards": [
+    {
+     "id": "fe7f2f257ff2",
+     "section": "new_apps",
+     "title": "LICI 리치: 프레임 듀얼 카메라",
+     "url": "https://apps.apple.com/kr/app/lici-%EB%A6%AC%EC%B9%98-%ED%94%84%EB%A0%88%EC%9E%84-%EB%93%80%EC%96%BC-%EC%B9%B4%EB%A9%94%EB%9D%BC/id6837200709",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6c/6f/0d/6c6f0dbb-db30-4fb7-e9fe-18b43dae63f3/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 1,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/89/f9/cd/89f9cdd7-c155-c49a-b025-8201ccec3e6c/AppIcon-0-0-1x_U007ephone-0-1-P3-85-220.png/512x512bb.jpg",
+     "one_liner": "어디선가 본 힙한 프레임들, LICI에 다 모아놨습니다.",
+     "trend": "새로 나온 앱",
+     "genre": "사진 및 비디오"
+    },
+    {
+     "id": "c22f0c47df71",
+     "section": "new_apps",
+     "title": "기상로그: 일찍 일어나기 알람·미라클모닝 캐릭터 키우기",
+     "url": "https://apps.apple.com/kr/app/%EA%B8%B0%EC%83%81%EB%A1%9C%EA%B7%B8-%EC%9D%BC%EC%B0%8D-%EC%9D%BC%EC%96%B4%EB%82%98%EA%B8%B0-%EC%95%8C%EB%9E%8C-%EB%AF%B8%EB%9D%BC%ED%81%B4%EB%AA%A8%EB%8B%9D-%EC%BA%90%EB%A6%AD%ED%84%B0-%ED%82%A4%EC%9A%B0%EA%B8%B0/id6815858524",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f8/3e/db/f83edb7b-94a4-6b04-03bb-a3e11ce50ff7/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 2,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ba/a6/a1/baa6a126-d1ac-47e0-910b-2dd050ba0c08/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+     "one_liner": "아침마다 방에서 꾸벅꾸벅 조는 햇살이를 톡 깨워주세요.",
+     "trend": "새로 나온 앱",
+     "genre": "라이프스타일"
+    },
+    {
+     "id": "ed2c078f4d78",
+     "section": "new_apps",
+     "title": "G-ONE(지원이)",
+     "url": "https://apps.apple.com/kr/app/g-one-%EC%A7%80%EC%9B%90%EC%9D%B4/id6757781714",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a9/b9/7a/a9b97a3b-f8da-55bc-0a93-ebdffd055ce3/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 3,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ed/4e/9e/ed4e9e02-2036-0e82-ea1f-0d06b32087d8/AppIcon-0-1x_U007epad-0-1-85-220-0.png/512x512bb.jpg",
+     "one_liner": "경기도교육청의 AI기반 디지털 서비스를 지원하는 교육공동체 포털 앱 입니다.",
+     "trend": "새로 나온 앱",
+     "genre": "교육"
+    },
+    {
+     "id": "1d3b5287456f",
+     "section": "new_apps",
+     "title": "Pass-Ni Smart Login",
+     "url": "https://apps.apple.com/kr/app/pass-ni-smart-login/id1535753817",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/62/3e/8c/623e8c00-46eb-e7a9-e1b9-8697b4d7f301/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 4,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7c/24/0d/7c240d80-ac48-3a82-5cd3-f2f635016ab2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+     "one_liner": "Smart Login 이란?",
+     "trend": "순위 새로 진입",
+     "genre": "유틸리티"
+    },
+    {
+     "id": "6207138b75c3",
+     "section": "new_apps",
+     "title": "스마트 위택스",
+     "url": "https://apps.apple.com/kr/app/%EC%8A%A4%EB%A7%88%ED%8A%B8-%EC%9C%84%ED%83%9D%EC%8A%A4/id888585740",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a0/57/14/a05714ac-9582-aa22-4d5a-4505cd9f4707/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 5,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/41/81/7d/41817d38-a266-6239-a8fa-743973bb190e/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
+     "one_liner": "스마트 위택스는 모바일 기기에서 지방세입 서비스를 제공하고 있습니다.",
+     "trend": "순위 새로 진입",
+     "genre": "비즈니스"
+    },
+    {
+     "id": "c363e24730be",
+     "section": "new_apps",
+     "title": "맥도날드",
+     "url": "https://apps.apple.com/kr/app/%EB%A7%A5%EB%8F%84%EB%82%A0%EB%93%9C/id1217507712",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/18/0b/c1/180bc120-9cd0-e2c7-8229-f031d306e76a/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 6,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fc/92/0b/fc920b44-c045-5927-5391-13d06fdfcf05/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+     "one_liner": "1. What’s New : 놓칠 수 없는 맥도날드의 새로운 소식을 만나보세요.",
+     "trend": "순위 새로 진입",
+     "genre": "음식 및 음료"
+    },
+    {
+     "id": "095b37c87649",
+     "section": "new_apps",
+     "title": "플랜핏 - 운동 루틴 추천과 헬스 홈트 다이어트 기록",
+     "url": "https://apps.apple.com/kr/app/%ED%94%8C%EB%9E%9C%ED%95%8F-%EC%9A%B4%EB%8F%99-%EB%A3%A8%ED%8B%B4-%EC%B6%94%EC%B2%9C%EA%B3%BC-%ED%97%AC%EC%8A%A4-%ED%99%88%ED%8A%B8-%EB%8B%A4%EC%9D%B4%EC%96%B4%ED%8A%B8-%EA%B8%B0%EB%A1%9D/id1511876936",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/52/1a/aa/521aaa98-319d-5664-1448-c79ff4ca112e/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 7,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6e/1b/73/6e1b73cc-62b4-f67c-0569-64fdd8dc92ca/planfit_app_logo_2025_09-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg",
+     "one_liner": "‘무슨 운동 해야하지?’",
+     "trend": "순위 새로 진입",
+     "genre": "건강 및 피트니스"
+    }
+   ]
+  },
+  {
+   "id": "adoption",
+   "title": "국내 AI 도입 사례",
+   "cards": [
+    {
+     "id": "9e182eb1225f",
+     "section": "adoption",
+     "title": "에쓰오일, 구매 업무에 AI 도입… 샤힌 프로젝트 물량 급증 대비",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBqbU41QmMzbTFXWW1qeEhZRHZfc1V0SkVBTXZZWDBPb3N4SHltdktTWGxIV1NNVzF5VnFGOEl0NjBIWFlNREdsa1hNNVpodlJhQVMxNlczaUtkWmRVSE9XVE9SYW00S3BPNGN6Ui1aQUY?oc=5",
+     "source": "에너지코리아뉴스",
+     "published": "2026-12-28T00:45:39+00:00",
+     "image": null,
+     "tags": [],
+     "summary": [],
+     "company": "에쓰오일"
+    },
+    {
+     "id": "9e8a6fb0f9a6",
+     "section": "adoption",
+     "title": "한컴유디엠, 광고 제작 전반에 AI 도입…자동화 컨설팅 사업 확대",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9wMGVFRU15dkFIUDJBcjZGMmcydXNyb1dDdnVzQmZ1dHVkNWp2cXA3THRiV0I5ZnhxdHJTYWlycVVkWjVVenhnWXM5dGFDZw?oc=5",
+     "source": "www.dt.co.kr",
+     "published": "2026-12-27T01:41:30+00:00",
+     "image": null,
+     "tags": [],
+     "summary": [],
+     "company": "한컴유디엠"
+    }
+   ]
+  },
+  {
+   "id": "pm",
+   "title": "PM 실무",
+   "cards": [
+    {
+     "id": "d878ae14c955",
+     "section": "pm",
+     "title": "AI 업무비서 4편: 코드를 짜지 않는 개발팀, Claude Code로 개발 프로세스 자동화하기",
+     "url": "https://surfit.io/link/J79dN?from=rss",
+     "source": "서핏",
+     "published": "2026-12-28T23:54:39+09:00",
+     "image": "https://content.surfit.io/thumbs/image/KgkMK/J79dN/11553116426b31db446cb3a.jpg/cover-center-2x.jpg?w=656&h=400&mode=cover&cv=3",
+     "tags": [],
+     "summary": [
+      "이 글은 AI 비서 시스템의 구축과 개선을 다룬 시리즈의 네 번째 편입니다.",
+      "이번 글의 주제는 개발을 AI로 자동화하는 것입니다.",
+      "지금까지 저는 일하다가 걸리는 곳, 곧 병목을 하나씩 없애 왔습니다."
+     ],
+     "author": "서핏",
+     "org": "서핏",
+     "points": [
+      "1부 문제와 해법 — AI에게 개발을 맡길 때 무엇이 걸리고, 어떤 틀로 풀었는가",
+      "2부 한눈에 보기 — 요청 하나가 배포되고 닫히기까지",
+      "3부 토대 — AI가 스스로 읽고 시작하는 가이드와 저장소"
+     ]
+    },
+    {
+     "id": "e8d7b1f154af",
+     "section": "pm",
+     "title": "AI는 “정책 잡아주세요”라고 말하지 않는다",
+     "url": "https://surfit.io/link/dz7R8?from=rss",
+     "source": "서핏",
+     "published": "2026-12-28T23:54:39+09:00",
+     "image": "https://content.surfit.io/thumbs/image/KEmm9/dz7R8/2525824016b2fbaf6856ef.png/cover-center-2x.jpg?w=656&h=400&mode=cover&cv=3",
+     "tags": [],
+     "summary": [
+      "예전에 유저 시나리오가 요구사항입니다라는 글에서 소개했던 말이에요.",
+      "다 전달했다고 생각했는데, 한창 만들고 있을 때쯤 꼭 이 말이 돌아왔거든요.",
+      "제가 미처 생각하지 못한 상황에서는 어떻게 할지 정해 달라는 뜻이었어요."
+     ],
+     "author": "서핏",
+     "org": "서핏",
+     "points": [
+      "동료는 물어보고, AI는 채워서 만든다",
+      "사용자가 언제 보는지까지 정해야 한다",
+      "안 될 때 뭘 보여줄지도 정해야 한다"
+     ]
+    },
+    {
+     "id": "d70637c30850",
+     "section": "pm",
+     "title": "정부가 키우는 ‘K-FDE’ 2만 명, 어떤 일을 할까?",
+     "url": "https://yozm.wishket.com/magazine/detail/4092",
+     "source": "요즘IT",
+     "published": null,
+     "image": null,
+     "tags": [],
+     "summary": [
+      "정부가 FDE를 정책 이름으로 내걸었습니다.",
+      "산업통상부는 2027년부터 해마다 약 5천 명씩, 2030년까지 2만 명을 길러 그중 1만 명 이상을 제조 현장에 배치한다는 'K-FDE 육성방안'을 내놨는데요.",
+      "국내 제조기업의 82.3%가 아직 AI를 활용하지 못하고, 가장 큰 어려움으로 인력난을 꼽은 상황에서 나온 계획입니다."
+     ],
+     "author": "요즘IT",
+     "org": "요즘IT",
+     "points": [
+      "정부가 FDE를 정책 이름으로 내걸었습니다.",
+      "산업통상부는 2027년부터 해마다 약 5천 명씩, 2030년까지 2만 명을 길러 그중 1만 명 이상을 제조 현장에 배치한다는 'K-FDE 육성방안'을 내놨는데요.",
+      "국내 제조기업의 82.3%가 아직 AI를 활용하지 못하고, 가장 큰 어려움으로 인력난을 꼽은 상황에서 나온 계획입니다."
+     ],
+     "backfill": true
+    }
+   ]
+  }
+ ]
+}
