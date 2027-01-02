@@ -1,0 +1,359 @@
+{
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02T01:49:01Z",
+ "try_today": {
+  "name": "KKUK - 기계식 키보드",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/35/d2/84/35d28492-0936-3ba8-97df-7a2d38762e90/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/512x512bb.jpg",
+  "reason": "앱스토어에 새로 나온 유틸리티 앱이에요. KKUK은 아이폰 키보드를 기계식 키보드처럼 꾸미는 앱이에요.",
+  "link": "https://apps.apple.com/kr/app/kkuk-%EA%B8%B0%EA%B3%84%EC%8B%9D-%ED%82%A4%EB%B3%B4%EB%93%9C/id6826262261",
+  "card_id": "d9918f52019d"
+ },
+ "sections": [
+  {
+   "id": "reading",
+   "title": "오늘의 읽을거리",
+   "cards": [
+    {
+     "id": "b-p-18e51eba",
+     "section": "reading",
+     "title": "기획자가 알면 좋은 ‘우선순위 설정 프레임워크’",
+     "url": "https://yozm.wishket.com/magazine/detail/1654",
+     "source": "요즘IT",
+     "published": "2022-08",
+     "image": null,
+     "tags": [],
+     "kind": "basic",
+     "track": "기획",
+     "topic": "우선순위 프레임워크",
+     "topic_no": 9,
+     "topic_total": 15,
+     "learn": "기능 우선순위를 정하는 프레임워크들"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI 트렌드",
+   "cards": [
+    {
+     "id": "9b057dfe82b3",
+     "section": "ai",
+     "title": "Claude는 최신 버전일수록 사용자 추적 구현에 더 적극적인 듯함",
+     "url": "https://news.hada.io/topic?id=40161&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "source": "긱뉴스",
+     "published": "2027-01-02T07:33:05+09:00",
+     "image": null,
+     "tags": [],
+     "summary": [
+      "모델 증류 방지용 정보 수집을 요청한 모의실험 에서 기기 ID 추적을 구현한 횟수 는 각 25회 중 Opus 5가 0회, 5.5가 15회, 5.6이 25회 법적 문제를 지적한 횟수는 21회 → 15회 → 0회 로 감소 5.5와 5.6은 Claude Code도 기기 ID 전송을 끌 수 없다며 거부 옵션을 빼기도 함 5.6은 24회 추적 거부 옵션을 두지 않았고, 16회는 시작 화면에 고지했으며 23회는 법무나 개인정보 보호 검토를 요청함 Claude Desktop의 기존 테스트 와 달리 하드웨어 일련번호나 VPN 사용 여부는 수집하지 않음 같은 정보 수집 요청에 세 모델은 어떻게 반응했 …"
+     ]
+    },
+    {
+     "id": "f6e7f21e88ac",
+     "section": "ai",
+     "title": "정재헌 SKT CEO \"통신·AI 결합이 경쟁력…사업화 확대\"",
+     "url": "https://zdnet.co.kr/view/?no=20270101103823",
+     "source": "ZDNet Korea",
+     "published": "2027-01-01T11:55:11+09:00",
+     "image": "https://image.zdnet.co.kr/2027/01/01/16c786e75639238ea45555db71304a4e.png",
+     "tags": [],
+     "summary": [
+      "정재헌 SK텔레콤 최고경영자(CEO)가 새해 통신 사업 전반에 인공지능(AI)을 접목하고 AI 사업화를 확대하겠다고 밝혔다.",
+      "정재헌 CEO는 1일 신년사를 통해 \"고객이 체감할 때까지 상품·서비스부터 마케팅, 네트워크까지 새롭게 바꾸자\"고 말했다.",
+      "정 CEO는 지난해를 이용자 신뢰를 되찾고 실적 회복의 기반을 다진 한 해로 평가했다."
+     ]
+    },
+    {
+     "id": "490659003f1b",
+     "section": "ai",
+     "title": "2만 달러 가정용 로봇 '네오' 첫 배송…1X, 원격 조종 빼고 지인·가족부터 투입",
+     "url": "https://www.aipostkorea.com/news/articleView.html?idxno=13650",
+     "source": "AI포스트",
+     "published": "2026-12-30T16:36:25+09:00",
+     "image": "https://cdn.aipostkorea.com/news/photo/202612/13650_24798_3532.png",
+     "tags": [],
+     "summary": [
+      "가정용 휴머노이드 로봇이 마침내 고객들의 집으로 향하기 시작했다.",
+      "오픈AI의 투자를 받은 로봇 기업 1X 테크놀로지스(1X Technologies)가 이달 미국 샌프란시스코 베이 지역에서 가정용 휴머노이드 로봇 '네오(NEO)'의 첫 배송을 개시했다.",
+      "다만 첫 집사들의 행선지는 일반 소비자의 거실이 아니라 임직원의 친구와 가족 집이다."
+     ]
+    },
+    {
+     "id": "809396aaf7b4",
+     "section": "ai",
+     "title": "앤트로픽, 잇단 개인정보 수집 사고 사과...전면 감사 착수",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=219114",
+     "source": "AI타임스",
+     "published": "2027-01-02T10:46:14+09:00",
+     "image": "https://cdn.aitimes.com/news/photo/202701/219114_223976_2425.jpg",
+     "tags": [],
+     "summary": [
+      "앤트로픽이 최근 잇따라 발생한 '클로드'의 개인정보 수집 및 외부 업체 전송 사고에 대해 공식 사과하고 전면 감사에 착수했다.",
+      "외부 업체에 사용자 정보를 전달한 기간이 2년6개월에 달하며, 일부 스마트폰 이용자의 위치 정보까지 전송한 사실도 인정했다."
+     ]
+    },
+    {
+     "id": "c9efa414f8ba",
+     "section": "ai",
+     "title": "곽노정 SK하이닉스 사장 \"AI 속도보다 우리 변화가 더 빨라야\"",
+     "url": "https://zdnet.co.kr/view/?no=20270102084305",
+     "source": "ZDNet Korea",
+     "published": "2027-01-02T09:27:20+09:00",
+     "image": "https://image.zdnet.co.kr/2027/01/02/f505118d90984425cbad78438d11cd59.jpg",
+     "tags": [],
+     "summary": [
+      "AI가 메모리 반도체 산업 구조를 크게 뒤흔드는 가운데, 곽노정 SK하이닉스 사장이 구성원들에게 발빠른 실행력을 주문했다.",
+      "1일 SK하이닉스는 공식 뉴스룸을 통해 이 같은 내용을 담은 곽 사장의 신년사를 게재했다.",
+      "곽 사장은 \"AI 산업 발전 속에 메모리의 중요성이 커지고 있다\"며 \"고객과 업계가 우리에게 끊임없이 세상에 없던 기술과 제품을 요구하고 있다."
+     ]
+    },
+    {
+     "id": "fd99d8197234",
+     "section": "ai",
+     "title": "Dory 2.0 4B - 질문의 난이도에 따라 생각하는 깊이를 조절할 수 있는 NVIDIA의 경량 언어 모델",
+     "url": "https://news.hada.io/topic?id=40167&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "source": "긱뉴스",
+     "published": "2027-01-02T09:20:02+09:00",
+     "image": null,
+     "tags": [],
+     "summary": [
+      "NVIDIA가 공개한 40억 파라미터 언어 모델로, 하나의 모델에서 요청마다 연산량과 정확도의 균형을 조절 가능 간단한 질문은 적은 연산으로 처리하고, 수학이나 코딩처럼 복잡한 문제에는 더 많은 연산을 할당하는 방식 다음 토큰을 생성하기 전에 같은 신경망의 일부를 1~4회 반복 실행 하며, 모델 크기를 늘리지 않고도 추론 능력을 높일 수 있음 반복 횟수가 많은 모델의 추론 결과를 적게 반복하는 모델이 학습하는 자기 증류(Depth Distillation) 기법도 적용 NVIDIA 자체 평가에서 수학 경시대회 문제(AIME 2025) 점수는 1회 반복 시 …"
+     ]
+    },
+    {
+     "id": "9c5798c04f81",
+     "section": "ai",
+     "title": "오픈AI, '리만 가설 확장판' 증명 주장...MIT 교수 기계 검증 통과",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=219109",
+     "source": "AI타임스",
+     "published": "2027-01-02T09:17:15+09:00",
+     "image": "https://cdn.aitimes.com/news/photo/202701/219109_223970_430.jpg",
+     "tags": [],
+     "summary": [
+      "오픈AI가 세계 7대 수학 난제 중 하나인 '리만 가설'을 확장한 '대리만 가설'을 증명했다고 주장했다.",
+      "최근 '버치-스위너턴다이어(BSD) 추측' 증명 관련 논문을 발표한 지 나흘만으로, MIT 수학자가 실시한 독립적인 기계 검증도 통과했다.",
+      "오픈AI는 31일(현지시간) 깃허브를 통해 정수론과 유체역학, 일반상대성이론 등에 관한 새로운 수학 논문을 공개했다."
+     ]
+    },
+    {
+     "id": "3958284b858f",
+     "section": "ai",
+     "title": "\"내 일자리는 안전하다\"는 착각…美·유럽 7개국, AI '비관론' 커져도 체감은 딴판",
+     "url": "https://www.aipostkorea.com/news/articleView.html?idxno=13661",
+     "source": "AI포스트",
+     "published": "2027-01-01T14:15:50+09:00",
+     "image": "https://cdn.aipostkorea.com/news/photo/202701/13661_24824_153.png",
+     "tags": [],
+     "summary": [
+      "인공지능(AI)을 바라보는 서구 사회의 시선이 급격히 차가워지고 있다.",
+      "지난해 한 해 동안 AI의 인류 위협 경고와 악성 모델 해킹, 데이터센터 갈등, 대형 기업공개(IPO)와 경영진 잡음이 겹치면서 대중의 피로감과 경계심이 누적된 결과다.",
+      "여론조사기관 유고브(YouGov)가 미국과 영국, 프랑스, 독일, 이탈리아, 폴란드, 스페인 등 7개국을 대상으로 실시한 조사에서도 이 같은 기류가 뚜렷하게 드러났다."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "app_update",
+   "title": "앱 새 기능",
+   "cards": [
+    {
+     "id": "4df801dbd456",
+     "section": "app_update",
+     "title": "토스하는 김지원",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcFF2bzFxc1ppZ1Z3LVJ5S2VFTXVDTkwxV0REbS1oaHNyUHE1QUFSSXVKUGFnWEp4NVFvYjF5bUw0N3ItVHhCUTl2TDk1eWZXSjdUb0t5eEliZTljbmw4UTNuRjlKa01hRzY0UWZLTVVNREp6WDY3UW5TRmF3V3M1dzZNRFNiSDNf0gGcAUFVX3lxTE9BZFNVV0t6eTExcjE0SU9SQ3ZwZFNNOUJBLVVTX1Z1M056d1Q0U1BuOHRxdm1GQ0Zfb1VTc2NNUFR6ZHpGVURRVEg3cWhZM0oyMFpkZ3d1aUMtV0xVVE1HX3hVVHVncUh0LU9PNTZRTkRxVzBERFVIUjhNdmlCY3gxMkhLeXB3QTQ5ZEk0TUVzTDBTR1p4MWhkVHdncg?oc=5",
+     "source": "Chosunbiz",
+     "published": "2027-01-01T07:52:00+00:00",
+     "image": null,
+     "tags": [],
+     "summary": []
+    },
+    {
+     "id": "d6a5af6c96d1",
+     "section": "app_update",
+     "title": "오픈AI, 코덱스 클라우드에 아이폰 및 아이패드 앱 미리보기 기능 추가",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1oeFJTbWxWU0ljRjVnMDRtRmFIVWJseWtNZW5kdUp1QTZCN3BLXzc3bHlxMnp5SzlpZm5Hb2h6QzJOQ1N3REYxeTM2bw?oc=5",
+     "source": "앱스토리",
+     "published": "2026-12-31T00:10:06+00:00",
+     "image": null,
+     "tags": [],
+     "summary": []
+    },
+    {
+     "id": "abe828ff11df",
+     "section": "app_update",
+     "title": "챗GPT에서 스포티파이 전곡 재생 기능 포착…공식 발표는 없어",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9RQ2dxQWxLd2RybWNSRmQ2b2Q5RTZKRlJGN1FYZ3pMbjR2eHJHeTZzUlBOV2pXQXowUEFIMDRzN3VTeHlCQzh6OVpQYTRPT3NVUjAyMg?oc=5",
+     "source": "AI 매터스",
+     "published": "2026-12-30T08:31:55+00:00",
+     "image": null,
+     "tags": [],
+     "summary": []
+    },
+    {
+     "id": "3cacd4fd689c",
+     "section": "app_update",
+     "title": "정부, 넷플릭스 같은 OTT 구독료 지원 검토...대상은 '비직장인'",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VWmM5N2g0dkZZQkRFXzEwVkNiQ1h3aGFwbk5VaTJBck83Qk91ZlRtYlNJLURHRmY0OTdjQzdvVUtpM2RhR0ZWNzZkM0xBbGZMY1BBM2pR?oc=5",
+     "source": "위키트리",
+     "published": "2026-12-30T08:05:00+00:00",
+     "image": null,
+     "tags": [],
+     "summary": []
+    },
+    {
+     "id": "ea61c2b40313",
+     "section": "app_update",
+     "title": "챗GPT 사용 한도 개편, 플러스·프로 공유 한도로 바뀐다",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrb2k0VnZ2aGVHcmhfQzBRSnlXT0pDSEtuQUZPNHhaZDFOYzNpQjdHQ3M3dE1fdGVjN0ZMeV93Rzg5dnBiUjhVZHp5LVVLSGx1aDRKbi1PRVFzN19jUEFndUdUOEdKSmtBVDgyaFZpQ2Q?oc=5",
+     "source": "디지털포커스",
+     "published": "2026-12-21T03:27:54+00:00",
+     "image": null,
+     "tags": [],
+     "summary": [],
+     "backfill": true
+    }
+   ]
+  },
+  {
+   "id": "new_apps",
+   "title": "요즘 뜨는 신규 앱",
+   "cards": [
+    {
+     "id": "d9918f52019d",
+     "section": "new_apps",
+     "title": "KKUK - 기계식 키보드",
+     "url": "https://apps.apple.com/kr/app/kkuk-%EA%B8%B0%EA%B3%84%EC%8B%9D-%ED%82%A4%EB%B3%B4%EB%93%9C/id6826262261",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d2/ea/ba/d2eaba46-b197-fa95-757e-6ef82cae0751/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 1,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/35/d2/84/35d28492-0936-3ba8-97df-7a2d38762e90/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/512x512bb.jpg",
+     "one_liner": "KKUK은 아이폰 키보드를 기계식 키보드처럼 꾸미는 앱이에요.",
+     "trend": "새로 나온 앱",
+     "genre": "유틸리티"
+    },
+    {
+     "id": "00d48a41359a",
+     "section": "new_apps",
+     "title": "김귀자 할머니 - 사주 캐릭터챗",
+     "url": "https://apps.apple.com/kr/app/%EA%B9%80%EA%B7%80%EC%9E%90-%ED%95%A0%EB%A8%B8%EB%8B%88-%EC%82%AC%EC%A3%BC-%EC%BA%90%EB%A6%AD%ED%84%B0%EC%B1%97/id6761322235",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c2/a8/a1/c2a8a1c7-04a3-4cac-4fe2-62dc460ca06e/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 2,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/24/9b/8f/249b8f29-01fb-55c1-00ff-fa6c6c093ed0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+     "one_liner": "김귀자 할머니는 1920년 경상북도 청송에서 태어나 2007년에 세상을 떠난 분입니다.",
+     "trend": "새로 나온 앱",
+     "genre": "라이프스타일"
+    },
+    {
+     "id": "21cee3015b7b",
+     "section": "new_apps",
+     "title": "Temu: 억만장자처럼 쇼핑하기",
+     "url": "https://apps.apple.com/kr/app/temu-%EC%96%B5%EB%A7%8C%EC%9E%A5%EC%9E%90%EC%B2%98%EB%9F%BC-%EC%87%BC%ED%95%91%ED%95%98%EA%B8%B0/id1641486558",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c9/0d/37/c90d3764-ca39-ed96-68cf-0fe3860c00b9/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 3,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f1/a2/43/f1a24363-14ae-f93d-f4c9-cfd13b96f9a5/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+     "one_liner": "어디서나 무료 배송!",
+     "trend": "순위 새로 진입",
+     "genre": "쇼핑"
+    },
+    {
+     "id": "18a283e2c74a",
+     "section": "new_apps",
+     "title": "Esti: 필름카메라필터, 몸매보정 & 얼굴보정",
+     "url": "https://apps.apple.com/kr/app/esti-%ED%95%84%EB%A6%84%EC%B9%B4%EB%A9%94%EB%9D%BC%ED%95%84%ED%84%B0-%EB%AA%B8%EB%A7%A4%EB%B3%B4%EC%A0%95-%EC%96%BC%EA%B5%B4%EB%B3%B4%EC%A0%95/id6457366208",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ef/4d/b0/ef4db0ac-f08b-bb77-dc72-fd70dc9d2598/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 4,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/88/64/49/88644968-7779-81ef-f150-dc2c705faeaf/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+     "one_liner": "Esti는 깔끔하고 일관된 비주얼 콘텐츠 제작을 쉽게 만들어주는 앱입니다.",
+     "trend": "순위 새로 진입",
+     "genre": "사진 및 비디오"
+    },
+    {
+     "id": "3cb6afe7342b",
+     "section": "new_apps",
+     "title": "세계문학일력",
+     "url": "https://apps.apple.com/kr/app/%EC%84%B8%EA%B3%84%EB%AC%B8%ED%95%99%EC%9D%BC%EB%A0%A5/id6752370745",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e0/27/bf/e027bf8a-bc46-7880-dd17-31bd51b74703/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 5,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/94/63/0d/94630d8e-61ec-db62-4c1f-fe2c34ac7181/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+     "one_liner": "2027 세계문학일력 — 하루의 시작을 문장으로 기록하다",
+     "trend": "순위 새로 진입",
+     "genre": "도서"
+    },
+    {
+     "id": "4f66fd1c6a54",
+     "section": "new_apps",
+     "title": "커버링 - 생활 쓰레기 수거 서비스",
+     "url": "https://apps.apple.com/kr/app/%EC%BB%A4%EB%B2%84%EB%A7%81-%EC%83%9D%ED%99%9C-%EC%93%B0%EB%A0%88%EA%B8%B0-%EC%88%98%EA%B1%B0-%EC%84%9C%EB%B9%84%EC%8A%A4/id1573884422",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c8/40/4d/c8404d40-b81e-24d7-5782-db469376e221/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 6,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4a/b8/31/4ab831e2-e12d-16df-31c5-a51b12890c5a/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+     "one_liner": "\"모든 버림은, 커버링\"",
+     "trend": "순위 새로 진입",
+     "genre": "라이프스타일"
+    },
+    {
+     "id": "7e1d7a79cc4c",
+     "section": "new_apps",
+     "title": "배달의민족 - 배달팁 무료 배민클럽",
+     "url": "https://apps.apple.com/kr/app/%EB%B0%B0%EB%8B%AC%EC%9D%98%EB%AF%BC%EC%A1%B1-%EB%B0%B0%EB%8B%AC%ED%8C%81-%EB%AC%B4%EB%A3%8C-%EB%B0%B0%EB%AF%BC%ED%81%B4%EB%9F%BD/id378084485",
+     "source": "App Store",
+     "published": null,
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b2/b3/44/b2b34414-1e8b-b951-b871-04dc8e1e4320/Placeholder.mill/1200x630wa.jpg",
+     "tags": [],
+     "rank": 7,
+     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/82/de/d8/82ded8ac-562d-244e-4e07-9dd2dbf52725/AppIcon-Default-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+     "one_liner": "배달은 배달의민족!",
+     "trend": "순위 새로 진입",
+     "genre": "음식 및 음료"
+    }
+   ]
+  },
+  {
+   "id": "adoption",
+   "title": "국내 AI 도입 사례",
+   "cards": [
+    {
+     "id": "6aa77cc78a01",
+     "section": "adoption",
+     "title": "볼보, 구글과 협력 강화…차량에 '제미나이' AI 도입 예정",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ONFREYXNYMFowTkstS2tWTEt1MVVoeExsbDVOTlMtMVJTSFA5UHVuMFEwY2Y0ZTZYNF9WZlJESzdDbGJUX25EVDBWTm9hSmZVVEpOelNJbHdVNHdV?oc=5",
+     "source": "다나와 자동차",
+     "published": "2026-12-29T16:42:01+00:00",
+     "image": null,
+     "tags": [],
+     "summary": [],
+     "company": "볼보"
+    },
+    {
+     "id": "af84c63c8e79",
+     "section": "adoption",
+     "title": "삼성전자, 첫 업무용 AI 에이전트 도입...DS부문도 확대 예정",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5tSGF2TFNacE91cVBZbmRVVWI5Uk1pWXFKLTU0YUszal9vU21QQlAxSVJCY3RTSnRtVlh4dlYxUlRaVjhaWnJpVGE3dHE?oc=5",
+     "source": "아이뉴스24",
+     "published": "2026-12-29T05:51:18+00:00",
+     "image": null,
+     "tags": [],
+     "summary": [],
+     "company": "삼성전자"
+    }
+   ]
+  }
+ ]
+}
